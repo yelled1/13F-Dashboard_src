@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "projectId": "appgprj_6acbdffc5af08191838d72919a0687f4",
+  "artifactId": "dashboard:75bf4002-18e9-4c82-af98-0a42e9138aab",
+  "assets": {
+    "html": {
+      "key": "data-app/html/a5824f607a07b9e6f5528f244ac38ab4b4e93baa9904f9b02397a16509c8a6a6",
+      "sha256": "a5824f607a07b9e6f5528f244ac38ab4b4e93baa9904f9b02397a16509c8a6a6",
+      "bytes": 2874815,
+      "path": "html.html"
+    },
+    "snapshot": {
+      "key": "data-app/snapshot/118051ce9f6232536ac323253918f7c297894f2d77a3430b4a2bf8fdc3b9bec1",
+      "sha256": "118051ce9f6232536ac323253918f7c297894f2d77a3430b4a2bf8fdc3b9bec1",
+      "bytes": 6135023,
+      "path": "snapshot.json"
+    }
+  },
+  "thinBootstrap": true,
+  "snapshotResponse": {
+    "sha256": "118051ce9f6232536ac323253918f7c297894f2d77a3430b4a2bf8fdc3b9bec1",
+    "bytes": 6135023,
+    "queryCount": 5,
+    "rowCount": 3975,
+    "encoding": "indexed-raw-v1"
+  },
+  "legacySnapshotResponse": {
+    "sha256": "02a44afe3b04389d88d19c9228a41203db020ffdf41dffb4da207f0b3e8c45e8",
+    "bytes": 4207086,
+    "rowCount": 3975,
+    "queryCount": 5
+  },
+  "seedSnapshotSha256": "dd627fbfdb4d982dc40bf670719b146fd8c9a2c47c0dd567fe5f36bf7153711f",
+  "source": {
+    "layout": "separate-data-v1",
+    "htmlSha256": "745a5482bb89ab187b2561a694cc31f0ec1b8ff8b8973cf5c731eb4e7467c72d",
+    "snapshotSha256": "118051ce9f6232536ac323253918f7c297894f2d77a3430b4a2bf8fdc3b9bec1",
+    "buildManifestPath": ".data-app-offline/separate-v1/data-app-build.json"
+  }
+}
