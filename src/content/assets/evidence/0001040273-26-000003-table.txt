@@ -1,0 +1,62 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1040273/000104027326000003/xslForm13F_X02/infotable.xml)
+citeturn63view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn27view1","id":5}); Total lines: 59
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 366,304,250  | 1,025,000  | SH  |    | SOLE  |    | 1,025,000  | 0  | 0
+L17: ALPHABET INC  | DEP SHS RP1/20 A  | 02079K404  |    | 66,157,000  | 1,300,000  | SH  |    | SOLE  |    | 1,300,000  | 0  | 0
+L18: ALPHABET INC  | DEP SHS RP1/20 B  | 02079K602  |    | 10,060,000  | 200,000  | SH  |    | SOLE  |    | 200,000  | 0  | 0
+L19: AMAZON COM INC  | COM  | 023135106  |    | 417,095,000  | 1,750,000  | SH  |    | SOLE  |    | 1,750,000  | 0  | 0
+L20: API GROUP CORP  | COM STK  | 00187Y100  |    | 121,332,750  | 2,865,000  | SH  |    | SOLE  |    | 2,865,000  | 0  | 0
+L21: APPLIED DIGITAL CORP  | COM NEW  | 038169207  |    | 820,600  | 22,000  | SH  |    | SOLE  |    | 22,000  | 0  | 0
+L22: ARES MANAGEMENT CORPORATION  | CL A COM STK  | 03990B101  |    | 41,741,250  | 375,000  | SH  |    | SOLE  |    | 375,000  | 0  | 0
+L23: ARS PHARMACEUTICALS INC  | COM  | 82835W108  |    | 8,010,000  | 1,000,000  | SH  |    | SOLE  |    | 1,000,000  | 0  | 0
+L24: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 59,606,160  | 30,000  | SH  |    | SOLE  |    | 30,000  | 0  | 0
+L25: AURORA INNOVATION INC  | *W EXP 11/03/202  | 051774115  |    | 587,384  | 1,835,000  | SH  |    | SOLE  |    | 1,835,000  | 0  | 0
+L26: AURORA INNOVATION INC  | CLASS A COM  | 051774107  |    | 7,041,398  | 1,032,463  | SH  |    | SOLE  |    | 1,032,463  | 0  | 0
+L27: BAUSCH PLUS LOMB CORP  | COMMON SHARES  | 071705107  |    | 1,407,600  | 85,000  | SH  |    | SOLE  |    | 85,000  | 0  | 0
+L28: BLOCK INC  | CL A  | 852234103  |    | 194,479,668  | 2,558,943  | SH  |    | SOLE  |    | 2,558,943  | 0  | 0
+L29: CAPITAL ONE FINL CORP  | COM  | 14040H105  |    | 165,511,500  | 825,000  | SH  |    | SOLE  |    | 825,000  | 0  | 0
+L30: CARPENTER TECHNOLOGY CORP  | COM  | 144285103  |    | 132,620,600  | 215,000  | SH  |    | SOLE  |    | 215,000  | 0  | 0
+L31: CORE SCIENTIFIC INC NEW  | COM  | 21874A106  |    | 1,381,860  | 54,000  | SH  |    | SOLE  |    | 54,000  | 0  | 0
+L32: CRH PLC  | ORD  | G25508105  |    | 234,865,000  | 2,195,000  | SH  |    | SOLE  |    | 2,195,000  | 0  | 0
+L33: DANAHER CORP DEL  | COM  | 235851102  |    | 102,859,200  | 540,000  | SH  |    | SOLE  |    | 540,000  | 0  | 0
+L34: EROCK INC  | CL A COM  | 296013105  |    | 1,203,935  | 83,030  | SH  |    | SOLE  |    | 83,030  | 0  | 0
+L35: FLEX LTD  | ORD  | Y2573F102  |    | 166,932,100  | 1,030,000  | SH  |    | SOLE  |    | 1,030,000  | 0  | 0
+L36: FLYEXCLUSIVE INC  | *W EXP 99/99/999  | 343928115  |    | 77,175  | 367,499  | SH  |    | SOLE  |    | 367,499  | 0  | 0
+L37: FLYEXCLUSIVE INC  | COM CL A  | 343928107  |    | 2,044,000  | 1,022,000  | SH  |    | SOLE  |    | 1,022,000  | 0  | 0
+L38: HERTZ GLOBAL HLDGS INC  | *W EXP 06/30/205  | 42806J148  |    | 4,327,300  | 3,970,000  | SH  |    | SOLE  |    | 3,970,000  | 0  | 0
+L39: HUT 8 CORP  | COM  | 44812J104  |    | 151,810,175  | 1,315,000  | SH  |    | SOLE  |    | 1,315,000  | 0  | 0
+L40: KEYSIGHT TECHNOLOGIES INC  | COM  | 49338L103  |    | 204,790,950  | 585,000  | SH  |    | SOLE  |    | 585,000  | 0  | 0
+L41: LITHIUM ARGENTINA AG  | NOTE 1.750% 1/1  | 53680QAA6  |    | 611,750  | 625,000  | PRN  |    | SOLE  |    | 625,000  | 0  | 0
+L42: LIVE NATION ENTERTAINMENT IN  | COM  | 538034109  |    | 207,829,850  | 1,135,000  | SH  |    | SOLE  |    | 1,135,000  | 0  | 0
+L43: MASTEC INC  | COM  | 576323109  |    | 120,657,400  | 290,000  | SH  |    | SOLE  |    | 290,000  | 0  | 0
+L44: NORFOLK SOUTHN CORP  | COM  | 655844108  |    | 188,754,000  | 600,000  | SH  |    | SOLE  |    | 600,000  | 0  | 0
+L45: PERFORMANCE FOOD GROUP CO  | COM  | 71377A103  |    | 75,458,250  | 675,000  | SH  |    | SOLE  |    | 675,000  | 0  | 0
+L46: RIOT PLATFORMS INC  | NOTE 0.750% 1/1  | 767292AB1  |    | 7,033,950  | 3,500,000  | PRN  |    | SOLE  |    | 3,500,000  | 0  | 0
+L47: SOMNIGROUP INTERNATIONAL INC  | COM  | 88023U101  |    | 201,548,290  | 2,570,769  | SH  |    | SOLE  |    | 2,570,769  | 0  | 0
+L48: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 30,825,707  | 180,415  | SH  |    | SOLE  |    | 180,415  | 0  | 0
+L49: STATE STR SPDR S&P 500 ETF T  | TR UNIT  | 78462F103  |    | 28,800,000  | 40,000  | SH  | Put  | SOLE  |    | 28,800,000  | 0  | 0
+L50: STRATA CRITICAL MEDICAL INC  | CL A COM  | 092667104  |    | 26,350,000  | 5,000,000  | SH  |    | SOLE  |    | 5,000,000  | 0  | 0
+L51: SYSCO CORP  | COM  | 871829107  |    | 48,157,226  | 580,000  | SH  |    | SOLE  |    | 580,000  | 0  | 0
+L52: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 219,682,200  | 460,000  | SH  |    | SOLE  |    | 460,000  | 0  | 0
+L53: TELEPHONE & DATA SYS INC  | COM NEW  | 879433829  |    | 232,237,750  | 6,275,000  | SH  |    | SOLE  |    | 6,275,000  | 0  | 0
+L54: TRANSDIGM GROUP INC  | COM  | 893641100  |    | 105,231,160  | 79,000  | SH  |    | SOLE  |    | 79,000  | 0  | 0
+L55: TTM TECHNOLOGIES INC  | COM  | 87305R109  |    | 94,445,100  | 505,000  | SH  |    | SOLE  |    | 505,000  | 0  | 0
+L56: UNION PAC CORP  | COM  | 907818108  |    | 95,200,000  | 350,000  | SH  |    | SOLE  |    | 350,000  | 0  | 0
+L57: WARNER BROS DISCOVERY INC  | COM SER A  | 934423104  |    | 533,200,000  | 20,000,000  | SH  |    | SOLE  |    | 20,000,000  | 0  | 0
+L58: WOLFSPEED INC  | COMMON STOCK  | 97785W106  |    | 482,500  | 10,000  | SH  |    | SOLE  |    | 10,000  | 0  | 0
+

@@ -1,0 +1,30 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1336528/000117266126002336/xslForm13F_X02/infotable.xml)
+citeturn53view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn24view1","id":5}); Total lines: 27
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 9,310,043  | 32,376  | SH  |    | SOLE  |    | 32,376  | 0  | 0
+L17: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 89,421,720  | 311,726  | SH  |    | SOLE  |    | 311,726  | 0  | 0
+L18: AMAZON COM INC  | COM  | 023135106  |    | 2,385,104,083  | 11,451,981  | SH  |    | SOLE  |    | 11,451,981  | 0  | 0
+L19: BROOKFIELD CORP  | CL A LTD VT SH  | 11271J107  |    | 2,415,946,008  | 59,697,208  | SH  |    | SOLE  |    | 59,697,208  | 0  | 0
+L20: HERTZ GLOBAL HLDGS INC  | COM NEW  | 42806J700  |    | 70,261,595  | 15,241,127  | SH  |    | SOLE  |    | 15,241,127  | 0  | 0
+L21: HOWARD HUGHES HOLDINGS INC  | COM  | 44267T102  |    | 1,192,581,569  | 18,852,064  | SH  |    | SOLE  |    | 18,852,064  | 0  | 0
+L22: META PLATFORMS INC  | CL A  | 30303M102  |    | 1,522,358,404  | 2,660,861  | SH  |    | SOLE  |    | 2,660,861  | 0  | 0
+L23: MICROSOFT CORP  | COM  | 594918104  |    | 2,092,970,053  | 5,654,078  | SH  |    | SOLE  |    | 5,654,078  | 0  | 0
+L24: RESTAURANT BRANDS INTL INC  | COM  | 76131D103  |    | 1,673,501,194  | 22,645,483  | SH  |    | SOLE  |    | 22,645,483  | 0  | 0
+L25: SEAPORT ENTMT GROUP INC  | COMMON STOCK  | 812215200  |    | 107,910,794  | 5,023,780  | SH  |    | SOLE  |    | 5,023,780  | 0  | 0
+L26: UBER TECHNOLOGIES INC  | COM  | 90353T100  |    | 2,154,934,398  | 29,958,771  | SH  |    | SOLE  |    | 29,958,771  | 0  | 0
+

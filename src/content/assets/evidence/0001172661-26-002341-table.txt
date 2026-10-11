@@ -1,0 +1,111 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1489933/000117266126002341/xslForm13F_X02/infotable.xml)
+citeturn68view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn32view1","id":5}); Total lines: 108
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ACADIA HEALTHCARE COMPANY IN  | COM  | 00404A109  |    | 17,550,219  | 750,330  | SH  |    | OTR  | 1  | 750,330  | 0  | 0
+L17: ACADIA HEALTHCARE COMPANY IN  | COM  | 00404A109  |    | 88,134,713  | 3,768,051  | SH  |    | SOLE  |    | 3,768,051  | 0  | 0
+L18: ANTERO RESOURCES CORP  | COM  | 03674X106  |    | 5,478,155  | 129,080  | SH  |    | OTR  | 1  | 129,080  | 0  | 0
+L19: ANTERO RESOURCES CORP  | COM  | 03674X106  |    | 28,835,434  | 679,440  | SH  |    | SOLE  |    | 679,440  | 0  | 0
+L20: BKV CORP  | COM  | 05603J108  |    | 12,122,141  | 425,040  | SH  |    | OTR  | 1  | 425,040  | 0  | 0
+L21: BKV CORP  | COM  | 05603J108  |    | 64,754,746  | 2,270,503  | SH  |    | SOLE  |    | 2,270,503  | 0  | 0
+L22: BRIGHTHOUSE FINL INC  | COM  | 10922N103  |    | 7,910,867  | 132,112  | SH  |    | OTR  | 2  | 132,112  | 0  | 0
+L23: BRIGHTHOUSE FINL INC  | COM  | 10922N103  |    | 24,926,367  | 416,272  | SH  |    | OTR  | 1  | 416,272  | 0  | 0
+L24: BRIGHTHOUSE FINL INC  | COM  | 10922N103  |    | 137,347,714  | 2,293,716  | SH  |    | SOLE  |    | 2,293,716  | 0  | 0
+L25: CAPRI HOLDINGS LIMITED  | SHS  | G1890L107  |    | 14,908,106  | 846,090  | SH  |    | OTR  | 1  | 846,090  | 0  | 0
+L26: CAPRI HOLDINGS LIMITED  | SHS  | G1890L107  |    | 71,964,097  | 4,084,228  | SH  |    | SOLE  |    | 4,084,228  | 0  | 0
+L27: CENTENE CORP DEL  | COM  | 15135B101  |    | 14,918,963  | 455,680  | SH  |    | OTR  | 1  | 455,680  | 0  | 0
+L28: CENTENE CORP DEL  | COM  | 15135B101  |    | 74,520,496  | 2,276,130  | SH  |    | SOLE  |    | 2,276,130  | 0  | 0
+L29: CNH INDL N V  | SHS  | N20944109  |    | 38,386,590  | 3,489,690  | SH  |    | SOLE  |    | 3,489,690  | 0  | 0
+L30: CNH INDL N V  | SHS  | N20944109  |    | 7,691,750  | 699,250  | SH  |    | OTR  | 1  | 699,250  | 0  | 0
+L31: CORE NATURAL RESOURCES INC  | COM SHS  | 218937100  |    | 31,496,710  | 300,742  | SH  |    | OTR  | 1  | 300,742  | 0  | 0
+L32: CORE NATURAL RESOURCES INC  | COM SHS  | 218937100  |    | 163,106,293  | 1,557,398  | SH  |    | SOLE  |    | 1,557,398  | 0  | 0
+L33: COYA THERAPEUTICS INC  | COMMON STOCK  | 22407B108  |    | 7,667,551  | 1,946,079  | SH  |    | SOLE  |    | 1,946,079  | 0  | 0
+L34: COYA THERAPEUTICS INC  | COMMON STOCK  | 22407B108  |    | 1,534,476  | 389,461  | SH  |    | OTR  | 1  | 389,461  | 0  | 0
+L35: CROCS INC  | COM  | 227046109  |    | 46,424,784  | 559,200  | SH  |    | SOLE  |    | 559,200  | 0  | 0
+L36: CROCS INC  | COM  | 227046109  |    | 9,127,219  | 109,940  | SH  |    | OTR  | 1  | 109,940  | 0  | 0
+L37: DAUCH CORP  | COM  | 024061103  |    | 4,821,031  | 812,990  | SH  |    | OTR  | 1  | 812,990  | 0  | 0
+L38: DAUCH CORP  | COM  | 024061103  |    | 32,605,275  | 5,498,360  | SH  |    | SOLE  |    | 5,498,360  | 0  | 0
+L39: DECKERS OUTDOOR CORP  | COM  | 243537107  |    | 40,402,129  | 403,658  | SH  |    | SOLE  |    | 403,658  | 0  | 0
+L40: DECKERS OUTDOOR CORP  | COM  | 243537107  |    | 7,780,997  | 77,740  | SH  |    | OTR  | 1  | 77,740  | 0  | 0
+L41: DHT HOLDINGS INC  | SHS NEW  | Y2065G121  |    | 15,848,403  | 867,455  | SH  |    | OTR  | 1  | 867,455  | 0  | 0
+L42: DHT HOLDINGS INC  | SHS NEW  | Y2065G121  |    | 80,485,105  | 4,405,315  | SH  |    | SOLE  |    | 4,405,315  | 0  | 0
+L43: FLUOR CORP  | COM  | 343412102  |    | 36,493,829  | 782,290  | SH  |    | OTR  | 1  | 782,290  | 0  | 0
+L44: FLUOR CORP  | COM  | 343412102  |    | 178,358,345  | 3,823,330  | SH  |    | SOLE  |    | 3,823,330  | 0  | 0
+L45: FLUOR CORP  | COM  | 343412102  |    | 6,611,705  | 141,730  | SH  |    | OTR  | 2  | 141,730  | 0  | 0
+L46: GAIN THERAPEUTICS INC  | COM  | 36269B105  |    | 143,560  | 74,000  | SH  |    | OTR  | 1  | 74,000  | 0  | 0
+L47: GAIN THERAPEUTICS INC  | COM  | 36269B105  |    | 954,732  | 492,130  | SH  |    | SOLE  |    | 492,130  | 0  | 0
+L48: GALAPAGOS NV  | SPON ADR  | 36315X101  |    | 3,200,490  | 106,683  | SH  |    | OTR  | 1  | 106,683  | 0  | 0
+L49: GALAPAGOS NV  | SPON ADR  | 36315X101  |    | 11,281,890  | 376,063  | SH  |    | SOLE  |    | 376,063  | 0  | 0
+L50: GOPRO INC  | CL A  | 38268T103  |    | 257,850  | 334,870  | SH  |    | OTR  | 1  | 334,870  | 0  | 0
+L51: GOPRO INC  | CL A  | 38268T103  |    | 1,046,422  | 1,358,990  | SH  |    | SOLE  |    | 1,358,990  | 0  | 0
+L52: GRAPHIC PACKAGING HLDG CO  | COM  | 388689101  |    | 5,567,096  | 560,070  | SH  |    | OTR  | 2  | 560,070  | 0  | 0
+L53: GRAPHIC PACKAGING HLDG CO  | COM  | 388689101  |    | 69,773,929  | 7,019,510  | SH  |    | SOLE  |    | 7,019,510  | 0  | 0
+L54: GRAPHIC PACKAGING HLDG CO  | COM  | 388689101  |    | 15,112,776  | 1,520,400  | SH  |    | OTR  | 1  | 1,520,400  | 0  | 0
+L55: GREEN BRICK PARTNERS INC  | COM  | 392709101  |    | 53,163,258  | 824,876  | SH  |    | OTR  | 1  | 824,876  | 0  | 0
+L56: GREEN BRICK PARTNERS INC  | COM  | 392709101  |    | 557,009,576  | 8,642,507  | SH  |    | SOLE  |    | 8,642,507  | 0  | 0
+L57: IMMUNOVANT INC  | COM  | 45258J102  |    | 1,952,672  | 78,610  | SH  |    | SOLE  |    | 78,610  | 0  | 0
+L58: IMMUNOVANT INC  | COM  | 45258J102  |    | 370,364  | 14,910  | SH  |    | OTR  | 1  | 14,910  | 0  | 0
+L59: KATAPULT HOLDINGS INC  | *W EXP 06/09/202  | 485859110  |    | 521  | 226,627  | SH  |    | SOLE  |    | 226,627  | 0  | 0
+L60: KATAPULT HOLDINGS INC  | *W EXP 06/09/202  | 485859110  |    | 82  | 35,600  | SH  |    | OTR  | 1  | 35,600  | 0  | 0
+L61: LIBERTY GLOBAL LTD  | COM CL A  | G61188101  |    | 9,662,207  | 799,190  | SH  |    | OTR  | 1  | 799,190  | 0  | 0
+L62: LIBERTY GLOBAL LTD  | COM CL A  | G61188101  |    | 50,344,356  | 4,164,132  | SH  |    | SOLE  |    | 4,164,132  | 0  | 0
+L63: NUVATION BIO INC  | COM CL A  | 67080N101  |    | 150,129  | 34,995  | SH  |    | OTR  | 2  | 34,995  | 0  | 0
+L64: PARAMOUNT SKYDANCE CORP  | COM CL B  | 69932A204  |    | 29,520,566  | 3,272,790  | SH  |    | SOLE  |    | 3,272,790  | 0  | 0
+L65: PARAMOUNT SKYDANCE CORP  | COM CL B  | 69932A204  |    | 5,892,676  | 653,290  | SH  |    | OTR  | 1  | 653,290  | 0  | 0
+L66: PELOTON INTERACTIVE INC  | CL A COM  | 70614W100  |    | 36,282,890  | 8,457,550  | SH  |    | SOLE  |    | 8,457,550  | 0  | 0
+L67: PELOTON INTERACTIVE INC  | CL A COM  | 70614W100  |    | 7,105,913  | 1,656,390  | SH  |    | OTR  | 1  | 1,656,390  | 0  | 0
+L68: PENN ENTERTAINMENT INC  | COM  | 707569109  |    | 72,712,420  | 4,837,819  | SH  |    | SOLE  |    | 4,837,819  | 0  | 0
+L69: PENN ENTERTAINMENT INC  | COM  | 707569109  |    | 2,715,575  | 180,677  | SH  |    | OTR  | 2  | 180,677  | 0  | 0
+L70: PENN ENTERTAINMENT INC  | COM  | 707569109  |    | 15,419,938  | 1,025,944  | SH  |    | OTR  | 1  | 1,025,944  | 0  | 0
+L71: PG&E CORP  | COM  | 69331C108  |    | 98,288,196  | 5,594,092  | SH  |    | SOLE  |    | 5,594,092  | 0  | 0
+L72: PG&E CORP  | COM  | 69331C108  |    | 18,251,013  | 1,038,760  | SH  |    | OTR  | 1  | 1,038,760  | 0  | 0
+L73: RESIDEO TECHNOLOGIES INC  | COM  | 76118Y104  |    | 44,667,233  | 1,325,044  | SH  |    | SOLE  |    | 1,325,044  | 0  | 0
+L74: RESIDEO TECHNOLOGIES INC  | COM  | 76118Y104  |    | 8,424,331  | 249,906  | SH  |    | OTR  | 1  | 249,906  | 0  | 0
+L75: ROIVANT SCIENCES LTD  | SHS  | G76279101  |    | 4,734,761  | 170,930  | SH  |    | OTR  | 2  | 170,930  | 0  | 0
+L76: ROIVANT SCIENCES LTD  | SHS  | G76279101  |    | 45,558,993  | 1,644,729  | SH  |    | SOLE  |    | 1,644,729  | 0  | 0
+L77: ROIVANT SCIENCES LTD  | SHS  | G76279101  |    | 9,335,177  | 337,010  | SH  |    | OTR  | 1  | 337,010  | 0  | 0
+L78: SCHEIN HENRY INC  | COM  | 806407102  |    | 37,250,191  | 505,430  | SH  |    | SOLE  |    | 505,430  | 0  | 0
+L79: SCHEIN HENRY INC  | COM  | 806407102  |    | 6,918,219  | 93,870  | SH  |    | OTR  | 1  | 93,870  | 0  | 0
+L80: SLIDE INS HLDGS INC  | COM  | 831349105  |    | 4,995,360  | 277,520  | SH  |    | OTR  | 1  | 277,520  | 0  | 0
+L81: SLIDE INS HLDGS INC  | COM  | 831349105  |    | 25,363,980  | 1,409,110  | SH  |    | SOLE  |    | 1,409,110  | 0  | 0
+L82: SLM CORP  | COM  | 78442P106  |    | 7,128,460  | 332,950  | SH  |    | OTR  | 1  | 332,950  | 0  | 0
+L83: SLM CORP  | COM  | 78442P106  |    | 37,871,935  | 1,768,890  | SH  |    | SOLE  |    | 1,768,890  | 0  | 0
+L84: SOTERA HEALTH CO  | COM  | 83601L102  |    | 24,931,237  | 1,738,580  | SH  |    | SOLE  |    | 1,738,580  | 0  | 0
+L85: SOTERA HEALTH CO  | COM  | 83601L102  |    | 4,690,614  | 327,100  | SH  |    | OTR  | 1  | 327,100  | 0  | 0
+L86: SPDR GOLD TR  | GOLD SHS  | 78463V107  |    | 42,861,617  | 99,611  | SH  |    | SOLE  |    | 99,611  | 0  | 0
+L87: SPECTRUM BRANDS HOLDINGS INC  | COM  | 84790A105  |    | 7,684,552  | 104,268  | SH  |    | OTR  | 1  | 104,268  | 0  | 0
+L88: SPECTRUM BRANDS HOLDINGS INC  | COM  | 84790A105  |    | 40,246,907  | 546,091  | SH  |    | SOLE  |    | 546,091  | 0  | 0
+L89: STUBHUB HLDGS INC  | CL A  | 86384P109  |    | 4,184,357  | 670,570  | SH  |    | OTR  | 1  | 670,570  | 0  | 0
+L90: STUBHUB HLDGS INC  | CL A  | 86384P109  |    | 22,230,811  | 3,562,630  | SH  |    | SOLE  |    | 3,562,630  | 0  | 0
+L91: TD SYNNEX CORPORATION  | COM  | 87162W100  |    | 12,977,173  | 76,920  | SH  |    | OTR  | 1  | 76,920  | 0  | 0
+L92: TD SYNNEX CORPORATION  | COM  | 87162W100  |    | 67,924,333  | 402,610  | SH  |    | SOLE  |    | 402,610  | 0  | 0
+L93: TEVA PHARMACEUTICAL INDS LTD  | SPONSORED ADS  | 881624209  |    | 14,415,342  | 478,597  | SH  |    | OTR  | 1  | 478,597  | 0  | 0
+L94: TEVA PHARMACEUTICAL INDS LTD  | SPONSORED ADS  | 881624209  |    | 73,255,816  | 2,432,132  | SH  |    | SOLE  |    | 2,432,132  | 0  | 0
+L95: THE CIGNA GROUP  | COM  | 125523100  |    | 20,032,925  | 75,100  | SH  |    | SOLE  |    | 75,100  | 0  | 0
+L96: THE CIGNA GROUP  | COM  | 125523100  |    | 3,547,775  | 13,300  | SH  |    | OTR  | 1  | 13,300  | 0  | 0
+L97: TRIPADVISOR INC  | COM  | 896945201  |    | 134,529  | 12,620  | SH  |    | OTR  | 1  | 12,620  | 0  | 0
+L98: TRIPADVISOR INC  | COM  | 896945201  |    | 16,545,130  | 1,552,076  | SH  |    | SOLE  |    | 1,552,076  | 0  | 0
+L99: VERSANT MEDIA GROUP INC  | COM CL A  | 925283103  |    | 93,243,940  | 2,518,745  | SH  |    | SOLE  |    | 2,518,745  | 0  | 0
+L100: VERSANT MEDIA GROUP INC  | COM CL A  | 925283103  |    | 18,875,387  | 509,870  | SH  |    | OTR  | 1  | 509,870  | 0  | 0
+L101: VIATRIS INC  | COM  | 92556V106  |    | 20,533,174  | 1,519,850  | SH  |    | SOLE  |    | 1,519,850  | 0  | 0
+L102: VIATRIS INC  | COM  | 92556V106  |    | 4,022,197  | 297,720  | SH  |    | OTR  | 1  | 297,720  | 0  | 0
+L103: VICTORIAS SECRET AND CO  | COMMON STOCK  | 926400102  |    | 16,397,532  | 353,700  | SH  |    | OTR  | 1  | 353,700  | 0  | 0
+L104: VICTORIAS SECRET AND CO  | COMMON STOCK  | 926400102  |    | 88,231,842  | 1,903,189  | SH  |    | SOLE  |    | 1,903,189  | 0  | 0
+L105: WEATHERFORD INTL PLC  | ORD SHS  | G48833118  |    | 13,782,292  | 145,721  | SH  |    | SOLE  |    | 145,721  | 0  | 0
+L106: ZIM INTEGRATED SHIPPING SERV  | SHS  | M9T951109  |    | 1,503,268  | 57,050  | SH  |    | OTR  | 1  | 57,050  | 0  | 0
+L107: ZIM INTEGRATED SHIPPING SERV  | SHS  | M9T951109  |    | 7,838,493  | 297,476  | SH  |    | SOLE  |    | 297,476  | 0  | 0
+

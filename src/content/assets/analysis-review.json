@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-10-11T18:55:47.868848+00:00",
+  "filings": 31,
+  "rawRows": 2136,
+  "managers": 15,
+  "changes": 957,
+  "scaleUnresolved": [
+    "0001061768-26-000007",
+    "0001061768-26-000010",
+    "0001536411-26-000004",
+    "0001536411-26-000006"
+  ],
+  "flaggedChanges": [
+    {
+      "manager": "Greenlight Capital",
+      "issuer": "VERSIGENT PLC",
+      "cusip": "G9600F104",
+      "action": "New",
+      "warning": "Versigent spun off from Aptiv April 1, 2026; newly disclosed holding may be distributed stock; excluded from purchase rankings."
+    },
+    {
+      "manager": "Soros Fund Management",
+      "issuer": "T1 ENERGY INC",
+      "cusip": "35834F104",
+      "action": "Reduced",
+      "warning": "Possible split or corporate action; excluded pending verification"
+    },
+    {
+      "manager": "Soros Fund Management",
+      "issuer": "HONEYWELL AEROSPACE INC",
+      "cusip": "43849R105",
+      "action": "New",
+      "warning": "Honeywell Aerospace spin-off: newly disclosed holding may be distributed stock; excluded from purchase rankings."
+    },
+    {
+      "manager": "Soros Fund Management",
+      "issuer": "HONEYWELL INTL INC",
+      "cusip": "438516106",
+      "action": "Exited",
+      "warning": "Honeywell reverse split and CUSIP replacement; apparent exit excluded from trade rankings."
+    },
+    {
+      "manager": "Soros Fund Management",
+      "issuer": "HONEYWELL INTL INC",
+      "cusip": "438516205",
+      "action": "New",
+      "warning": "Honeywell 1-for-2 reverse split and new CUSIP; apparent new position excluded from trade rankings."
+    },
+    {
+      "manager": "Soros Fund Management",
+      "issuer": "HUMANA INC",
+      "cusip": "444859102",
+      "action": "Reduced",
+      "warning": "Possible split or corporate action; excluded pending verification"
+    },
+    {
+      "manager": "Soros Fund Management",
+      "issuer": "CANTOR EQUITY PARTNERS II IN",
+      "cusip": "G1827P106",
+      "action": "Exited",
+      "warning": "Possible identifier or share-class change; excluded from activity rankings"
+    },
+    {
+      "manager": "Soros Fund Management",
+      "issuer": "VERSIGENT PLC",
+      "cusip": "G9600F104",
+      "action": "New",
+      "warning": "Versigent spun off from Aptiv April 1, 2026; newly disclosed holding may be distributed stock; excluded from purchase rankings."
+    }
+  ]
+}

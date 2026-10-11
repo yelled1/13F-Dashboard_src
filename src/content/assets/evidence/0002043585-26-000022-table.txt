@@ -1,0 +1,27 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1709323/000204358526000022/xslForm13F_X02/13fhciq226.xml)
+citeturn71view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn33view0","id":5}); Total lines: 24
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 908,899,121  | 2,543,300  | SH  |    | SOLE  |    | 2,543,300  | 0  | 0
+L17: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 866,117,829  | 2,451,300  | SH  |    | SOLE  |    | 2,451,300  | 0  | 0
+L18: APPLE INC  | COM  | 037833100  |    | 32,003,216  | 110,600  | SH  |    | SOLE  |    | 110,600  | 0  | 0
+L19: BERKSHIRE HATHAWAY INC DEL  | CL B NEW  | 084670702  |    | 554,591,244  | 1,108,318  | SH  |    | SOLE  |    | 1,108,318  | 0  | 0
+L20: CROCS INC  | COM  | 227046109  |    | 107,018,900  | 887,093  | SH  |    | SOLE  |    | 887,093  | 0  | 0
+L21: EAST WEST BANCORP INC  | COM  | 27579R104  |    | 358,399,151  | 2,776,351  | SH  |    | SOLE  |    | 2,776,351  | 0  | 0
+L22: PDD HOLDINGS INC  | SPON ADS  | 722304102  |    | 820,858,157  | 10,761,119  | SH  |    | SOLE  |    | 10,761,119  | 0  | 0
+L23: TENCENT MUSIC ENTERTAINM  | SPON ADS  | 88034P109  |    | 55,033,481  | 6,590,836  | SH  |    | SOLE  |    | 6,590,836  | 0  | 0
+

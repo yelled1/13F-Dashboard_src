@@ -1,0 +1,49 @@
+EDGAR Filing Documents for 0001061768-26-000007 (https://www.sec.gov/Archives/edgar/data/1061768/000106176826000007/0001061768-26-000007-index.htm)
+citeturn44view0 [wordlim: 200] Crawled: 3 days ago; Content type: text/html; Source: open({"ref_id":"https://www.sec.gov/Archives/edgar/data/1061768/000106176826000007/0001061768-26-000007-index.htm","lineno":null}); Total lines: 49
+L0: cite0†iframe†www.googletagmanager.com L1: 
+L2: This page uses Javascript. Your browser either doesn't support Javascript or you have it turned off. To see this page as it is meant to appear please use a Javascript enabled browser.
+L3: # Filing Detail
+L4: 
+L5:   * cite1†SEC Home »
+L6:   * cite2†Company Search »
+L7:   * Current Page
+L8: 
+L9: Form 13F-HR - Quarterly report filed by institutional managers, Holdings:
+L10: 
+L11: SEC Accession No. 0001061768-26-000007
+L12: 
+L13: Filing Date
+L14: 
+L15: 2026-05-14
+L16: 
+L17: Accepted
+L18: 
+L19: 2026-05-14 16:15:00
+L20: 
+L21: Documents
+L22: 
+L23: 2
+L24: 
+L25: Period of Report
+L26: 
+L27: 2026-03-31
+L28: 
+L29: Effectiveness Date
+L30: 
+L31: 2026-05-14
+L32: 
+L33: Document Format Files
+L34: Seq  | Description  | Document  | Type  | Size
+L35: --- | --- | --- | --- | ---
+L36: 1  |  | cite3†primary_doc.html | 13F-HR  |
+L37: 1  |  | cite4†primary_doc.xml | 13F-HR  | 1968
+L38: 2  |  | cite5†BGLLCQ12026.html | INFORMATION TABLE  |
+L39: 2  |  | cite6†BGLLCQ12026.xml | INFORMATION TABLE  | 11876
+L40:    | Complete submission text file  | cite7†0001061768-26-000007.txt |    | 15025
+L41: 
+L42: Mailing Address 10 ST JAMES AVE SUITE 1700 BOSTON MA 02116
+L43: 
+L44: Business Address 10 ST JAMES AVE SUITE 1700 BOSTON MA 02116 617-210-8300
+L45: BAUPOST GROUP LLC/MA (Filer) CIK: cite8†0001061768 (see all company filings) L46: 
+L47: EIN.: 043402144 | State of Incorp.: DE
+L48: Type: 13F-HR | Act: 34 | File No.: cite9†028-07120 | Film No.: 26979089

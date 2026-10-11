@@ -1,0 +1,49 @@
+EDGAR Filing Documents for 0000919574-26-005485 (https://www.sec.gov/Archives/edgar/data/1061165/000091957426005485/0000919574-26-005485-index.html)
+citeturn44view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn42view4","id":6}); Total lines: 49
+L0: cite0†iframe†www.googletagmanager.com L1: 
+L2: This page uses Javascript. Your browser either doesn't support Javascript or you have it turned off. To see this page as it is meant to appear please use a Javascript enabled browser.
+L3: # Filing Detail
+L4: 
+L5:   * cite1†SEC Home »
+L6:   * cite2†Company Search »
+L7:   * Current Page
+L8: 
+L9: Form 13F-HR - Quarterly report filed by institutional managers, Holdings:
+L10: 
+L11: SEC Accession No. 0000919574-26-005485
+L12: 
+L13: Filing Date
+L14: 
+L15: 2026-08-14
+L16: 
+L17: Accepted
+L18: 
+L19: 2026-08-14 16:06:46
+L20: 
+L21: Documents
+L22: 
+L23: 2
+L24: 
+L25: Period of Report
+L26: 
+L27: 2026-06-30
+L28: 
+L29: Effectiveness Date
+L30: 
+L31: 2026-08-14
+L32: 
+L33: Document Format Files
+L34: Seq  | Description  | Document  | Type  | Size
+L35: --- | --- | --- | --- | ---
+L36: 1  |  | cite3†primary_doc.html | 13F-HR  |
+L37: 1  |  | cite4†primary_doc.xml | 13F-HR  | 2147
+L38: 2  |  | cite5†infotable.html | INFORMATION TABLE  |
+L39: 2  |  | cite6†infotable.xml | INFORMATION TABLE  | 16158
+L40:    | Complete submission text file  | cite7†0000919574-26-005485.txt |    | 19492
+L41: 
+L42: Mailing Address TWO GREENWICH PLZ SUITE 220 GREENWICH CT 06830
+L43: 
+L44: Business Address TWO GREENWICH PLZ SUITE 220 GREENWICH CT 06830 2036181400
+L45: LONE PINE CAPITAL LLC (Filer) CIK: cite8†0001061165 (see all company filings) L46: 
+L47: EIN.: 061484476 | State of Incorp.: DE
+L48: Type: 13F-HR | Act: 34 | File No.: cite9†028-11152 | Film No.: 261281348

@@ -1,0 +1,41 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1061768/000106176826000007/xslForm13F_X02/BGLLCQ12026.xml)
+citeturn108view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn44view0","id":5}); Total lines: 38
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 338,819  | 1,181,131  | SH  |    | SOLE  |    | 1,181,131  | 0  | 0
+L17: AMAZON COM INC  | COM  | 023135106  |    | 649,543  | 3,118,754  | SH  |    | SOLE  |    | 3,118,754  | 0  | 0
+L18: AMERICOLD REALTY TRUST INC  | COM  | 03064D108  |    | 89,168  | 7,780,800  | SH  |    | SOLE  |    | 7,780,800  | 0  | 0
+L19: AON PLC  | SHS CL A  | G0403H108  |    | 248,218  | 769,000  | SH  |    | SOLE  |    | 769,000  | 0  | 0
+L20: DNOW INC  | COM  | 67011P100  |    | 43,174  | 3,625,000  | SH  |    | SOLE  |    | 3,625,000  | 0  | 0
+L21: EAGLE MATLS INC  | COM  | 26969P108  |    | 169,134  | 892,763  | SH  |    | SOLE  |    | 892,763  | 0  | 0
+L22: ELEVANCE HEALTH INC FORMERLY  | COM  | 036752103  |    | 373,301  | 1,275,154  | SH  |    | SOLE  |    | 1,275,154  | 0  | 0
+L23: FERGUSON ENTERPRISES INC  | COMMON STOCK NEW  | 31488V107  |    | 336,457  | 1,442,411  | SH  |    | SOLE  |    | 1,442,411  | 0  | 0
+L24: GDS HLDGS LTD  | SPONSORED ADS  | 36165L108  |    | 122,676  | 3,044,818  | SH  |    | SOLE  |    | 3,044,818  | 0  | 0
+L25: GENUINE PARTS CO  | COM  | 372460105  |    | 157,604  | 1,490,348  | SH  |    | SOLE  |    | 1,490,348  | 0  | 0
+L26: GRUPO AEROMEXICO SAB DE CV  | SPONSORED ADS  | 40054J109  |    | 68,371  | 4,880,188  | SH  |    | SOLE  |    | 4,880,188  | 0  | 0
+L27: HERBALIFE LTD  | COM SHS  | G4412G101  |    | 136,305  | 9,259,844  | SH  |    | SOLE  |    | 9,259,844  | 0  | 0
+L28: LIBERTY GLOBAL LTD  | COM CL C  | G61188127  |    | 157,150  | 13,397,247  | SH  |    | SOLE  |    | 13,397,247  | 0  | 0
+L29: MOLINA HEALTHCARE INC  | COM  | 60855R100  |    | 84,460  | 633,609  | SH  |    | SOLE  |    | 633,609  | 0  | 0
+L30: NORWEGIAN CRUISE LINE HLDGS  | SHS  | G66721104  |    | 67,881  | 3,630,000  | SH  |    | SOLE  |    | 3,630,000  | 0  | 0
+L31: RESTAURANT BRANDS INTL INC  | COM  | 76131D103  |    | 597,208  | 8,080,112  | SH  |    | SOLE  |    | 8,080,112  | 0  | 0
+L32: TELEFLEX INCORPORATED  | COM  | 879369106  |    | 190,778  | 1,595,000  | SH  |    | SOLE  |    | 1,595,000  | 0  | 0
+L33: UNION PAC CORP  | COM  | 907818108  |    | 373,876  | 1,540,995  | SH  |    | SOLE  |    | 1,540,995  | 0  | 0
+L34: VAXCYTE INC  | COM  | 92243G108  |    | 46,488  | 800,000  | SH  |    | SOLE  |    | 800,000  | 0  | 0
+L35: VISA INC  | COM CL A  | 92826C839  |    | 211,978  | 701,355  | SH  |    | SOLE  |    | 701,355  | 0  | 0
+L36: WESCO INTL INC  | COM  | 95082P105  |    | 393,159  | 1,436,881  | SH  |    | SOLE  |    | 1,436,881  | 0  | 0
+L37: WILLIS TOWERS WATSON PLC LTD  | SHS  | G96629103  |    | 259,632  | 893,126  | SH  |    | SOLE  |    | 893,126  | 0  | 0
+

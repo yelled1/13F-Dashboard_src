@@ -1,0 +1,20 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/2026053/000117266126002339/xslForm13F_X02/infotable.xml)
+citeturn107view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn43view0","id":5}); Total lines: 17
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: HOWARD HUGHES HOLDINGS INC  | COM  | 44267T102  |    | 569,340,000  | 9,000,000  | SH  |    | SOLE  |    | 9,000,000  | 0  | 0
+

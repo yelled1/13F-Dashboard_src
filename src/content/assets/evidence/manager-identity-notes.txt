@@ -1,0 +1,191 @@
+SEC FORM 13F-NT (https://www.sec.gov/Archives/edgar/data/1336528/000117266126003777/xslForm13F_X02/primary_doc.xml)
+citeturn45view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn41view1","lineno":null}); Total lines: 43
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F COVER PAGE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: Report for the Calendar Year or Quarter Ended:  | 06-30-2026
+L14: Check here if Amendment  |     | Amendment Number:
+L15: This Amendment (Check only one.):  |     | is a restatement.
+L16:  |     | adds new holdings entries.
+L17: Institutional Investment Manager Filing this Report:
+L18: Name:  | Pershing Square Capital Management, L.P.
+L19: Address:  | 787 11th Avenue
+L20:  | 9th Floor
+L21:  | New York, NY  10019
+L22: Form 13F File Number:  | 028-11694
+L23: CRD Number (if applicable):  | 000132982
+L24: SEC File Number (if applicable):  | 801-63688
+L25: The institutional investment manager filing this report and the person by whom it is signed hereby represent that the person signing the report is authorized to submit it, that all information contained herein is true, correct and complete, and that it is understood that all required items, statements, schedules, lists, and tables, are considered integral parts of this form.
+L26: Person Signing this Report on Behalf of Reporting Manager:
+L27: Name:  | William A Ackman
+L28: Title:  | Authorized Signatory
+L29: Phone:  | 212-813-3700
+L30: Signature, Place, and Date of Signing:
+L31: /s/ William A Ackman  | New York,  NY  | 08-14-2026
+L32: [Signature]  | [City, State]  | [Date]
+L33: Holdings of this reporting manager are now included in the report of its public parent company.
+L34: Report Type (Check only one.):
+L35:     | 13F HOLDINGS REPORT. (Check here if all holdings of this reporting manager are reported in this report.)
+L36: X  | 13F NOTICE. (Check here if no holdings reported are in this report, and all holdings are reported by other reporting manager(s).)
+L37:     | 13F COMBINATION REPORT. (Check here if a portion of the holdings for this reporting manager are reported in this report and a portion are reported by other reporting manager(s).)
+L38: List of Other Managers Reporting for this Manager:
+L39: [If there are no entries in this list, omit this section.]
+L40:  |  | Name  | Form 13F File No.  | CRD No. (if applicable)  | SEC File No. (if applicable)  | CIK
+L41:  | PERSHING SQUARE INC.  | 028-25746  |    |    | 0002026053
+L42: * * *
+--------------------------------------------------------------------------------
+GreenLight : Disclaimer (https://www.greenlightcapital.com/disclaimer)
+citeturn45view1 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://www.greenlightcapital.com/disclaimer","lineno":null}); Total lines: 145
+L0: [Input] [Input] [Input]
+L1: 
+L2: [Input] [Input]
+L3: 
+L4: [Input]
+L5: 
+L6:   * cite0†Home L7: 
+L8:   * cite0†Home L9: 
+L10: DME CAPITAL MANAGEMENT, LP
+L11: GREENLIGHT MASTERS, LLC
+L12: TERMS AND CONDITIONS OF USE
+L13: 
+L14: 1. INTRODUCTION
+L15: These Terms and Conditions of Use (these "Terms") describe the terms and conditions under which DME Capital Management, LP d/b/a Greenlight Capital and Greenlight Masters, LLC (collectively with their affiliates and predecessor entity, “Greenlight,” “we,” or “us”), will permit persons who visit this Website (the "Greenlight Site" or the “site”) to use the site and the services that Greenlight makes available on or through it (the "Services"), including, without limitation, (1) persons who are authorized to use specified secure areas of this site ("Authorized Users") in conjunction with separate written subscription agreements with Greenlight (the "Subscription Agreements") and (2) other persons who visit the Greenlight Site but who are not authorized to use such secure areas (Authorized Users and other visitors collectively referred to as "you").
+L16: Please read these Terms carefully and refer to them as often as necessary.
+L17: These Terms, and if applicable, the cite1†Privacy and Information Security Notice , the cite2†Data Protection Information and Disclosures to EU Investors , and the Subscription Agreement(s), provide all of the Greenlight requirements and comprise the entire agreement between you and Greenlight with respect to the Greenlight Site and the Services.
+L18: The information on our privacy practices at Section 6 of these Terms apply to any visitors to our Site, including Authorized Users and other visitors who are not Authorized Users.
+L19: 2. ACCEPTANCE OF TERMS THROUGH USE
+L20: By using the Greenlight Site, you signify your agreement to all terms, conditions, and notices contained or referenced in these Terms and, if applicable, other activities referenced in the cite3†Privacy and Information Security Notice , the cite4†Data Protection Information and Disclosures to EU Investors . If you do not agree to these Terms, you are not permitted to use the Greenlight Site. Greenlight reserves the right, at its discretion, to update or revise these Terms.
+L21: Please check these Terms periodically for changes. Your continued use of the Greenlight Site following the posting of any changes to these Terms constitutes acceptance of those changes.
+L22: 3. USER CONDUCT
+L23: 
+L24: If you are an Authorized User, your user name and password will be your identity for purposes of interacting with the Greenlight Site. You will use your password solely in accordance with this Agreement and notify Greenlight if you learn of or suspect any loss, theft or unauthorized use of your password.
+L25: You agree not to use the Greenlight Site for any unlawful purpose. You agree not to attempt to gain access to any area of the site and any information for which you have not previously received authorization in writing.
+L26: You also acknowledge and agree that Greenlight has put into place security measures designed to prevent unauthorized access to the information of other Authorized Users, and should you gain access to any information for which you have not received prior authorization, you will not view, download, print, harvest or collect, or attempt to view, download, print, harvest or collect, any such information.
+L27: You also agree that you will not upload or attempt to upload any content (including text, communications, software, images, sounds, data, or other information) that contains software viruses or any other computer code, files, or programs that are designed or intended to disrupt, damage, or limit the functioning of any software, hardware, or telecommunications equipment or to damage or obtain unauthorized access to any data or other information of any third party.
+L28: You acknowledge and agree that, although Greenlight has implemented and uses its best efforts to maintain security measures designed to prevent the unauthorized access by visitors and other Authorized Users to the information that you are authorized to access and use, no security measures are available that can be 100% guaranteed to prevent such unauthorized access. Greenlight therefore does not warrant that such security measures will prevent such unauthorized access in each and every instance.
+L29: You further agree that you will not harvest or collect, or attempt to harvest or collect, information about other Authorized Users and other visitors to the Greenlight Site or use such information for the purpose of transmitting or facilitating transmission of unsolicited bulk electronic mail or communications.
+L30: Greenlight may monitor and record activity on our site. We may investigate any compliance or suspected or actual non-compliance with these Terms. We may report any activity that we suspect may violate any law or regulation to regulators, law enforcement officials or other persons or entities that we deem appropriate.  We may issue warnings, suspend or terminate your use of the Greenlight Site, deny access to you to all or part of this site or take any other action that we deem appropriate.
+L31: Any Personal Information (as defined in Section 6 below) collected during such monitoring will be used in accordance with the Terms. By using this site, you accept Greenlight’s right to access, archive, and/or monitor usage to ensure service quality, or to evaluate the site, the security of the site, and compliance with these Terms, compliance with applicable laws, rules or regulations for any other reason.
+L32: 4. THIRD PARTY SITES
+L33: The Greenlight Site may link you to other sites on the Internet. These sites may contain information or material that some people may find inappropriate or offensive. These other sites are not under the control of Greenlight, and you acknowledge that Greenlight is not responsible for the accuracy, copyright compliance, legality, decency, or any other aspect of the content of such sites.
+L34: Greenlight does not review or monitor any websites linked form or to the website and your following links form or to such websites is at your sole risk. Accordingly, the inclusion of such a link does not imply endorsement of the site by Greenlight or any association with its operators.
+L35: 5. PROPRIETARY RIGHTS
+L36: You acknowledge and agree that all content and materials available on the Greenlight Site are protected by copyrights, trademarks, service marks, patents, trade secrets, or other proprietary rights and laws. Except as may be expressly authorized by Greenlight under a separate written agreement, you agree not to sell, license, rent, modify, distribute, copy, reproduce, transmit, publicly display, publicly perform, publish, adapt, edit, or create derivative works from such materials or content.
+L37: Notwithstanding the foregoing sentence, and unless Greenlight grants you broader rights under such separate written agreement, you are granted a limited license to print or download one copy of the materials or content on the Greenlight Site on any single computer for your personal, non-commercial use, provided you keep intact all copyright and other proprietary notices; subject, however, to any express terms and conditions displayed with such materials or content.
+L38: Systematic retrieval of data or other content from the Greenlight Site to create or compile, directly or indirectly, a collection, compilation, database or directory without written permission from Greenlight is prohibited. In addition, use of the content or materials for any purpose not expressly permitted in these Terms is prohibited. Except as expressly provided above, all rights are reserved.
+L39: As discussed above, reproduction, copying, or redistribution for commercial purposes of any materials or design elements on the Greenlight Site is strictly prohibited without the express written permission of Greenlight or as provided in a separate written agreement with Greenlight. Among other things, except to the extent required for the limited purpose of reviewing material on the Greenlight Site, electronic reproduction, adaptation, distribution, performance or display is prohibited.
+L40: Use of any of Greenlight's trademarks as metatags on other Web sites also is strictly prohibited. You may not display this Web site in frames (or any of the content or materials via in-line links) without our express written permission. Permission to use certain content or materials in a manner prohibited by this Section 5 is granted only when certain limited criteria are met.
+L41: 6. PRIVACY
+L42: 
+L43: This section describes our privacy practices with respect to the information that we may collect in connection with any visitors’, including Authorized Users, use of this Site. Specifically, this section describes the types of Personal Information we collect, how we may use the information and the purposes for which we may use it, with whom we may share it and the choices available to you.
+L44: For additional information on our privacy practices related to Personal Information we collect from Authorized Users and how we use such information, please review the cite5†Privacy and Information Security Notice and the cite6†Data Protection Information and Disclosures to EU Investors .
+L45: 
+L46: Information Greenlight Collects for Your Use of the Site
+L47: In general, we collect Personal Information about you when you communicate with us and when you use the Greenlight Site.
+L48: When we use the term “Personal Information” we mean information that we directly associate with a specific person, or that can reasonably be used to identify a specific person such as a name, address, telephone number, email address, or Internet Protocol (IP) address.  The Site collects some information from you that is voluntarily provided by you, and other information that is collected by the Site automatically.
+L49: Information You Provide to Us
+L50: 
+L51: Through your use of the Greenlight Site and interactions with Greenlight, you may provide Greenlight with information such as name, title, address, phone number, email address or other elements of Personal Information. You may also be asked to provide information used to create your online account, such as a username or password.
+L52: In addition, the information listed above, if you are job applicant and apply for a position with Greenlight, we may collect additional information about you including, but not limited to, demographic information, education, work history, and any other relevant information you share with on through your application.
+L53: 
+L54: Information Collected Automatically form Your Use of the Site
+L55: When you visit the Greenlight Site, we may automatically log certain information about you. This may include may include information about the type of browser you use, the server name and IP address through which you access the Internet, the date and time you access the site, the pages you access while at the Greenlight Site, Internet service provider information, device type, and the Internet address of the site, if any, from which you linked directly to, or depart from, the site.
+L56: Greenlight uses cookies to store and track information about Authorized Users. A "cookie" is a small amount of data that is sent to your browser from a Web server and stored on your computer's hard drive. Use of the secure areas of our Web Site requires that Authorized Users accept cookies. Greenlight uses session cookies in order to uniquely identify an Authorized User so that the Authorized User can login and have access to the secure area for which the Authorized User has authorization.
+L57: Unlike most cookies, however, this session cookie is not retained after the Authorized User's browser is closed. If you wish to disable the storage of cookies on your computer, you may do so by using the settings on your browser or device. Most browsers will tell you how to stop accepting new cookies, how to be notified when you receive a new cookie, and how to disable existing cookies.
+L58: Please note, however, that without cookies, you may not be able to use some or all of the features of the Greenlight Site. For more information on deleting or controlling cookies, visit cite7†www.aboutcookies.org†www.aboutcookies.org .
+L59: How We Use and Share Personal Information Collected from Your Use of the Site
+L60: 
+L61: Use of Personal Information
+L62: The Personal Information that you provide to us through your use of this site is used for our business purposes and the purpose for which you provided it only, subject to these Terms, including, without limitation, to respond to your requests or correspondence, to contact you about the site, to request feedback regarding ways to improve the site and/or to inform you about our activities, products and services or those of our affiliates.
+L63: We may analyze your information, including tracking data, to provide you with useful information and improve our services through enhanced features and functions on the site.  For example, your information may be used to, without limitation, compile statistical, demographic or aggregated information about visitors to the site generally, or for load-balancing metrics, and also may be used to create reports on user demographics and the traffic patterns of the site.
+L64: Disclosure of Personal Information
+L65: We may disclose your Personal Information collected from your use of this site: (i) to our affiliates, agents, consultants and contractors; (ii) to service providers who assist us in running the site and our business; (iii) when we believe that such disclosure is required by law; (iv) to enforce these Terms; (v) to protect the rights, property, security or safety of Greenlight, site users or the public; (vi) to respond to an emergency; or (vii) as otherwise stated in these Terms.
+L66: In addition, we may disclose information to certain third parties if you have requested or authorized the disclosure of such information. We may also share aggregated or deidentified information in our sole discretion. Additionally, in the event of a corporate restructuring (such as a sale, merger, or other transfer of some or all of our asset), we may share your Personal Information with a third party.
+L67: We reserve the right to use or disclose any information in aggregate form, for any purpose, in our sole judgment.
+L68: How Your Personal Information is Protected
+L69: Unfortunately, no data transmission over the Internet can be guaranteed to be 100% secure. As a result, while Greenlight strives to protect your personally identifiable information, it cannot ensure or warrant the security of any information that you transmit to it, and you do so at your own risk. Once Greenlight receives your transmission, it makes its best effort within the Greenlight Site to ensure the security of the information on Greenlight's systems.
+L70: To prevent unauthorized access, maintain data accuracy, and ensure the correct use of information, Greenlight has put in place appropriate physical, electronic, and managerial procedures to safeguard and secure the information it collects online from visitors to the Site. However, we cannot ensure or warrant the security of any information that users transmit to the Site.
+L71: We are not liable for any breach of our systems or interception of our transmission, and we hereby fully disclaim, to the fullest extent possible under law, any liability associated with any claim relating to a breach of security, data or information.
+L72: Retention of Your Personal Information
+L73: 
+L74: To the extent permitted by applicable law, we retain Personal Information we obtain about you from your use of this Site as long as it is needed for the purposes for which we obtained it, in accordance with the provisions of these Terms or we have another lawful basis for retaining the data beyond the period for which it is necessary to serve the original purpose for collecting the data.
+L75: 
+L76: Children
+L77: This site is not directed to children under 13.  We do not knowingly attempt to solicit or receive Personal Information from children under 13.  If we discover that we have received Personal Information from an individual reasonably believed to be under the age of 13, we will delete such information from its systems.  If you are the parent or legal guardian and you believe we may have inadvertently collected Personal Information from a child under 13, please contact us to request the child's information be deleted by contacting us at info@greenlightcapital.com
+L78: External Links
+L79: 
+L80: Providers and/or third parties linked to the Greenlight Site have separate privacy and data collection practices. Greenlight has no responsibility or liability for these independent policies. For more information regarding each provider, its site, and its privacy policies, return to that provider's home page and click on its information link.
+L81: 
+L82: Consent of Data Transfer of Non-U.S. Residents
+L83: Greenlight is located in the United States, its services are provided primarily in the United States, and its data is stored in the United States.  Data protection laws in the United States may be different from those of your country of residence.  If you voluntarily submit Personal Information to us while located or residing in a country outside the United States, you understand that you are voluntarily agreeing to the use and processing of such information as provided under these Terms, including transfer of your information to the United States, a jurisdiction which may not offer the same framework for the protection of Personal Information as the jurisdiction in which you are located.
+L84: EU Based Users and the EU General Data Protection Regulation (“GDPR”)
+L85: If the processing of your Personal Information is subject to the EU General Data Protection Regulation (“GDPR”), whenever we use or share Personal Information, we ensure that we have identified a legal basis under which such processing may occur.  When we use your Personal Information in connection with a request, order, transaction, or to provide you with services that you requested (such as use of the Site or to register for events), we do this because it is necessary for the performance of an agreement with you.  Further, to the extent the GDPR is implicated, where we use your Personal Information in relation to improvement, development, or marketing of our products or services, for reasons of safety and security, or to satisfy regulatory requirements, other than in connection with our agreement or request, we do this on the basis of our (or a third-party’s) legitimate interests or with your consent, as required.
+L86: Access, Modification, Erasure, or Restriction of Personal Information
+L87: 
+L88: If the processing of your Personal Information is subject to the GDPR, you may have the right to access or modify your Personal Information, including the right to:
+L89:   * obtain confirmation that we hold Personal Information about you;
+L90:   * request access to and receive information about the Personal Information we maintain about you;
+L91:   * receive copies of the Personal Information we maintain about you;
+L92:   * update and correct inaccuracies in your Personal Information;
+L93:   * object to the processing of your Personal Information, request portability; and
+L94:   * have the information blocked, anonymized or deleted, as appropriate.
+L95: You may also contact us with the request to withdraw consent for processing or storage of your Personal Information.  These rights are only available if you reside in, or access the Site from certain jurisdictions and may be limited in some circumstances by local laws and regulations.
+L96: 
+L97: 
+L98: 
+L99: Exercising Your Rights under the GDPR
+L100: You can exercise these rights under the GDPR by contacting us at info@greenlightcapital.com. Please put the statement “GDPR Privacy Rights” in the subject line of your request, and include your name, country or region, and enough information to allow us to respond to our request in the body of your e-mail.
+L101: 
+L102: Questions or Concerns About Our Privacy Practices
+L103: If you have any questions or concerns about this Section of our Terms or our privacy practices related to information collected from visitors to our Site, please first contact us at info@greenlightcapital.com and provide us the opportunity to make it right.  Complaints regarding the processing of your Personal Information by Greenlight may also be made directly to the UK data protection regulator – the Information Commissioner’s Office – by writing to the following address:
+L104: Information Commissioner's Office
+L105: Wycliffe House
+L106: Water Lane
+L107: Wilmslow
+L108: Cheshire
+L109: SK9 5AF
+L110: 
+L111: 7. DISCLAIMER OF WARRANTIES
+L112: ALL MATERIALS, INFORMATION, SOFTWARE, PRODUCTS, AND SERVICES INCLUDED IN OR AVAILABLE THROUGH THE GREENLIGHT SITE (THE "CONTENT") ARE PROVIDED "AS IS" AND "AS AVAILABLE" FOR YOUR USE. THE CONTENT IS PROVIDED WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NONINFRINGEMENT.
+L113: GREENLIGHT AND ITS LICENSORS DO NOT WARRANT THAT THE CONTENT IS ACCURATE, RELIABLE OR CORRECT; THAT THE GREENLIGHT SITE WILL BE AVAILABLE AT ANY PARTICULAR TIME OR LOCATION; THAT ANY DEFECTS OR ERRORS WILL BE CORRECTED; THAT UNAUTHORIZED ACCESS TO OR MISAPPROPRIATION OF THE CONTENT WILL NOT OCCUR; OR THAT THE CONTENT IS FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS. YOUR USE OF THE GREENLIGHT SITE IS SOLELY AT YOUR RISK.
+L114: BECAUSE SOME JURISDICTIONS DO NOT PERMIT THE EXCLUSION OF CERTAIN WARRANTIES, THESE EXCLUSIONS MAY NOT APPLY TO YOU.
+L115: 8. LIMITATION OF LIABILITY
+L116: UNDER NO CIRCUMSTANCES WILL GREENLIGHT, ITS SUBSIDIARIES, OR ITS LICENSORS BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES THAT RESULT FROM THE USE OF, OR INABILITY TO USE, THE GREENLIGHT SITE, OR THE UNAUTHORIZED ACCESS TO OR THE MISAPPROPRIATION OF ANY CONTENT MADE AVAILABLE ON OR THROUGH THE GREENLIGHT SITE.
+L117: THIS LIMITATION APPLIES WHETHER THE ALLEGED LIABILITY IS BASED ON CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY, OR ANY OTHER BASIS, EVEN IF GREENLIGHT HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. BECAUSE SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, GREENLIGHT'S LIABILITY IN SUCH JURISDICTIONS WILL BE LIMITED TO THE EXTENT PERMITTED BY LAW.
+L118: 9. INDEMNIFICATION
+L119: Upon a request by Greenlight, you agree to defend, indemnify, and hold harmless Greenlight, its subsidiaries and other affiliated companies, and the employees, contractors, officers, and directors of each of them from all liabilities, claims, and expenses, including attorney's fees, that arise from your use or misuse of the Greenlight Site.
+L120: Greenlight reserves the right, at it own expense, to assume the exclusive defense and control of any matter otherwise subject to indemnification by you, in which event you will cooperate with Greenlight in asserting any available defenses.
+L121: 10. INTERNATIONAL USE
+L122: 
+L123: Greenlight Capital and its affiliated companies provide investment management services to clients in the US, the European Union and in many other countries around the world.  Those who access the Greenlight Site do so on their own initiative and are responsible for establishing the legality under any or all applicable jurisdictions and compliance with local laws.
+L124: 
+L125: 11. CHOICE OF LAW AND FORUM
+L126: These Terms will be governed by and construed in accordance with the laws of the State of New York, excluding its conflicts of law rules.
+L127: You expressly agree that the exclusive jurisdiction for any claim or action arising out of or relating to these Terms or your use of the Greenlight Site will be filed only in the state or federal courts located in the State of New York, and you further agree and submit to the exercise of personal jurisdiction of such courts for the purpose of litigating any such claim or action.
+L128: 12. DISPUTE RESOLUTION
+L129: All disputes arising out of or relating to these Terms or your use of the Greenlight Site ("Disputes") will be settled by final and binding arbitration conducted in New York, by a neutral arbitrator, in accordance with these Terms and the then-current commercial arbitration rules of the American Arbitration Association. Each party will bear its own expenses, except that the prevailing party may recover the filing costs and the expenses of the arbitrator from the other party.
+L130: Any award of the arbitrator will be in writing and will state the reasons for the award. Judgment upon an award may be entered in any court having competent jurisdiction. The arbitrator will not have the power to order pre-hearing discovery of documents or the taking of depositions, but may compel attendance of witnesses and the production of documents at the hearing.
+L131: The parties, their representatives and participants and the arbitrator will hold the existence, content and result of the arbitration in confidence, except to the limited extent necessary to enforce a final settlement agreement or to obtain or enforce a judgment on an arbitration decision and award. Any Disputes relating to your failure to pay billed charges for the Services are exempt from the requirement of binding arbitration.
+L132: You agree that Greenlight will be entitled to obtain preliminary injunctive relief to enforce any of these Terms against you pending a final determination in arbitration.
+L133: 13. SEVERABILITY AND INTEGRATION
+L134: Unless otherwise specified herein, this agreement, together with your obligations with respect to the Subscription Agreement(s), if any, under which you are authorized to use the Services (as such obligations are set forth in Section 1 of these Terms), constitutes the entire agreement between you and Greenlight with respect to the Greenlight Site and the Services, and supersedes all other prior or contemporaneous communications and proposals (whether oral, written, or electronic) between you and Greenlight with respect to the Greenlight Site and the Services.
+L135: In the event of a conflict between these Terms and the Subscription Agreement(s), if any, under which you are authorized to use the Services, then the terms of such Subscription Agreement(s) shall govern. If any part of these Terms is held invalid or unenforceable, that portion will be construed in a manner consistent with applicable law to reflect, as nearly as possible, the original intentions of the parties, and the remaining portions will remain in full force and effect.
+L136: 14. TERMINATION
+L137: 
+L138: Greenlight reserves the right, in its sole discretion, to terminate your access to all or part of the Greenlight Site, with or without notice.
+L139: 
+L140: Revised: January 17, 2025
+L141: 
+L142: GREENLIGHT CAPITAL INC. : All Rights Reserved. : Copyright 2026
+L143: 
+L144: cite8†Disclaimer 

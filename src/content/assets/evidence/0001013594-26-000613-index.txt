@@ -1,0 +1,49 @@
+EDGAR Filing Documents for 0001013594-26-000613 (https://www.sec.gov/Archives/edgar/data/1791786/000101359426000613/0001013594-26-000613-index.html)
+citeturn39view0 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: click({"ref_id":"turn18view2","id":7}); Total lines: 49
+L0: cite0†iframe†www.googletagmanager.com L1: 
+L2: This page uses Javascript. Your browser either doesn't support Javascript or you have it turned off. To see this page as it is meant to appear please use a Javascript enabled browser.
+L3: # Filing Detail
+L4: 
+L5:   * cite1†SEC Home »
+L6:   * cite2†Company Search »
+L7:   * Current Page
+L8: 
+L9: Form 13F-HR - Quarterly report filed by institutional managers, Holdings:
+L10: 
+L11: SEC Accession No. 0001013594-26-000613
+L12: 
+L13: Filing Date
+L14: 
+L15: 2026-05-15
+L16: 
+L17: Accepted
+L18: 
+L19: 2026-05-15 16:51:04
+L20: 
+L21: Documents
+L22: 
+L23: 2
+L24: 
+L25: Period of Report
+L26: 
+L27: 2026-03-31
+L28: 
+L29: Effectiveness Date
+L30: 
+L31: 2026-05-15
+L32: 
+L33: Document Format Files
+L34: Seq  | Description  | Document  | Type  | Size
+L35: --- | --- | --- | --- | ---
+L36: 1  |  | cite3†primary_doc.html | 13F-HR  |
+L37: 1  |  | cite4†primary_doc.xml | 13F-HR  | 2707
+L38: 2  | INFORMATION TABLE  | cite5†form13fInfoTable.html | INFORMATION TABLE  |
+L39: 2  | INFORMATION TABLE  | cite6†form13fInfoTable.xml | INFORMATION TABLE  | 16076
+L40:    | Complete submission text file  | cite7†0001013594-26-000613.txt |    | 20042
+L41: 
+L42: Mailing Address 360 S. ROSEMARY AVE, 18TH FLOOR WEST PALM BEACH FL 33401
+L43: Business Address 360 S. ROSEMARY AVE, 18TH FLOOR WEST PALM BEACH FL 33401 212-974-6000
+L44: 
+L45: Elliott Investment Management L.P. (Filer) CIK: cite8†0001791786 (see all company filings) L46: 
+L47: EIN.: 000000000 | State of Incorp.: DE | Fiscal Year End: 1231
+L48: Type: 13F-HR | Act: 34 | File No.: cite9†028-20282 | Film No.: 26989239

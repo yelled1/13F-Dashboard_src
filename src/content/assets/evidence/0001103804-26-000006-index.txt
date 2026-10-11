@@ -1,0 +1,49 @@
+EDGAR Filing Documents for 0001103804-26-000006 (https://www.sec.gov/Archives/edgar/data/1103804/000110380426000006/0001103804-26-000006-index.html)
+citeturn34view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn19view1","id":6}); Total lines: 49
+L0: cite0†iframe†www.googletagmanager.com L1: 
+L2: This page uses Javascript. Your browser either doesn't support Javascript or you have it turned off. To see this page as it is meant to appear please use a Javascript enabled browser.
+L3: # Filing Detail
+L4: 
+L5:   * cite1†SEC Home »
+L6:   * cite2†Company Search »
+L7:   * Current Page
+L8: 
+L9: Form 13F-HR - Quarterly report filed by institutional managers, Holdings:
+L10: 
+L11: SEC Accession No. 0001103804-26-000006
+L12: 
+L13: Filing Date
+L14: 
+L15: 2026-08-14
+L16: 
+L17: Accepted
+L18: 
+L19: 2026-08-14 16:02:11
+L20: 
+L21: Documents
+L22: 
+L23: 2
+L24: 
+L25: Period of Report
+L26: 
+L27: 2026-06-30
+L28: 
+L29: Effectiveness Date
+L30: 
+L31: 2026-08-14
+L32: 
+L33: Document Format Files
+L34: Seq  | Description  | Document  | Type  | Size
+L35: --- | --- | --- | --- | ---
+L36: 1  |  | cite3†primary_doc.html | 13F-HR  |
+L37: 1  |  | cite4†primary_doc.xml | 13F-HR  | 2065
+L38: 2  |  | cite5†Q2202613F.html | INFORMATION TABLE  |
+L39: 2  |  | cite6†Q2202613F.xml | INFORMATION TABLE  | 48549
+L40:    | Complete submission text file  | cite7†0001103804-26-000006.txt |    | 51836
+L41: 
+L42: Mailing Address 600 WASHINGTON BLVD. FLOOR 11 STAMFORD CT 06901
+L43: 
+L44: Business Address 600 WASHINGTON BLVD. FLOOR 11 STAMFORD CT 06901 212-672-7050
+L45: VIKING GLOBAL INVESTORS LP (Filer) CIK: cite8†0001103804 (see all company filings) L46: 
+L47: EIN.: 134055118 | State of Incorp.: DE | Fiscal Year End: 1231
+L48: Type: 13F-HR | Act: 34 | File No.: cite9†028-05515 | Film No.: 261280994

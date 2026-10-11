@@ -1,0 +1,378 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1135730/000091957426005478/xslForm13F_X02/infotable.xml)
+citeturn81view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn36view0","id":5}); Total lines: 227
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ADVANCED MICRO DEVICES INC  | COM  | 007903107  |    | 55,759,808  | 95,987  | SH  |    | DFND  | 7  | 95,987  | 0  | 0
+L17: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 44,352,102  | 125,526  | SH  |    | DFND  | 15,24  | 125,526  | 0  | 0
+L18: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 170,880,754  | 478,162  | SH  |    | DFND  | 15,24  | 478,162  | 0  | 0
+L19: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 734,548,662  | 2,055,429  | SH  |    | DFND  | 1  | 2,055,429  | 0  | 0
+L20: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 128,925,524  | 364,887  | SH  |    | DFND  | 1  | 364,887  | 0  | 0
+L21: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 59,008,220  | 165,118  | SH  |    | DFND  | 2  | 165,118  | 0  | 0
+L22: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 14,818,660  | 41,940  | SH  |    | DFND  | 2  | 41,940  | 0  | 0
+L23: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 657,538,286  | 1,839,937  | SH  |    | DFND  | 3  | 1,839,937  | 0  | 0
+L24: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 95,639,011  | 270,679  | SH  |    | DFND  | 3  | 270,679  | 0  | 0
+L25: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 18,113,656  | 50,686  | SH  |    | DFND  | 4  | 50,686  | 0  | 0
+L26: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 5,354,716  | 15,155  | SH  |    | DFND  | 4  | 15,155  | 0  | 0
+L27: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 79,528,048  | 222,537  | SH  |    | DFND  | 7  | 222,537  | 0  | 0
+L28: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 26,625,535  | 75,356  | SH  |    | DFND  | 7  | 75,356  | 0  | 0
+L29: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 5,247,657  | 14,852  | SH  |    | DFND  | 8  | 14,852  | 0  | 0
+L30: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 15,860,795  | 44,382  | SH  |    | DFND  | 8  | 44,382  | 0  | 0
+L31: AMAZON COM INC  | COM  | 023135106  |    | 1,546,348,490  | 6,487,994  | SH  |    | DFND  | 1  | 6,487,994  | 0  | 0
+L32: AMAZON COM INC  | COM  | 023135106  |    | 105,602,019  | 443,073  | SH  |    | DFND  | 2  | 443,073  | 0  | 0
+L33: AMAZON COM INC  | COM  | 023135106  |    | 743,079,292  | 3,117,728  | SH  |    | DFND  | 3  | 3,117,728  | 0  | 0
+L34: AMAZON COM INC  | COM  | 023135106  |    | 33,050,608  | 138,670  | SH  |    | DFND  | 4  | 138,670  | 0  | 0
+L35: AMAZON COM INC  | COM  | 023135106  |    | 56,199,619  | 235,796  | SH  |    | DFND  | 7  | 235,796  | 0  | 0
+L36: AMAZON COM INC  | COM  | 023135106  |    | 30,662,918  | 128,652  | SH  |    | DFND  | 8  | 128,652  | 0  | 0
+L37: AMAZON COM INC  | COM  | 023135106  |    | 305,763,049  | 1,282,886  | SH  |    | DFND  | 15,24  | 1,282,886  | 0  | 0
+L38: AMC ENTMT HLDGS INC  | CL A NEW  | 00165C302  |    | 433,458  | 228,136  | SH  |    | DFND  | 1  | 228,136  | 0  | 0
+L39: APPLIED MATLS INC  | COM  | 038222105  |    | 203,249,760  | 281,120  | SH  |    | DFND  | 15,24  | 281,120  | 0  | 0
+L40: APPLIED MATLS INC  | COM  | 038222105  |    | 1,055,791,839  | 1,460,293  | SH  |    | DFND  | 1  | 1,460,293  | 0  | 0
+L41: APPLIED MATLS INC  | COM  | 038222105  |    | 69,345,822  | 95,914  | SH  |    | DFND  | 2  | 95,914  | 0  | 0
+L42: APPLIED MATLS INC  | COM  | 038222105  |    | 1,133,060,295  | 1,567,165  | SH  |    | DFND  | 3  | 1,567,165  | 0  | 0
+L43: APPLIED MATLS INC  | COM  | 038222105  |    | 26,777,028  | 37,036  | SH  |    | DFND  | 4  | 37,036  | 0  | 0
+L44: APPLIED MATLS INC  | COM  | 038222105  |    | 541,147,425  | 748,475  | SH  |    | DFND  | 7  | 748,475  | 0  | 0
+L45: APPLIED MATLS INC  | COM  | 038222105  |    | 16,976,040  | 23,480  | SH  |    | DFND  | 8  | 23,480  | 0  | 0
+L46: APPLOVIN CORP  | COM CL A  | 03831W108  |    | 224,181,210  | 435,109  | SH  |    | DFND  | 3  | 435,109  | 0  | 0
+L47: APPLOVIN CORP  | COM CL A  | 03831W108  |    | 379,250,498  | 736,080  | SH  |    | DFND  | 1  | 736,080  | 0  | 0
+L48: ARBOR REALTY TRUST INC  | COM  | 038923108  |    | 22,747,117  | 4,196,885  | SH  |    | DFND  | 1  | 4,196,885  | 0  | 0
+L49: ARGAN INC  | COM  | 04010E109  |    | 21,731,740  | 27,214  | SH  |    | DFND  | 5  | 27,214  | 0  | 0
+L50: ARGAN INC  | COM  | 04010E109  |    | 7,096,714  | 8,887  | SH  |    | DFND  | 6  | 8,887  | 0  | 0
+L51: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 43,928,825  | 22,081  | SH  |    | DFND  | 15,24  | 22,081  | 0  | 0
+L52: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 108,579,656  | 54,578  | SH  |    | DFND  | 1  | 54,578  | 0  | 0
+L53: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 36,675,326  | 18,435  | SH  |    | DFND  | 2  | 18,435  | 0  | 0
+L54: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 228,236,515  | 114,724  | SH  |    | DFND  | 3  | 114,724  | 0  | 0
+L55: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 4,657,279  | 2,341  | SH  |    | DFND  | 4  | 2,341  | 0  | 0
+L56: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 161,021,295  | 80,938  | SH  |    | DFND  | 7  | 80,938  | 0  | 0
+L57: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 4,593,617  | 2,309  | SH  |    | DFND  | 8  | 2,309  | 0  | 0
+L58: BEYOND MEAT INC  | COM  | 08862E109  |    | 224,914  | 299,885  | SH  |    | DFND  | 1  | 299,885  | 0  | 0
+L59: BOOZ ALLEN HAMILTON HLDG COR  | CL A  | 099502106  |    | 65,730,485  | 1,083,410  | SH  |    | DFND  | 1  | 1,083,410  | 0  | 0
+L60: BROADCOM INC  | COM  | 11135F101  |    | 165,088,838  | 437,032  | SH  |    | DFND  | 15,24  | 437,032  | 0  | 0
+L61: BROADCOM INC  | COM  | 11135F101  |    | 1,107,711,078  | 2,932,392  | SH  |    | DFND  | 1  | 2,932,392  | 0  | 0
+L62: BROADCOM INC  | COM  | 11135F101  |    | 56,555,219  | 149,716  | SH  |    | DFND  | 2  | 149,716  | 0  | 0
+L63: BROADCOM INC  | COM  | 11135F101  |    | 455,508,704  | 1,205,847  | SH  |    | DFND  | 3  | 1,205,847  | 0  | 0
+L64: BROADCOM INC  | COM  | 11135F101  |    | 18,604,565  | 49,251  | SH  |    | DFND  | 4  | 49,251  | 0  | 0
+L65: BROADCOM INC  | COM  | 11135F101  |    | 159,619,396  | 422,553  | SH  |    | DFND  | 5  | 422,553  | 0  | 0
+L66: BROADCOM INC  | COM  | 11135F101  |    | 57,265,389  | 151,596  | SH  |    | DFND  | 6  | 151,596  | 0  | 0
+L67: BROADCOM INC  | COM  | 11135F101  |    | 172,355,237  | 456,268  | SH  |    | DFND  | 7  | 456,268  | 0  | 0
+L68: BROADCOM INC  | COM  | 11135F101  |    | 15,931,984  | 42,176  | SH  |    | DFND  | 8  | 42,176  | 0  | 0
+L69: CARIS LIFE SCIENCES INC  | COM  | 142152107  |    | 80,706,531  | 4,528,986  | SH  |    | DFND  | 12  | 4,528,986  | 0  | 0
+L70: CARIS LIFE SCIENCES INC  | COM  | 142152107  |    | 94,285,727  | 5,291,006  | SH  |    | DFND  | 11  | 5,291,006  | 0  | 0
+L71: CARVANA CO  | CL A  | 146869102  |    | 48,204,923  | 732,375  | SH  |    | DFND  | 1  | 732,375  | 0  | 0
+L72: CARVANA CO  | CL A  | 146869102  |    | 153,112,130  | 2,326,225  | SH  |    | DFND  | 3  | 2,326,225  | 0  | 0
+L73: CARVANA CO  | CL A  | 146869102  |    | 14,497,842  | 220,265  | SH  |    | DFND  | 15  | 220,265  | 0  | 0
+L74: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 12,077,208  | 54,648  | SH  |    | DFND  | 15,24  | 54,648  | 0  | 0
+L75: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 95,923,724  | 434,044  | SH  |    | DFND  | 1  | 434,044  | 0  | 0
+L76: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 60,300,292  | 272,852  | SH  |    | SOLE  |    | 272,852  | 0  | 0
+L77: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 1,354,562,482  | 6,129,242  | SH  |    | SOLE  |    | 6,129,242  | 0  | 0
+L78: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 2,581,280  | 11,680  | SH  |    | DFND  | 2  | 11,680  | 0  | 0
+L79: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 16,656,107  | 75,367  | SH  |    | DFND  | 3  | 75,367  | 0  | 0
+L80: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 3,347,045  | 15,145  | SH  |    | DFND  | 4  | 15,145  | 0  | 0
+L81: CEREBRAS SYSTEMS INC  | COM CL A  | 15675D103  |    | 3,989,050  | 18,050  | SH  |    | DFND  | 8  | 18,050  | 0  | 0
+L82: CHARGEPOINT HOLDINGS INC  | COM SHS  | 15961R303  |    | 910,648  | 154,086  | SH  |    | DFND  | 1  | 154,086  | 0  | 0
+L83: COMFORT SYS USA INC  | COM  | 199908104  |    | 8,437,161  | 4,257  | SH  |    | DFND  | 6  | 4,257  | 0  | 0
+L84: COMFORT SYS USA INC  | COM  | 199908104  |    | 26,827,675  | 13,536  | SH  |    | DFND  | 5  | 13,536  | 0  | 0
+L85: CONSTELLATION ENERGY CORP  | COM  | 21037T109  |    | 652,150,822  | 2,625,723  | SH  |    | DFND  | 1  | 2,625,723  | 0  | 0
+L86: CONSTELLATION ENERGY CORP  | COM  | 21037T109  |    | 275,372,786  | 1,108,720  | SH  |    | DFND  | 3  | 1,108,720  | 0  | 0
+L87: CONSTELLATION ENERGY CORP  | COM  | 21037T109  |    | 87,818,913  | 353,581  | SH  |    | DFND  | 5  | 353,581  | 0  | 0
+L88: CONSTELLATION ENERGY CORP  | COM  | 21037T109  |    | 33,567,454  | 135,151  | SH  |    | DFND  | 6  | 135,151  | 0  | 0
+L89: CONSTELLATION ENERGY CORP  | COM  | 21037T109  |    | 101,657,841  | 409,300  | SH  |    | DFND  | 7  | 409,300  | 0  | 0
+L90: DOORDASH INC  | CL A  | 25809K105  |    | 43,292,399  | 234,609  | SH  |    | DFND  | 1  | 234,609  | 0  | 0
+L91: DOORDASH INC  | CL A  | 25809K105  |    | 37,593,374  | 203,725  | SH  |    | DFND  | 3  | 203,725  | 0  | 0
+L92: DOORDASH INC  | CL A  | 25809K105  |    | 15,954,095  | 86,458  | SH  |    | DFND  | 15  | 86,458  | 0  | 0
+L93: EATON CORP PLC  | SHS  | G29183103  |    | 196,656,937  | 461,506  | SH  |    | DFND  | 15,24  | 461,506  | 0  | 0
+L94: EATON CORP PLC  | SHS  | G29183103  |    | 829,570,842  | 1,946,801  | SH  |    | DFND  | 1  | 1,946,801  | 0  | 0
+L95: EATON CORP PLC  | SHS  | G29183103  |    | 66,529,263  | 156,128  | SH  |    | DFND  | 2  | 156,128  | 0  | 0
+L96: EATON CORP PLC  | SHS  | G29183103  |    | 427,726,472  | 1,003,770  | SH  |    | DFND  | 3  | 1,003,770  | 0  | 0
+L97: EATON CORP PLC  | SHS  | G29183103  |    | 20,962,121  | 49,193  | SH  |    | DFND  | 4  | 49,193  | 0  | 0
+L98: EATON CORP PLC  | SHS  | G29183103  |    | 258,475,017  | 606,578  | SH  |    | DFND  | 5  | 606,578  | 0  | 0
+L99: EATON CORP PLC  | SHS  | G29183103  |    | 82,997,097  | 194,774  | SH  |    | DFND  | 6  | 194,774  | 0  | 0
+L100: EATON CORP PLC  | SHS  | G29183103  |    | 213,840,652  | 501,832  | SH  |    | DFND  | 7  | 501,832  | 0  | 0
+L101: EATON CORP PLC  | SHS  | G29183103  |    | 20,382,598  | 47,833  | SH  |    | DFND  | 8  | 47,833  | 0  | 0
+L102: ENPHASE ENERGY INC  | COM  | 29355A107  |    | 76,663,775  | 1,556,941  | SH  |    | DFND  | 1  | 1,556,941  | 0  | 0
+L103: EQUINIX INC  | COM  | 29444U700  |    | 200,426,580  | 192,276  | SH  |    | DFND  | 15,24  | 192,276  | 0  | 0
+L104: EQUINIX INC  | COM  | 29444U700  |    | 483,160,274  | 463,512  | SH  |    | DFND  | 1  | 463,512  | 0  | 0
+L105: EQUINIX INC  | COM  | 29444U700  |    | 68,756,044  | 65,960  | SH  |    | DFND  | 2  | 65,960  | 0  | 0
+L106: EQUINIX INC  | COM  | 29444U700  |    | 441,806,578  | 423,840  | SH  |    | DFND  | 3  | 423,840  | 0  | 0
+L107: EQUINIX INC  | COM  | 29444U700  |    | 20,708,120  | 19,866  | SH  |    | DFND  | 4  | 19,866  | 0  | 0
+L108: EQUINIX INC  | COM  | 29444U700  |    | 92,972,849  | 89,192  | SH  |    | DFND  | 7  | 89,192  | 0  | 0
+L109: EQUINIX INC  | COM  | 29444U700  |    | 19,670,942  | 18,871  | SH  |    | DFND  | 8  | 18,871  | 0  | 0
+L110: FIRST CTZNS BANCSHARES INC D  | CL A  | 31946M103  |    | 290,266,043  | 139,498  | SH  |    | DFND  | 1  | 139,498  | 0  | 0
+L111: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 116,642,271  | 2,088,118  | SH  |    | DFND  | 15,24  | 2,088,118  | 0  | 0
+L112: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 335,411,035  | 6,004,494  | SH  |    | DFND  | 1  | 6,004,494  | 0  | 0
+L113: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 39,342,086  | 704,298  | SH  |    | DFND  | 2  | 704,298  | 0  | 0
+L114: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 253,914,926  | 4,545,559  | SH  |    | DFND  | 3  | 4,545,559  | 0  | 0
+L115: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 14,375,962  | 257,357  | SH  |    | DFND  | 4  | 257,357  | 0  | 0
+L116: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 115,167,344  | 2,061,714  | SH  |    | DFND  | 5  | 2,061,714  | 0  | 0
+L117: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 36,345,365  | 650,651  | SH  |    | DFND  | 6  | 650,651  | 0  | 0
+L118: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 219,967,407  | 3,937,834  | SH  |    | DFND  | 7  | 3,937,834  | 0  | 0
+L119: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 14,041,081  | 251,362  | SH  |    | DFND  | 8  | 251,362  | 0  | 0
+L120: GE VERNOVA INC  | COM  | 36828A101  |    | 81,905,365  | 69,715  | SH  |    | DFND  | 15,24  | 69,715  | 0  | 0
+L121: GE VERNOVA INC  | COM  | 36828A101  |    | 1,476,593,419  | 1,256,825  | SH  |    | DFND  | 1  | 1,256,825  | 0  | 0
+L122: GE VERNOVA INC  | COM  | 36828A101  |    | 27,887,652  | 23,737  | SH  |    | DFND  | 2  | 23,737  | 0  | 0
+L123: GE VERNOVA INC  | COM  | 36828A101  |    | 677,158,758  | 576,374  | SH  |    | DFND  | 3  | 576,374  | 0  | 0
+L124: GE VERNOVA INC  | COM  | 36828A101  |    | 12,256,140  | 10,432  | SH  |    | DFND  | 4  | 10,432  | 0  | 0
+L125: GE VERNOVA INC  | COM  | 36828A101  |    | 396,966,396  | 337,884  | SH  |    | DFND  | 5  | 337,884  | 0  | 0
+L126: GE VERNOVA INC  | COM  | 36828A101  |    | 91,135,065  | 77,571  | SH  |    | DFND  | 6  | 77,571  | 0  | 0
+L127: GE VERNOVA INC  | COM  | 36828A101  |    | 234,073,232  | 199,235  | SH  |    | DFND  | 7  | 199,235  | 0  | 0
+L128: GE VERNOVA INC  | COM  | 36828A101  |    | 7,508,530  | 6,391  | SH  |    | DFND  | 8  | 6,391  | 0  | 0
+L129: GENERAC HLDGS INC  | COM  | 368736104  |    | 114,346,112  | 390,513  | SH  |    | DFND  | 1  | 390,513  | 0  | 0
+L130: HERTZ GLOBAL HLDGS INC  | COM NEW  | 42806J700  |    | 241,954  | 106,823  | SH  |    | DFND  | 1  | 106,823  | 0  | 0
+L131: HERTZ GLOBAL HLDGS INC  | *W EXP 06/30/205  | 42806J148  |    | 511,007  | 468,814  | SH  |    | DFND  | 1  | 468,814  | 0  | 0
+
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1135730/000091957426005478/xslForm13F_X02/infotable.xml)
+citeturn82view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn81view0","lineno":132}); Total lines: 227
+L93: EATON CORP PLC  | SHS  | G29183103  |    | 196,656,937  | 461,506  | SH  |    | DFND  | 15,24  | 461,506  | 0  | 0
+L94: EATON CORP PLC  | SHS  | G29183103  |    | 829,570,842  | 1,946,801  | SH  |    | DFND  | 1  | 1,946,801  | 0  | 0
+L95: EATON CORP PLC  | SHS  | G29183103  |    | 66,529,263  | 156,128  | SH  |    | DFND  | 2  | 156,128  | 0  | 0
+L96: EATON CORP PLC  | SHS  | G29183103  |    | 427,726,472  | 1,003,770  | SH  |    | DFND  | 3  | 1,003,770  | 0  | 0
+L97: EATON CORP PLC  | SHS  | G29183103  |    | 20,962,121  | 49,193  | SH  |    | DFND  | 4  | 49,193  | 0  | 0
+L98: EATON CORP PLC  | SHS  | G29183103  |    | 258,475,017  | 606,578  | SH  |    | DFND  | 5  | 606,578  | 0  | 0
+L99: EATON CORP PLC  | SHS  | G29183103  |    | 82,997,097  | 194,774  | SH  |    | DFND  | 6  | 194,774  | 0  | 0
+L100: EATON CORP PLC  | SHS  | G29183103  |    | 213,840,652  | 501,832  | SH  |    | DFND  | 7  | 501,832  | 0  | 0
+L101: EATON CORP PLC  | SHS  | G29183103  |    | 20,382,598  | 47,833  | SH  |    | DFND  | 8  | 47,833  | 0  | 0
+L102: ENPHASE ENERGY INC  | COM  | 29355A107  |    | 76,663,775  | 1,556,941  | SH  |    | DFND  | 1  | 1,556,941  | 0  | 0
+L103: EQUINIX INC  | COM  | 29444U700  |    | 200,426,580  | 192,276  | SH  |    | DFND  | 15,24  | 192,276  | 0  | 0
+L104: EQUINIX INC  | COM  | 29444U700  |    | 483,160,274  | 463,512  | SH  |    | DFND  | 1  | 463,512  | 0  | 0
+L105: EQUINIX INC  | COM  | 29444U700  |    | 68,756,044  | 65,960  | SH  |    | DFND  | 2  | 65,960  | 0  | 0
+L106: EQUINIX INC  | COM  | 29444U700  |    | 441,806,578  | 423,840  | SH  |    | DFND  | 3  | 423,840  | 0  | 0
+L107: EQUINIX INC  | COM  | 29444U700  |    | 20,708,120  | 19,866  | SH  |    | DFND  | 4  | 19,866  | 0  | 0
+L108: EQUINIX INC  | COM  | 29444U700  |    | 92,972,849  | 89,192  | SH  |    | DFND  | 7  | 89,192  | 0  | 0
+L109: EQUINIX INC  | COM  | 29444U700  |    | 19,670,942  | 18,871  | SH  |    | DFND  | 8  | 18,871  | 0  | 0
+L110: FIRST CTZNS BANCSHARES INC D  | CL A  | 31946M103  |    | 290,266,043  | 139,498  | SH  |    | DFND  | 1  | 139,498  | 0  | 0
+L111: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 116,642,271  | 2,088,118  | SH  |    | DFND  | 15,24  | 2,088,118  | 0  | 0
+L112: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 335,411,035  | 6,004,494  | SH  |    | DFND  | 1  | 6,004,494  | 0  | 0
+L113: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 39,342,086  | 704,298  | SH  |    | DFND  | 2  | 704,298  | 0  | 0
+L114: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 253,914,926  | 4,545,559  | SH  |    | DFND  | 3  | 4,545,559  | 0  | 0
+L115: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 14,375,962  | 257,357  | SH  |    | DFND  | 4  | 257,357  | 0  | 0
+L116: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 115,167,344  | 2,061,714  | SH  |    | DFND  | 5  | 2,061,714  | 0  | 0
+L117: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 36,345,365  | 650,651  | SH  |    | DFND  | 6  | 650,651  | 0  | 0
+L118: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 219,967,407  | 3,937,834  | SH  |    | DFND  | 7  | 3,937,834  | 0  | 0
+L119: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 14,041,081  | 251,362  | SH  |    | DFND  | 8  | 251,362  | 0  | 0
+L120: GE VERNOVA INC  | COM  | 36828A101  |    | 81,905,365  | 69,715  | SH  |    | DFND  | 15,24  | 69,715  | 0  | 0
+L121: GE VERNOVA INC  | COM  | 36828A101  |    | 1,476,593,419  | 1,256,825  | SH  |    | DFND  | 1  | 1,256,825  | 0  | 0
+L122: GE VERNOVA INC  | COM  | 36828A101  |    | 27,887,652  | 23,737  | SH  |    | DFND  | 2  | 23,737  | 0  | 0
+L123: GE VERNOVA INC  | COM  | 36828A101  |    | 677,158,758  | 576,374  | SH  |    | DFND  | 3  | 576,374  | 0  | 0
+L124: GE VERNOVA INC  | COM  | 36828A101  |    | 12,256,140  | 10,432  | SH  |    | DFND  | 4  | 10,432  | 0  | 0
+L125: GE VERNOVA INC  | COM  | 36828A101  |    | 396,966,396  | 337,884  | SH  |    | DFND  | 5  | 337,884  | 0  | 0
+L126: GE VERNOVA INC  | COM  | 36828A101  |    | 91,135,065  | 77,571  | SH  |    | DFND  | 6  | 77,571  | 0  | 0
+L127: GE VERNOVA INC  | COM  | 36828A101  |    | 234,073,232  | 199,235  | SH  |    | DFND  | 7  | 199,235  | 0  | 0
+L128: GE VERNOVA INC  | COM  | 36828A101  |    | 7,508,530  | 6,391  | SH  |    | DFND  | 8  | 6,391  | 0  | 0
+L129: GENERAC HLDGS INC  | COM  | 368736104  |    | 114,346,112  | 390,513  | SH  |    | DFND  | 1  | 390,513  | 0  | 0
+L130: HERTZ GLOBAL HLDGS INC  | COM NEW  | 42806J700  |    | 241,954  | 106,823  | SH  |    | DFND  | 1  | 106,823  | 0  | 0
+L131: HERTZ GLOBAL HLDGS INC  | *W EXP 06/30/205  | 42806J148  |    | 511,007  | 468,814  | SH  |    | DFND  | 1  | 468,814  | 0  | 0
+L132: HUT 8 CORP  | COM  | 44812J104  |    | 1,121,603,127  | 9,715,476  | SH  |    | DFND  | 16  | 9,715,476  | 0  | 0
+L133: INTEL CORP  | COM  | 458140100  |    | 258,432,370  | 1,850,837  | SH  |    | DFND  | 15,24  | 1,850,837  | 0  | 0
+L134: INTEL CORP  | COM  | 458140100  |    | 565,520,071  | 4,050,133  | SH  |    | DFND  | 1  | 4,050,133  | 0  | 0
+L135: INTEL CORP  | COM  | 458140100  |    | 88,122,727  | 631,116  | SH  |    | DFND  | 2  | 631,116  | 0  | 0
+L136: INTEL CORP  | COM  | 458140100  |    | 568,746,501  | 4,073,240  | SH  |    | DFND  | 3  | 4,073,240  | 0  | 0
+L137: INTEL CORP  | COM  | 458140100  |    | 24,291,012  | 173,967  | SH  |    | DFND  | 4  | 173,967  | 0  | 0
+L138: INTEL CORP  | COM  | 458140100  |    | 158,396,272  | 1,134,400  | SH  |    | DFND  | 7  | 1,134,400  | 0  | 0
+L139: INTEL CORP  | COM  | 458140100  |    | 23,783,736  | 170,334  | SH  |    | DFND  | 8  | 170,334  | 0  | 0
+L140: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 46,252,968  | 116,307  | SH  |    | DFND  | 15,24  | 116,307  | 0  | 0
+L141: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 137,091,033  | 344,727  | SH  |    | DFND  | 1  | 344,727  | 0  | 0
+L142: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 16,381,632  | 41,193  | SH  |    | DFND  | 2  | 41,193  | 0  | 0
+L143: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 105,734,363  | 265,878  | SH  |    | DFND  | 3  | 265,878  | 0  | 0
+L144: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 5,258,125  | 13,222  | SH  |    | DFND  | 4  | 13,222  | 0  | 0
+L145: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 4,922,085  | 12,377  | SH  |    | DFND  | 8  | 12,377  | 0  | 0
+L146: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 2,080,299,031  | 4,800,727  | SH  |    | DFND  | 1  | 4,800,727  | 0  | 0
+L147: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 73,411,735  | 169,413  | SH  |    | DFND  | 2  | 169,413  | 0  | 0
+L148: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 1,079,113,032  | 2,490,280  | SH  |    | DFND  | 3  | 2,490,280  | 0  | 0
+L149: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 25,930,034  | 59,839  | SH  |    | DFND  | 4  | 59,839  | 0  | 0
+L150: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 598,209,465  | 1,380,494  | SH  |    | DFND  | 7  | 1,380,494  | 0  | 0
+L151: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 18,377,525  | 42,410  | SH  |    | DFND  | 8  | 42,410  | 0  | 0
+L152: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 215,989,005  | 498,440  | SH  |    | DFND  | 15,24  | 498,440  | 0  | 0
+L153: LUCID GROUP INC  | COM NEW  | 549498202  |    | 1,976,179  | 295,393  | SH  |    | DFND  | 1  | 295,393  | 0  | 0
+L154: MASTEC INC  | COM  | 576323109  |    | 31,445,815  | 75,580  | SH  |    | DFND  | 6  | 75,580  | 0  | 0
+L155: MASTEC INC  | COM  | 576323109  |    | 88,201,392  | 211,992  | SH  |    | DFND  | 7  | 211,992  | 0  | 0
+L156: MASTEC INC  | COM  | 576323109  |    | 95,559,829  | 229,678  | SH  |    | DFND  | 5  | 229,678  | 0  | 0
+L157: MEDICAL PROPERTIES TRUST INC  | COM  | 58463J304  |    | 20,907,339  | 4,525,398  | SH  |    | DFND  | 1  | 4,525,398  | 0  | 0
+L158: META PLATFORMS INC  | CL A  | 30303M102  |    | 396,671,634  | 704,205  | SH  |    | DFND  | 3  | 704,205  | 0  | 0
+L159: META PLATFORMS INC  | CL A  | 30303M102  |    | 1,026,225,943  | 1,821,843  | SH  |    | DFND  | 1  | 1,821,843  | 0  | 0
+L160: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 422,044,207  | 365,631  | SH  |    | DFND  | 15,24  | 365,631  | 0  | 0
+L161: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 1,491,474,269  | 1,292,114  | SH  |    | DFND  | 1  | 1,292,114  | 0  | 0
+L162: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 83,682,562  | 72,497  | SH  |    | DFND  | 2  | 72,497  | 0  | 0
+L163: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 1,118,553,182  | 969,040  | SH  |    | DFND  | 3  | 969,040  | 0  | 0
+L164: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 15,884,185  | 13,761  | SH  |    | DFND  | 4  | 13,761  | 0  | 0
+L165: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 484,831,812  | 420,026  | SH  |    | DFND  | 7  | 420,026  | 0  | 0
+L166: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 10,619,468  | 9,200  | SH  |    | DFND  | 8  | 9,200  | 0  | 0
+L167: MICROSOFT CORP  | COM  | 594918104  |    | 925,095,941  | 2,480,017  | SH  |    | DFND  | 1  | 2,480,017  | 0  | 0
+L168: MICROSOFT CORP  | COM  | 594918104  |    | 119,435,782  | 320,186  | SH  |    | DFND  | 3  | 320,186  | 0  | 0
+L169: MICROSOFT CORP  | COM  | 594918104  |    | 50,807,562  | 136,206  | SH  |    | DFND  | 15  | 136,206  | 0  | 0
+L170: NATERA INC  | COM  | 632307104  |    | 80,563,646  | 296,790  | SH  |    | DFND  | 15,24  | 296,790  | 0  | 0
+L171: NATERA INC  | COM  | 632307104  |    | 220,214,627  | 811,253  | SH  |    | DFND  | 1  | 811,253  | 0  | 0
+L172: NATERA INC  | COM  | 632307104  |    | 28,501,164  | 104,996  | SH  |    | DFND  | 2  | 104,996  | 0  | 0
+L173: NATERA INC  | COM  | 632307104  |    | 183,153,287  | 674,722  | SH  |    | DFND  | 3  | 674,722  | 0  | 0
+L174: NATERA INC  | COM  | 632307104  |    | 9,438,317  | 34,770  | SH  |    | DFND  | 4  | 34,770  | 0  | 0
+L175: NATERA INC  | COM  | 632307104  |    | 149,285,013  | 549,954  | SH  |    | DFND  | 7  | 549,954  | 0  | 0
+L176: NATERA INC  | COM  | 632307104  |    | 8,850,627  | 32,605  | SH  |    | DFND  | 8  | 32,605  | 0  | 0
+L177: NETFLIX INC.  | COM  | 64110L106  |    | 336,323,988  | 4,710,420  | SH  |    | DFND  | 1  | 4,710,420  | 0  | 0
+L178: NOVAVAX INC  | COM NEW  | 670002401  |    | 36,144,408  | 3,836,986  | SH  |    | DFND  | 1  | 3,836,986  | 0  | 0
+L179: NU HLDGS LTD  | ORD SHS CL A  | G6683N103  |    | 391,896,575  | 29,333,576  | SH  |    | DFND  | 1  | 29,333,576  | 0  | 0
+L180: NVIDIA CORPORATION  | COM  | 67066G104  |    | 383,361,035  | 1,915,943  | SH  |    | DFND  | 3  | 1,915,943  | 0  | 0
+L181: NVIDIA CORPORATION  | COM  | 67066G104  |    | 17,150,914  | 85,716  | SH  |    | DFND  | 7  | 85,716  | 0  | 0
+L182: NVIDIA CORPORATION  | COM  | 67066G104  |    | 811,072,418  | 4,053,538  | SH  |    | DFND  | 1  | 4,053,538  | 0  | 0
+L183: OLAPLEX HLDGS INC  | COM  | 679369108  |    | 2,593,184  | 1,264,968  | SH  |    | DFND  | 1  | 1,264,968  | 0  | 0
+L184: PAYPAL HLDGS INC  | COM  | 70450Y103  |    | 53,698,216  | 1,243,590  | SH  |    | DFND  | 1  | 1,243,590  | 0  | 0
+L185: PELOTON INTERACTIVE INC  | CL A COM  | 70614W100  |    | 14,775,000  | 2,500,000  | SH  |    | DFND  | 1  | 2,500,000  | 0  | 0
+L186: PINTEREST INC  | CL A  | 72352L106  |    | 25,189,313  | 1,197,780  | SH  |    | DFND  | 1  | 1,197,780  | 0  | 0
+L187: PLUG PWR INC  | COM NEW  | 72919P202  |    | 6,897,609  | 2,545,243  | SH  |    | DFND  | 1  | 2,545,243  | 0  | 0
+L188: QUALCOMM INC  | COM  | 747525103  |    | 256,361,384  | 1,387,312  | SH  |    | DFND  | 1  | 1,387,312  | 0  | 0
+L189: QUANTUMSCAPE CORP  | COM CL A  | 74767V109  |    | 32,470,162  | 4,294,995  | SH  |    | DFND  | 1  | 4,294,995  | 0  | 0
+L190: REDDIT INC  | CL A  | 75734B100  |    | 484,269,280  | 2,789,891  | SH  |    | DFND  | 1  | 2,789,891  | 0  | 0
+L191: RINGCENTRAL INC  | CL A  | 76680R206  |    | 16,034,462  | 411,351  | SH  |    | DFND  | 1  | 411,351  | 0  | 0
+L192: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 1,958,896,231  | 11,464,920  | SH  |    | DFND  | 12  | 11,464,920  | 0  | 0
+L193: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 259,412,808  | 1,518,277  | SH  |    | DFND  | 15  | 1,518,277  | 0  | 0
+L194: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 86,792,950  | 507,977  | SH  |    | DFND  | 1  | 507,977  | 0  | 0
+L195: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 167,425,714  | 979,900  | SH  |    | DFND  | 20  | 979,900  | 0  | 0
+L196: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 43,773,307  | 256,194  | SH  |    | DFND  | 3  | 256,194  | 0  | 0
+L197: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 632,805,639  | 3,703,650  | SH  |    | DFND  | 5  | 3,703,650  | 0  | 0
+L198: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 2,396,312  | 14,025  | SH  |    | DFND  | 6  | 14,025  | 0  | 0
+L199: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 19,962,770  | 116,837  | SH  |    | DFND  | 7  | 116,837  | 0  | 0
+L200: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 534,406,659  | 1,163,955  | SH  |    | DFND  | 1  | 1,163,955  | 0  | 0
+L201: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 52,769,647  | 114,934  | SH  |    | DFND  | 3  | 114,934  | 0  | 0
+L202: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 14,574,164  | 31,743  | SH  |    | DFND  | 15  | 31,743  | 0  | 0
+L203: SPROUTS FMRS MKT INC  | COM  | 85208M102  |    | 101,815,120  | 1,203,773  | SH  |    | DFND  | 1  | 1,203,773  | 0  | 0
+L204: STITCH FIX INC  | COM CL A  | 860897107  |    | 3,022,383  | 735,373  | SH  |    | DFND  | 1  | 735,373  | 0  | 0
+L205: SYNOPSYS INC  | COM  | 871607107  |    | 66,231,581  | 148,478  | SH  |    | DFND  | 7  | 148,478  | 0  | 0
+L206: SYNOPSYS INC  | COM  | 871607107  |    | 75,380,031  | 168,987  | SH  |    | DFND  | 3  | 168,987  | 0  | 0
+L207: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 289,374,468  | 605,931  | SH  |    | DFND  | 15,24  | 605,931  | 0  | 0
+L208: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 1,649,077,387  | 3,453,059  | SH  |    | DFND  | 1  | 3,453,059  | 0  | 0
+L209: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 99,368,467  | 208,071  | SH  |    | DFND  | 2  | 208,071  | 0  | 0
+L210: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 1,237,588,748  | 2,591,429  | SH  |    | DFND  | 3  | 2,591,429  | 0  | 0
+L211: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 35,498,733  | 74,332  | SH  |    | DFND  | 4  | 74,332  | 0  | 0
+
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1135730/000091957426005478/xslForm13F_X02/infotable.xml)
+citeturn83view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn81view0","lineno":212}); Total lines: 227
+L109: EQUINIX INC  | COM  | 29444U700  |    | 19,670,942  | 18,871  | SH  |    | DFND  | 8  | 18,871  | 0  | 0
+L110: FIRST CTZNS BANCSHARES INC D  | CL A  | 31946M103  |    | 290,266,043  | 139,498  | SH  |    | DFND  | 1  | 139,498  | 0  | 0
+L111: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 116,642,271  | 2,088,118  | SH  |    | DFND  | 15,24  | 2,088,118  | 0  | 0
+L112: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 335,411,035  | 6,004,494  | SH  |    | DFND  | 1  | 6,004,494  | 0  | 0
+L113: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 39,342,086  | 704,298  | SH  |    | DFND  | 2  | 704,298  | 0  | 0
+L114: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 253,914,926  | 4,545,559  | SH  |    | DFND  | 3  | 4,545,559  | 0  | 0
+L115: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 14,375,962  | 257,357  | SH  |    | DFND  | 4  | 257,357  | 0  | 0
+L116: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 115,167,344  | 2,061,714  | SH  |    | DFND  | 5  | 2,061,714  | 0  | 0
+L117: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 36,345,365  | 650,651  | SH  |    | DFND  | 6  | 650,651  | 0  | 0
+L118: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 219,967,407  | 3,937,834  | SH  |    | DFND  | 7  | 3,937,834  | 0  | 0
+L119: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 14,041,081  | 251,362  | SH  |    | DFND  | 8  | 251,362  | 0  | 0
+L120: GE VERNOVA INC  | COM  | 36828A101  |    | 81,905,365  | 69,715  | SH  |    | DFND  | 15,24  | 69,715  | 0  | 0
+L121: GE VERNOVA INC  | COM  | 36828A101  |    | 1,476,593,419  | 1,256,825  | SH  |    | DFND  | 1  | 1,256,825  | 0  | 0
+L122: GE VERNOVA INC  | COM  | 36828A101  |    | 27,887,652  | 23,737  | SH  |    | DFND  | 2  | 23,737  | 0  | 0
+L123: GE VERNOVA INC  | COM  | 36828A101  |    | 677,158,758  | 576,374  | SH  |    | DFND  | 3  | 576,374  | 0  | 0
+L124: GE VERNOVA INC  | COM  | 36828A101  |    | 12,256,140  | 10,432  | SH  |    | DFND  | 4  | 10,432  | 0  | 0
+L125: GE VERNOVA INC  | COM  | 36828A101  |    | 396,966,396  | 337,884  | SH  |    | DFND  | 5  | 337,884  | 0  | 0
+L126: GE VERNOVA INC  | COM  | 36828A101  |    | 91,135,065  | 77,571  | SH  |    | DFND  | 6  | 77,571  | 0  | 0
+L127: GE VERNOVA INC  | COM  | 36828A101  |    | 234,073,232  | 199,235  | SH  |    | DFND  | 7  | 199,235  | 0  | 0
+L128: GE VERNOVA INC  | COM  | 36828A101  |    | 7,508,530  | 6,391  | SH  |    | DFND  | 8  | 6,391  | 0  | 0
+L129: GENERAC HLDGS INC  | COM  | 368736104  |    | 114,346,112  | 390,513  | SH  |    | DFND  | 1  | 390,513  | 0  | 0
+L130: HERTZ GLOBAL HLDGS INC  | COM NEW  | 42806J700  |    | 241,954  | 106,823  | SH  |    | DFND  | 1  | 106,823  | 0  | 0
+L131: HERTZ GLOBAL HLDGS INC  | *W EXP 06/30/205  | 42806J148  |    | 511,007  | 468,814  | SH  |    | DFND  | 1  | 468,814  | 0  | 0
+L132: HUT 8 CORP  | COM  | 44812J104  |    | 1,121,603,127  | 9,715,476  | SH  |    | DFND  | 16  | 9,715,476  | 0  | 0
+L133: INTEL CORP  | COM  | 458140100  |    | 258,432,370  | 1,850,837  | SH  |    | DFND  | 15,24  | 1,850,837  | 0  | 0
+L134: INTEL CORP  | COM  | 458140100  |    | 565,520,071  | 4,050,133  | SH  |    | DFND  | 1  | 4,050,133  | 0  | 0
+L135: INTEL CORP  | COM  | 458140100  |    | 88,122,727  | 631,116  | SH  |    | DFND  | 2  | 631,116  | 0  | 0
+L136: INTEL CORP  | COM  | 458140100  |    | 568,746,501  | 4,073,240  | SH  |    | DFND  | 3  | 4,073,240  | 0  | 0
+L137: INTEL CORP  | COM  | 458140100  |    | 24,291,012  | 173,967  | SH  |    | DFND  | 4  | 173,967  | 0  | 0
+L138: INTEL CORP  | COM  | 458140100  |    | 158,396,272  | 1,134,400  | SH  |    | DFND  | 7  | 1,134,400  | 0  | 0
+L139: INTEL CORP  | COM  | 458140100  |    | 23,783,736  | 170,334  | SH  |    | DFND  | 8  | 170,334  | 0  | 0
+L140: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 46,252,968  | 116,307  | SH  |    | DFND  | 15,24  | 116,307  | 0  | 0
+L141: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 137,091,033  | 344,727  | SH  |    | DFND  | 1  | 344,727  | 0  | 0
+L142: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 16,381,632  | 41,193  | SH  |    | DFND  | 2  | 41,193  | 0  | 0
+L143: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 105,734,363  | 265,878  | SH  |    | DFND  | 3  | 265,878  | 0  | 0
+L144: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 5,258,125  | 13,222  | SH  |    | DFND  | 4  | 13,222  | 0  | 0
+L145: INTUITIVE SURGICAL INC  | COM NEW  | 46120E602  |    | 4,922,085  | 12,377  | SH  |    | DFND  | 8  | 12,377  | 0  | 0
+L146: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 2,080,299,031  | 4,800,727  | SH  |    | DFND  | 1  | 4,800,727  | 0  | 0
+L147: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 73,411,735  | 169,413  | SH  |    | DFND  | 2  | 169,413  | 0  | 0
+L148: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 1,079,113,032  | 2,490,280  | SH  |    | DFND  | 3  | 2,490,280  | 0  | 0
+L149: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 25,930,034  | 59,839  | SH  |    | DFND  | 4  | 59,839  | 0  | 0
+L150: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 598,209,465  | 1,380,494  | SH  |    | DFND  | 7  | 1,380,494  | 0  | 0
+L151: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 18,377,525  | 42,410  | SH  |    | DFND  | 8  | 42,410  | 0  | 0
+L152: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 215,989,005  | 498,440  | SH  |    | DFND  | 15,24  | 498,440  | 0  | 0
+L153: LUCID GROUP INC  | COM NEW  | 549498202  |    | 1,976,179  | 295,393  | SH  |    | DFND  | 1  | 295,393  | 0  | 0
+L154: MASTEC INC  | COM  | 576323109  |    | 31,445,815  | 75,580  | SH  |    | DFND  | 6  | 75,580  | 0  | 0
+L155: MASTEC INC  | COM  | 576323109  |    | 88,201,392  | 211,992  | SH  |    | DFND  | 7  | 211,992  | 0  | 0
+L156: MASTEC INC  | COM  | 576323109  |    | 95,559,829  | 229,678  | SH  |    | DFND  | 5  | 229,678  | 0  | 0
+L157: MEDICAL PROPERTIES TRUST INC  | COM  | 58463J304  |    | 20,907,339  | 4,525,398  | SH  |    | DFND  | 1  | 4,525,398  | 0  | 0
+L158: META PLATFORMS INC  | CL A  | 30303M102  |    | 396,671,634  | 704,205  | SH  |    | DFND  | 3  | 704,205  | 0  | 0
+L159: META PLATFORMS INC  | CL A  | 30303M102  |    | 1,026,225,943  | 1,821,843  | SH  |    | DFND  | 1  | 1,821,843  | 0  | 0
+L160: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 422,044,207  | 365,631  | SH  |    | DFND  | 15,24  | 365,631  | 0  | 0
+L161: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 1,491,474,269  | 1,292,114  | SH  |    | DFND  | 1  | 1,292,114  | 0  | 0
+L162: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 83,682,562  | 72,497  | SH  |    | DFND  | 2  | 72,497  | 0  | 0
+L163: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 1,118,553,182  | 969,040  | SH  |    | DFND  | 3  | 969,040  | 0  | 0
+L164: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 15,884,185  | 13,761  | SH  |    | DFND  | 4  | 13,761  | 0  | 0
+L165: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 484,831,812  | 420,026  | SH  |    | DFND  | 7  | 420,026  | 0  | 0
+L166: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 10,619,468  | 9,200  | SH  |    | DFND  | 8  | 9,200  | 0  | 0
+L167: MICROSOFT CORP  | COM  | 594918104  |    | 925,095,941  | 2,480,017  | SH  |    | DFND  | 1  | 2,480,017  | 0  | 0
+L168: MICROSOFT CORP  | COM  | 594918104  |    | 119,435,782  | 320,186  | SH  |    | DFND  | 3  | 320,186  | 0  | 0
+L169: MICROSOFT CORP  | COM  | 594918104  |    | 50,807,562  | 136,206  | SH  |    | DFND  | 15  | 136,206  | 0  | 0
+L170: NATERA INC  | COM  | 632307104  |    | 80,563,646  | 296,790  | SH  |    | DFND  | 15,24  | 296,790  | 0  | 0
+L171: NATERA INC  | COM  | 632307104  |    | 220,214,627  | 811,253  | SH  |    | DFND  | 1  | 811,253  | 0  | 0
+L172: NATERA INC  | COM  | 632307104  |    | 28,501,164  | 104,996  | SH  |    | DFND  | 2  | 104,996  | 0  | 0
+L173: NATERA INC  | COM  | 632307104  |    | 183,153,287  | 674,722  | SH  |    | DFND  | 3  | 674,722  | 0  | 0
+L174: NATERA INC  | COM  | 632307104  |    | 9,438,317  | 34,770  | SH  |    | DFND  | 4  | 34,770  | 0  | 0
+L175: NATERA INC  | COM  | 632307104  |    | 149,285,013  | 549,954  | SH  |    | DFND  | 7  | 549,954  | 0  | 0
+L176: NATERA INC  | COM  | 632307104  |    | 8,850,627  | 32,605  | SH  |    | DFND  | 8  | 32,605  | 0  | 0
+L177: NETFLIX INC.  | COM  | 64110L106  |    | 336,323,988  | 4,710,420  | SH  |    | DFND  | 1  | 4,710,420  | 0  | 0
+L178: NOVAVAX INC  | COM NEW  | 670002401  |    | 36,144,408  | 3,836,986  | SH  |    | DFND  | 1  | 3,836,986  | 0  | 0
+L179: NU HLDGS LTD  | ORD SHS CL A  | G6683N103  |    | 391,896,575  | 29,333,576  | SH  |    | DFND  | 1  | 29,333,576  | 0  | 0
+L180: NVIDIA CORPORATION  | COM  | 67066G104  |    | 383,361,035  | 1,915,943  | SH  |    | DFND  | 3  | 1,915,943  | 0  | 0
+L181: NVIDIA CORPORATION  | COM  | 67066G104  |    | 17,150,914  | 85,716  | SH  |    | DFND  | 7  | 85,716  | 0  | 0
+L182: NVIDIA CORPORATION  | COM  | 67066G104  |    | 811,072,418  | 4,053,538  | SH  |    | DFND  | 1  | 4,053,538  | 0  | 0
+L183: OLAPLEX HLDGS INC  | COM  | 679369108  |    | 2,593,184  | 1,264,968  | SH  |    | DFND  | 1  | 1,264,968  | 0  | 0
+L184: PAYPAL HLDGS INC  | COM  | 70450Y103  |    | 53,698,216  | 1,243,590  | SH  |    | DFND  | 1  | 1,243,590  | 0  | 0
+L185: PELOTON INTERACTIVE INC  | CL A COM  | 70614W100  |    | 14,775,000  | 2,500,000  | SH  |    | DFND  | 1  | 2,500,000  | 0  | 0
+L186: PINTEREST INC  | CL A  | 72352L106  |    | 25,189,313  | 1,197,780  | SH  |    | DFND  | 1  | 1,197,780  | 0  | 0
+L187: PLUG PWR INC  | COM NEW  | 72919P202  |    | 6,897,609  | 2,545,243  | SH  |    | DFND  | 1  | 2,545,243  | 0  | 0
+L188: QUALCOMM INC  | COM  | 747525103  |    | 256,361,384  | 1,387,312  | SH  |    | DFND  | 1  | 1,387,312  | 0  | 0
+L189: QUANTUMSCAPE CORP  | COM CL A  | 74767V109  |    | 32,470,162  | 4,294,995  | SH  |    | DFND  | 1  | 4,294,995  | 0  | 0
+L190: REDDIT INC  | CL A  | 75734B100  |    | 484,269,280  | 2,789,891  | SH  |    | DFND  | 1  | 2,789,891  | 0  | 0
+L191: RINGCENTRAL INC  | CL A  | 76680R206  |    | 16,034,462  | 411,351  | SH  |    | DFND  | 1  | 411,351  | 0  | 0
+L192: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 1,958,896,231  | 11,464,920  | SH  |    | DFND  | 12  | 11,464,920  | 0  | 0
+L193: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 259,412,808  | 1,518,277  | SH  |    | DFND  | 15  | 1,518,277  | 0  | 0
+L194: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 86,792,950  | 507,977  | SH  |    | DFND  | 1  | 507,977  | 0  | 0
+L195: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 167,425,714  | 979,900  | SH  |    | DFND  | 20  | 979,900  | 0  | 0
+L196: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 43,773,307  | 256,194  | SH  |    | DFND  | 3  | 256,194  | 0  | 0
+L197: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 632,805,639  | 3,703,650  | SH  |    | DFND  | 5  | 3,703,650  | 0  | 0
+L198: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 2,396,312  | 14,025  | SH  |    | DFND  | 6  | 14,025  | 0  | 0
+L199: SPACE EXPLORATION TECHN CORP  | CLASS A COM STK  | 84615Q103  |    | 19,962,770  | 116,837  | SH  |    | DFND  | 7  | 116,837  | 0  | 0
+L200: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 534,406,659  | 1,163,955  | SH  |    | DFND  | 1  | 1,163,955  | 0  | 0
+L201: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 52,769,647  | 114,934  | SH  |    | DFND  | 3  | 114,934  | 0  | 0
+L202: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 14,574,164  | 31,743  | SH  |    | DFND  | 15  | 31,743  | 0  | 0
+L203: SPROUTS FMRS MKT INC  | COM  | 85208M102  |    | 101,815,120  | 1,203,773  | SH  |    | DFND  | 1  | 1,203,773  | 0  | 0
+L204: STITCH FIX INC  | COM CL A  | 860897107  |    | 3,022,383  | 735,373  | SH  |    | DFND  | 1  | 735,373  | 0  | 0
+L205: SYNOPSYS INC  | COM  | 871607107  |    | 66,231,581  | 148,478  | SH  |    | DFND  | 7  | 148,478  | 0  | 0
+L206: SYNOPSYS INC  | COM  | 871607107  |    | 75,380,031  | 168,987  | SH  |    | DFND  | 3  | 168,987  | 0  | 0
+L207: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 289,374,468  | 605,931  | SH  |    | DFND  | 15,24  | 605,931  | 0  | 0
+L208: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 1,649,077,387  | 3,453,059  | SH  |    | DFND  | 1  | 3,453,059  | 0  | 0
+L209: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 99,368,467  | 208,071  | SH  |    | DFND  | 2  | 208,071  | 0  | 0
+L210: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 1,237,588,748  | 2,591,429  | SH  |    | DFND  | 3  | 2,591,429  | 0  | 0
+L211: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 35,498,733  | 74,332  | SH  |    | DFND  | 4  | 74,332  | 0  | 0
+L212: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 308,480,611  | 645,938  | SH  |    | DFND  | 5  | 645,938  | 0  | 0
+L213: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 99,491,203  | 208,328  | SH  |    | DFND  | 6  | 208,328  | 0  | 0
+L214: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 415,559,923  | 870,155  | SH  |    | DFND  | 7  | 870,155  | 0  | 0
+L215: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 28,571,580  | 59,827  | SH  |    | DFND  | 8  | 59,827  | 0  | 0
+L216: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 94,523,042  | 197,925  | SH  |    | DFND  | 9  | 197,925  | 0  | 0
+L217: TESLA INC  | COM  | 88160R101  |    | 6,192,914  | 14,724  | SH  |    | DFND  | 6  | 14,724  | 0  | 0
+L218: TESLA INC  | COM  | 88160R101  |    | 19,027,523  | 45,239  | SH  |    | DFND  | 5  | 45,239  | 0  | 0
+L219: THE TRADE DESK INC  | COM CL A  | 88339J105  |    | 25,078,569  | 1,387,089  | SH  |    | DFND  | 1  | 1,387,089  | 0  | 0
+L220: UIPATH INC  | CL A  | 90364P105  |    | 21,320,038  | 1,961,365  | SH  |    | DFND  | 1  | 1,961,365  | 0  | 0
+L221: UPSTART HLDGS INC  | COM  | 91680M107  |    | 30,857,652  | 870,947  | SH  |    | DFND  | 1  | 870,947  | 0  | 0
+L222: VERTIV HOLDINGS CO  | COM CL A  | 92537N108  |    | 137,374,302  | 410,293  | SH  |    | DFND  | 5  | 410,293  | 0  | 0
+L223: VERTIV HOLDINGS CO  | COM CL A  | 92537N108  |    | 21,766,983  | 65,011  | SH  |    | DFND  | 6  | 65,011  | 0  | 0
+L224: VERTIV HOLDINGS CO  | COM CL A  | 92537N108  |    | 110,922,518  | 331,290  | SH  |    | DFND  | 7  | 331,290  | 0  | 0
+L225: ZILLOW GROUP INC  | CL C CAP STK  | 98954M200  |    | 23,315,344  | 739,700  | SH  |    | DFND  | 1  | 739,700  | 0  | 0
+L226: ZILLOW GROUP INC  | CL A  | 98954M101  |    | 10,295,289  | 328,189  | SH  |    | DFND  | 1  | 328,189  | 0  | 0
+

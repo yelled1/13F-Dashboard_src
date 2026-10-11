@@ -1,0 +1,50 @@
+EDGAR Filing Documents for 0002043585-26-000013 (https://www.sec.gov/Archives/edgar/data/1709323/000204358526000013/0002043585-26-000013-index.htm)
+citeturn33view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.sec.gov/Archives/edgar/data/1709323/000204358526000013/0002043585-26-000013-index.htm","lineno":null}); Total lines: 49
+L0: cite0†iframe†www.googletagmanager.com L1: 
+L2: This page uses Javascript. Your browser either doesn't support Javascript or you have it turned off. To see this page as it is meant to appear please use a Javascript enabled browser.
+L3: # Filing Detail
+L4: 
+L5:   * cite1†SEC Home »
+L6:   * cite2†Company Search »
+L7:   * Current Page
+L8: 
+L9: Form 13F-HR - Quarterly report filed by institutional managers, Holdings:
+L10: 
+L11: SEC Accession No. 0002043585-26-000013
+L12: 
+L13: Filing Date
+L14: 
+L15: 2026-05-15
+L16: 
+L17: Accepted
+L18: 
+L19: 2026-05-15 16:33:54
+L20: 
+L21: Documents
+L22: 
+L23: 2
+L24: 
+L25: Period of Report
+L26: 
+L27: 2026-03-31
+L28: 
+L29: Effectiveness Date
+L30: 
+L31: 2026-05-15
+L32: 
+L33: Document Format Files
+L34: Seq  | Description  | Document  | Type  | Size
+L35: --- | --- | --- | --- | ---
+L36: 1  |  | cite3†primary_doc.html | 13F-HR  |
+L37: 1  |  | cite4†primary_doc.xml | 13F-HR  | 2048
+L38: 2  | HCI 13F Q1 2026  | cite5†13fhciq126.html | INFORMATION TABLE  |
+L39: 2  | HCI 13F Q1 2026  | cite6†13fhciq126.xml | INFORMATION TABLE  | 7627
+L40:    | Complete submission text file  | cite7†0002043585-26-000013.txt |    | 10913
+L41: 
+L42: Mailing Address 1301 2ND AVENUE #2100 SEATTLE WA 98101
+L43: Business Address 1301 2ND AVENUE #2100 SEATTLE WA 98101 206-707-0768
+L44: 
+L45: Himalaya Capital Management LLC (Filer) CIK: cite8†0001709323 (see all company filings) L46: 
+L47: EIN.: 133978548 | State of Incorp.: DE | Fiscal Year End: 1231
+L48: Type: 13F-HR | Act: 34 | File No.: cite9†028-18090 | Film No.: 26988675
+

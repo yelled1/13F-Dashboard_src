@@ -1,0 +1,175 @@
+{
+  "650111107": {
+    "ticker": "NYT",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "07782B104": {
+    "ticker": "BLTE",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "23306J309": {
+    "ticker": "DBVT",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "929740108": {
+    "ticker": "WAB",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G25508105": {
+    "ticker": "CRH",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "69932A204": {
+    "ticker": "PSKY",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "314352105": {
+    "ticker": "FDXF",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "59522J103": {
+    "ticker": "MAA",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "955306105": {
+    "ticker": "WST",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "H42097107": {
+    "ticker": "UBS",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "48251W104": {
+    "ticker": "KKR",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G6683N103": {
+    "ticker": "NU",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "H5919C104": {
+    "ticker": "ONON",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "31946M103": {
+    "ticker": "FCNCA",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "72919P202": {
+    "ticker": "PLUG",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "85208M102": {
+    "ticker": "SFM",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "09581B103": {
+    "ticker": "OWL",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "09681N106": {
+    "ticker": "BOBS",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "69121K104": {
+    "ticker": "OBDC",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "50077B207": {
+    "ticker": "KTOS",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "534187109": {
+    "ticker": "LNC",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "67079K100": {
+    "ticker": "SMR",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "736508847": {
+    "ticker": "POR",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "882508104": {
+    "ticker": "TXN",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G1151C101": {
+    "ticker": "ACN",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "912932100": {
+    "ticker": "UNIT",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "02079K107": {
+    "ticker": "GOOG",
+    "note": "Reviewed issuer alias or specific reported share class",
+    "source": "https://www.sec.gov/Archives/edgar/data/1956564/000195656424000003/xslForm13F_X02/pwmquarter2_2024.xml"
+  },
+  "02079K305": {
+    "ticker": "GOOGL",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "526057302": {
+    "ticker": "LEN-B",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "35137L204": {
+    "ticker": "FOX",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "98954M200": {
+    "ticker": "Z",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G61188127": {
+    "ticker": "LBTYK",
+    "note": "Reviewed issuer alias or specific reported share class",
+    "source": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000125/lbtya-20260731.htm"
+  },
+  "530909308": {
+    "ticker": "LLYVK",
+    "note": "Reviewed issuer alias or specific reported share class",
+    "source": "https://www.sec.gov/Archives/edgar/data/2078416/000110465926057082/tmb-20260331x10q.htm"
+  },
+  "024061103": {
+    "ticker": "DCH",
+    "cik": 1062231,
+    "source": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000045/xslF345X05/wk-form4_1772488666.xml",
+    "note": "Dauch issuer and trading symbol verified in issuer Form 4"
+  },
+  "67080N101": {
+    "ticker": "NUVB",
+    "cik": 1811063,
+    "source": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526296398/d136399dex991.htm",
+    "note": "Ticker verified in issuer announcement filed with SEC"
+  },
+  "G4412G101": {
+    "ticker": "HLF",
+    "cik": 1180262,
+    "source": "https://www.sec.gov/Archives/edgar/data/1180262/000121390026051010/ea0288353-8k_herbalife.htm",
+    "note": "Common share ticker verified in issuer 8-K"
+  },
+  "382550101": {
+    "ticker": "GT",
+    "cik": 42582,
+    "source": "https://www.sec.gov/Archives/edgar/data/42582/000162828026053379/gt-20260805.htm"
+  },
+  "G1890L107": {
+    "ticker": "CPRI",
+    "cik": 1530721,
+    "source": "https://www.sec.gov/Archives/edgar/data/1530721/000153072126000081/cpri-20260627.htm"
+  },
+  "053484101": {
+    "ticker": "AVB",
+    "cik": 915912,
+    "source": "https://www.sec.gov/Archives/edgar/data/915912/000091591226000006/avb-20260320.htm"
+  },
+  "D18190898": {
+    "ticker": "DB",
+    "cik": 1159508,
+    "source": "https://www.sec.gov/Archives/edgar/vprr/1900/19003692.pdf"
+  }
+}

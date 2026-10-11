@@ -1,0 +1,55 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1061165/000091957426003439/xslForm13F_X02/infotable.xml)
+citeturn78view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn35view0","id":5}); Total lines: 52
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 53,935,041  | 187,561  | SH  |    | SOLE  |    | 187,561  | 0  | 0
+L17: AMPHENOL CORP  | CL A  | 032095101  |    | 28,186,663  | 223,084  | SH  |    | SOLE  |    | 223,084  | 0  | 0
+L18: APPLOVIN CORP  | COM CL A  | 03831W108  |    | 583,039,354  | 1,464,923  | SH  |    | SOLE  |    | 1,464,923  | 0  | 0
+L19: ARGAN INC  | COM  | 04010E109  |    | 214,120,433  | 393,134  | SH  |    | SOLE  |    | 393,134  | 0  | 0
+L20: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 865,339,133  | 655,148  | SH  |    | SOLE  |    | 655,148  | 0  | 0
+L21: BOOKING HOLDINGS INC  | COM  | 09857L108  |    | 10,125,820  | 2,405  | SH  |    | SOLE  |    | 2,405  | 0  | 0
+L22: BOSTON SCIENTIFIC CORP  | COM  | 101137107  |    | 6,567,101  | 104,655  | SH  |    | SOLE  |    | 104,655  | 0  | 0
+L23: BROOKFIELD CORP  | CL A LTD VT SH  | 11271J107  |    | 453,626,975  | 11,208,969  | SH  |    | SOLE  |    | 11,208,969  | 0  | 0
+L24: CAPITAL ONE FINL CORP  | COM  | 14040H105  |    | 413,579,026  | 2,267,056  | SH  |    | SOLE  |    | 2,267,056  | 0  | 0
+L25: CARPENTER TECHNOLOGY CORP  | COM  | 144285103  |    | 716,541,051  | 1,817,940  | SH  |    | SOLE  |    | 1,817,940  | 0  | 0
+L26: CARVANA CO  | CL A  | 146869102  |    | 551,645,415  | 1,754,709  | SH  |    | SOLE  |    | 1,754,709  | 0  | 0
+L27: CIENA CORP  | COM NEW  | 171779309  |    | 314,280,726  | 809,522  | SH  |    | SOLE  |    | 809,522  | 0  | 0
+L28: CLEAN HARBORS INC  | COM  | 184496107  |    | 503,196,814  | 1,754,950  | SH  |    | SOLE  |    | 1,754,950  | 0  | 0
+L29: CORNING INC  | COM  | 219350105  |    | 505,556,448  | 3,718,147  | SH  |    | SOLE  |    | 3,718,147  | 0  | 0
+L30: ENTEGRIS INC  | COM  | 29362U104  |    | 365,208,931  | 3,115,054  | SH  |    | SOLE  |    | 3,115,054  | 0  | 0
+L31: HILTON WORLDWIDE HLDGS INC  | COM  | 43300A203  |    | 27,138,836  | 89,249  | SH  |    | SOLE  |    | 89,249  | 0  | 0
+L32: HUT 8 CORP  | COM  | 44812J104  |    | 285,163,591  | 6,078,951  | SH  |    | SOLE  |    | 6,078,951  | 0  | 0
+L33: KKR & CO INC  | COM  | 48251W104  |    | 16,585,990  | 179,308  | SH  |    | SOLE  |    | 179,308  | 0  | 0
+L34: LPL FINL HLDGS INC  | COM  | 50212V100  |    | 616,691,573  | 2,049,967  | SH  |    | SOLE  |    | 2,049,967  | 0  | 0
+L35: MASTEC INC  | COM  | 576323109  |    | 492,600,027  | 1,531,050  | SH  |    | SOLE  |    | 1,531,050  | 0  | 0
+L36: MASTERCARD INCORPORATED  | CL A  | 57636Q104  |    | 28,581,052  | 57,201  | SH  |    | SOLE  |    | 57,201  | 0  | 0
+L37: MCKESSON CORP  | COM  | 58155Q103  |    | 339,414,961  | 392,224  | SH  |    | SOLE  |    | 392,224  | 0  | 0
+L38: MEDLINE INC  | COM CL A  | 58507V107  |    | 524,617,442  | 11,789,156  | SH  |    | SOLE  |    | 11,789,156  | 0  | 0
+L39: NU HLDGS LTD  | ORD SHS CL A  | G6683N103  |    | 546,221,303  | 38,011,225  | SH  |    | SOLE  |    | 38,011,225  | 0  | 0
+L40: PERFORMANCE FOOD GROUP CO  | COM  | 71377A103  |    | 340,769,014  | 3,978,158  | SH  |    | SOLE  |    | 3,978,158  | 0  | 0
+L41: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 33,383,144  | 68,844  | SH  |    | SOLE  |    | 68,844  | 0  | 0
+L42: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 469,591,664  | 1,389,530  | SH  |    | SOLE  |    | 1,389,530  | 0  | 0
+L43: TALEN ENERGY CORP  | COM  | 87422Q109  |    | 580,343,221  | 1,817,947  | SH  |    | SOLE  |    | 1,817,947  | 0  | 0
+L44: TENET HEALTHCARE CORP  | COM NEW  | 88033G407  |    | 426,242,485  | 2,258,717  | SH  |    | SOLE  |    | 2,258,717  | 0  | 0
+L45: TERADYNE INC  | COM  | 880770102  |    | 555,232,819  | 1,872,876  | SH  |    | SOLE  |    | 1,872,876  | 0  | 0
+L46: TERAWULF INC  | COM  | 88080T104  |    | 287,466,235  | 19,921,430  | SH  |    | SOLE  |    | 19,921,430  | 0  | 0
+L47: TRANSDIGM GROUP INC  | COM  | 893641100  |    | 41,348,216  | 35,677  | SH  |    | SOLE  |    | 35,677  | 0  | 0
+L48: US FOODS HLDG CORP  | COM  | 912008109  |    | 350,028,976  | 3,795,998  | SH  |    | SOLE  |    | 3,795,998  | 0  | 0
+L49: VISA INC  | COM CL A  | 92826C839  |    | 28,040,316  | 92,775  | SH  |    | SOLE  |    | 92,775  | 0  | 0
+L50: VISTRA CORP  | COM  | 92840M102  |    | 930,179,653  | 6,187,585  | SH  |    | SOLE  |    | 6,187,585  | 0  | 0
+L51: VULCAN MATLS CO  | COM  | 929160109  |    | 39,259,942  | 144,179  | SH  |    | SOLE  |    | 144,179  | 0  | 0
+

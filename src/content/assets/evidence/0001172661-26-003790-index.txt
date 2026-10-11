@@ -1,0 +1,51 @@
+EDGAR Filing Documents for 0001172661-26-003790 (https://www.sec.gov/Archives/edgar/data/2026053/000117266126003790/0001172661-26-003790-index.html)
+citeturn24view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn18view0","id":7}); Total lines: 51
+L0: cite0†iframe†www.googletagmanager.com L1: 
+L2: This page uses Javascript. Your browser either doesn't support Javascript or you have it turned off. To see this page as it is meant to appear please use a Javascript enabled browser.
+L3: # Filing Detail
+L4: 
+L5:   * cite1†SEC Home »
+L6:   * cite2†Company Search »
+L7:   * Current Page
+L8: 
+L9: Form 13F-HR - Quarterly report filed by institutional managers, Holdings:
+L10: 
+L11: SEC Accession No. 0001172661-26-003790
+L12: 
+L13: Filing Date
+L14: 
+L15: 2026-08-14
+L16: 
+L17: Accepted
+L18: 
+L19: 2026-08-14 16:27:06
+L20: 
+L21: Documents
+L22: 
+L23: 2
+L24: 
+L25: Period of Report
+L26: 
+L27: 2026-06-30
+L28: 
+L29: Effectiveness Date
+L30: 
+L31: 2026-08-14
+L32: 
+L33: Document Format Files
+L34: Seq  | Description  | Document  | Type  | Size
+L35: --- | --- | --- | --- | ---
+L36: 1  |  | cite3†primary_doc.html | 13F-HR  |
+L37: 1  |  | cite4†primary_doc.xml | 13F-HR  | 3679
+L38: 2  |  | cite5†infotable.html | INFORMATION TABLE  |
+L39: 2  |  | cite6†infotable.xml | INFORMATION TABLE  | 8054
+L40:    | Complete submission text file  | cite7†0001172661-26-003790.txt |    | 13127
+L41: 
+L42: Mailing Address 787 ELEVENTH AVENUE 9TH FLOOR NEW YORK NY 10019
+L43: 
+L44: Business Address 787 ELEVENTH AVENUE 9TH FLOOR NEW YORK NY 10019 212-813-3700
+L45: PERSHING SQUARE INC. (Filer) CIK: cite8†0002026053 (see all company filings) L46: 
+L47: EIN.: 992840341 | State of Incorp.: NV | Fiscal Year End: 1231
+L48: Type: 13F-HR | Act: 34 | File No.: cite9†028-25746 | Film No.: 261282349
+L49: SIC: cite10†6282 Investment Advice
+L50: (CF Office: 02 Finance)

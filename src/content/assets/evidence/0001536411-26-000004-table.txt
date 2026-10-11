@@ -1,0 +1,89 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1536411/000153641126000004/xslForm13F_X02/form13f_20260331.xml)
+citeturn60view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn26view1","id":5}); Total lines: 86
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: Adma Biologics Inc  | COM  | 000899104  |    | 13,926  | 1,545,610  | SH  |    | DFND  |    | 1,545,610  | 0  | 0
+L17: Alcoa Corp  | COM  | 013872106  |    | 99,057  | 1,493,390  | SH  |    | DFND  |    | 1,493,390  | 0  | 0
+L18: Almonty Inds Inc  | COM NEW  | 020398707  |    | 6,804  | 469,880  | SH  |    | DFND  |    | 469,880  | 0  | 0
+L19: Amazon Com Inc  | COM  | 023135106  |    | 9,539  | 45,800  | SH  |    | DFND  |    | 45,800  | 0  | 0
+L20: Amazon Com Inc  | COM  | 023135106  |    | 41,654  | 200,000  | SH  | Call  | DFND  |    | 200,000  | 0  | 0
+L21: Arm Holdings Plc  | SPONSORED ADS  | 042068205  |    | 16,142  | 106,700  | SH  |    | DFND  |    | 106,700  | 0  | 0
+L22: Bbb Foods Inc  | CL A COM  | G0896C103  |    | 109,972  | 3,109,202  | SH  |    | DFND  |    | 3,109,202  | 0  | 0
+L23: Belite Bio Inc Sponsored  | ADS  | 07782B104  |    | 16,917  | 106,100  | SH  |    | DFND  |    | 106,100  | 0  | 0
+L24: Bloom Energy Corp  | COM CL A  | 093712107  |    | 18,470  | 136,320  | SH  |    | DFND  |    | 136,320  | 0  | 0
+L25: Broadcom Inc  | COM  | 11135F101  |    | 60,650  | 195,955  | SH  |    | DFND  |    | 195,955  | 0  | 0
+L26: Caris Life Sciences Inc  | COM  | 142152107  |    | 33,873  | 1,894,450  | SH  |    | DFND  |    | 1,894,450  | 0  | 0
+L27: Celestica Inc  | COM  | 15101Q207  |    | 9,373  | 33,275  | SH  |    | DFND  |    | 33,275  | 0  | 0
+L28: Cleveland-Cliffs Inc New  | COM  | 185899101  |    | 19,549  | 2,313,455  | SH  |    | DFND  |    | 2,313,455  | 0  | 0
+L29: Cloudflare Inc  | CL A COM  | 18915M107  |    | 10,840  | 52,535  | SH  |    | DFND  |    | 52,535  | 0  | 0
+L30: Coherent Corp  | COM  | 19247G107  |    | 9,624  | 40,400  | SH  |    | DFND  |    | 40,400  | 0  | 0
+L31: Coupang Inc  | CL A  | 22266T109  |    | 50,362  | 2,667,485  | SH  |    | DFND  |    | 2,667,485  | 0  | 0
+L32: Crh Plc  | ORD  | G25508105  |    | 39,689  | 377,555  | SH  |    | DFND  |    | 377,555  | 0  | 0
+L33: Daktronics Inc  | COM  | 234264109  |    | 11,000  | 562,637  | SH  |    | DFND  |    | 562,637  | 0  | 0
+L34: Dbv Technologies S A Sponsored  | ADS  | 23306J309  |    | 8,008  | 383,363  | SH  |    | DFND  |    | 383,363  | 0  | 0
+L35: Echostar Corp  | CL A  | 278768106  |    | 7,114  | 60,765  | SH  |    | DFND  |    | 60,765  | 0  | 0
+L36: Figure Technology Solutio  | COM CL A  | 349381103  |    | 39,057  | 1,150,415  | SH  |    | DFND  |    | 1,150,415  | 0  | 0
+L37: Global X Fds  | GB MSCI AR ETF  | 37950E259  |    | 36,152  | 387,400  | SH  |    | DFND  |    | 387,400  | 0  | 0
+L38: Humana Inc  | COM  | 444859102  |    | 23,842  | 137,505  | SH  |    | DFND  |    | 137,505  | 0  | 0
+L39: Insmed Inc  | COM PAR $.01  | 457669307  |    | 188,717  | 1,154,090  | SH  |    | DFND  |    | 1,154,090  | 0  | 0
+L40: Intel Corp  | COM  | 458140100  |    | 18,155  | 411,400  | SH  |    | DFND  |    | 411,400  | 0  | 0
+L41: Invesco Exchange Traded Fd T  | S&P500 EQL WGT  | 46137V357  |    | 157,566  | 821,000  | SH  | Call  | DFND  |    | 821,000  | 0  | 0
+L42: Ishares Inc  | MSCI BRAZIL ETF  | 464286400  |    | 131,915  | 3,436,170  | SH  |    | DFND  |    | 3,436,170  | 0  | 0
+L43: Ishares Inc  | MSCI BRAZIL ETF  | 464286400  |    | 162,313  | 4,228,000  | SH  | Call  | DFND  |    | 4,228,000  | 0  | 0
+L44: Ishares S&P Gsci Commodity-  | UNIT BEN INT  | 46428R107  |    | 20,737  | 643,000  | SH  |    | DFND  |    | 643,000  | 0  | 0
+L45: Ishares Tr  | RUSSELL 2000 ETF  | 464287655  |    | 19,592  | 79,000  | SH  | Call  | DFND  |    | 79,000  | 0  | 0
+L46: Jabil Inc  | COM  | 466313103  |    | 21,835  | 82,200  | SH  |    | DFND  |    | 82,200  | 0  | 0
+L47: Jbs N.V.  | CL A SHS  | N4732M103  |    | 11,780  | 655,900  | SH  |    | DFND  |    | 655,900  | 0  | 0
+L48: Lattice Semiconductor Corp  | COM  | 518415104  |    | 29,974  | 323,135  | SH  |    | DFND  |    | 323,135  | 0  | 0
+L49: Linde Plc  | SHS  | G54950103  |    | 20,425  | 41,200  | SH  |    | DFND  |    | 41,200  | 0  | 0
+L50: Lumentum Hldgs Inc  | COM  | 55024U109  |    | 4,893  | 6,963  | SH  |    | DFND  |    | 6,963  | 0  | 0
+L51: Lyondellbasell Industries Nv  | SHS - A -  | N53745100  |    | 10,588  | 131,435  | SH  |    | DFND  |    | 131,435  | 0  | 0
+L52: Mercadolibre Inc  | COM  | 58733R102  |    | 4,782  | 2,766  | SH  |    | DFND  |    | 2,766  | 0  | 0
+L53: Micron Technology Inc  | COM  | 595112103  |    | 7,905  | 23,400  | SH  |    | DFND  |    | 23,400  | 0  | 0
+L54: Natera Inc  | COM  | 632307104  |    | 612,691  | 3,063,606  | SH  |    | DFND  |    | 3,063,606  | 0  | 0
+L55: Newamsterdam Pharma Company  | ORDINARY SHARES  | N62509109  |    | 98,275  | 3,070,146  | SH  |    | DFND  |    | 3,070,146  | 0  | 0
+L56: Nuvation Bio Inc  | COM CL A  | 67080N101  |    | 19,476  | 4,539,800  | SH  |    | DFND  |    | 4,539,800  | 0  | 0
+L57: Olema Pharmaceuticals Inc  | COM  | 68062P106  |    | 14,714  | 986,827  | SH  |    | DFND  |    | 986,827  | 0  | 0
+L58: Option Care Health Inc  | COM NEW  | 68404L201  |    | 50,301  | 1,868,550  | SH  |    | DFND  |    | 1,868,550  | 0  | 0
+L59: Protagonist Therapeutics Inc  | COM  | 74366E102  |    | 16,832  | 159,700  | SH  |    | DFND  |    | 159,700  | 0  | 0
+L60: Purecycle Technologies Inc  | COM  | 74623V103  |    | 4,999  | 963,189  | SH  |    | DFND  |    | 963,189  | 0  | 0
+L61: Qnity Electronics Inc  | COMMON STOCK  | 74743L100  |    | 14,498  | 125,655  | SH  |    | DFND  |    | 125,655  | 0  | 0
+L62: Restaurant Brands Intl Inc  | COM  | 76131D103  |    | 33,583  | 454,435  | SH  |    | DFND  |    | 454,435  | 0  | 0
+L63: Revolution Medicines Inc  | COM  | 76155X100  |    | 30,717  | 315,860  | SH  |    | DFND  |    | 315,860  | 0  | 0
+L64: Roku Inc  | COM CL A  | 77543R102  |    | 70,983  | 750,190  | SH  |    | DFND  |    | 750,190  | 0  | 0
+L65: Sandisk Corp  | COM  | 80004C200  |    | 24,241  | 38,155  | SH  |    | DFND  |    | 38,155  | 0  | 0
+L66: Sea Ltd  | SPONSORD ADS  | 81141R100  |    | 91,083  | 1,099,905  | SH  |    | DFND  |    | 1,099,905  | 0  | 0
+L67: Seagate Technology Hldngs Pl  | ORD SHS  | G7997R103  |    | 19,862  | 50,700  | SH  |    | DFND  |    | 50,700  | 0  | 0
+L68: Solstice Advanced Matls Inc  | COM SHS  | 83443Q103  |    | 4,762  | 62,525  | SH  |    | DFND  |    | 62,525  | 0  | 0
+L69: Southern Copper Corp  | COM  | 84265V105  |    | 20,964  | 121,843  | SH  |    | DFND  |    | 121,843  | 0  | 0
+L70: State Str Spdr S&P 500 Etf T  | TR UNIT  | 78462F103  |    | 58,531  | 90,000  | SH  | Call  | DFND  |    | 90,000  | 0  | 0
+L71: Stmicroelectronics N V  | NY REGISTRY  | 861012102  |    | 90,275  | 2,612,880  | SH  |    | DFND  |    | 2,612,880  | 0  | 0
+L72: Stubhub Hldgs Inc  | CL A  | 86384P109  |    | 8,531  | 1,367,177  | SH  |    | DFND  |    | 1,367,177  | 0  | 0
+L73: Taiwan Semiconductor Manufac  | SPONSORED ADS  | 874039100  |    | 167,380  | 495,280  | SH  |    | DFND  |    | 495,280  | 0  | 0
+L74: Teva Pharmaceutical Inds Ltd  | SPONSORED ADS  | 881624209  |    | 71,604  | 2,377,285  | SH  |    | DFND  |    | 2,377,285  | 0  | 0
+L75: Twilio Inc  | CL A  | 90138F102  |    | 22,869  | 181,760  | SH  |    | DFND  |    | 181,760  | 0  | 0
+L76: Twist Bioscience Corp  | COM  | 90184D100  |    | 9,789  | 206,000  | SH  |    | DFND  |    | 206,000  | 0  | 0
+L77: United Airls Hldgs Inc  | COM  | 910047109  |    | 24,168  | 262,495  | SH  |    | DFND  |    | 262,495  | 0  | 0
+L78: Unity Software Inc  | COM  | 91332U101  |    | 16,209  | 738,785  | SH  |    | DFND  |    | 738,785  | 0  | 0
+L79: Vista Energy S.A.B. De C.V.  | SPONSORED ADS  | 92837L109  |    | 10,166  | 134,700  | SH  |    | DFND  |    | 134,700  | 0  | 0
+L80: Wabtec  | COM  | 929740108  |    | 23,715  | 94,895  | SH  |    | DFND  |    | 94,895  | 0  | 0
+L81: Wave Life Sciences Ltd  | SHS  | Y95308105  |    | 1,254  | 173,000  | SH  |    | DFND  |    | 173,000  | 0  | 0
+L82: Westlake Corporation  | COM  | 960413102  |    | 2,476  | 21,194  | SH  |    | DFND  |    | 21,194  | 0  | 0
+L83: Woodward Inc  | COM  | 980745103  |    | 75,648  | 211,355  | SH  |    | DFND  |    | 211,355  | 0  | 0
+L84: Xenon Pharmaceuticals Inc  | COM  | 98420N105  |    | 13,875  | 238,600  | SH  |    | DFND  |    | 238,600  | 0  | 0
+L85: Ypf Sociedad Anonima  | SPON ADR CL D  | 984245100  |    | 149,566  | 3,235,962  | SH  |    | DFND  |    | 3,235,962  | 0  | 0
+

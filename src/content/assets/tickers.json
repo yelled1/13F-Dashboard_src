@@ -1,0 +1,5465 @@
+{
+  "02005N100": {
+    "ticker": "ALLY",
+    "issuer": "ALLY FINL INC",
+    "matchedTitle": "Ally Financial Inc.",
+    "cik": 40729,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "02079K107": {
+    "ticker": "GOOG",
+    "issuer": "ALPHABET INC",
+    "matchedTitle": "Alphabet Inc.",
+    "cik": 1652044,
+    "source": "https://www.sec.gov/Archives/edgar/data/1956564/000195656424000003/xslForm13F_X02/pwmquarter2_2024.xml",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "02079K305": {
+    "ticker": "GOOGL",
+    "issuer": "ALPHABET INC",
+    "matchedTitle": "Alphabet Inc.",
+    "cik": 1652044,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "025816109": {
+    "ticker": "AXP",
+    "issuer": "AMERICAN EXPRESS CO",
+    "matchedTitle": "AMERICAN EXPRESS CO",
+    "cik": 4962,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "037833100": {
+    "ticker": "AAPL",
+    "issuer": "APPLE INC",
+    "matchedTitle": "Apple Inc.",
+    "cik": 320193,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "060505104": {
+    "ticker": "BAC",
+    "issuer": "BK OF AMERICA CORP",
+    "matchedTitle": "BANK OF AMERICA CORP /DE/",
+    "cik": 70858,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "14040H105": {
+    "ticker": "COF",
+    "issuer": "CAPITAL ONE FINL CORP",
+    "matchedTitle": "CAPITAL ONE FINANCIAL CORP",
+    "cik": 927628,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "166764100": {
+    "ticker": "CVX",
+    "issuer": "CHEVRON CORPORATION",
+    "matchedTitle": "CHEVRON CORP",
+    "cik": 93410,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "191216100": {
+    "ticker": "KO",
+    "issuer": "COCA COLA CO",
+    "matchedTitle": "COCA COLA CO",
+    "cik": 21344,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "21036P108": {
+    "ticker": "STZ",
+    "issuer": "CONSTELLATION BRANDS INC",
+    "matchedTitle": "CONSTELLATION BRANDS, INC.",
+    "cik": 16918,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "23331A109": {
+    "ticker": "DHI",
+    "issuer": "D R Horton Inc",
+    "matchedTitle": "HORTON D R INC /DE/",
+    "cik": 882184,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "23918K108": {
+    "ticker": "DVA",
+    "issuer": "DAVITA INC",
+    "matchedTitle": "DAVITA INC.",
+    "cik": 927066,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "247361702": {
+    "ticker": "DAL",
+    "issuer": "Delta Air Lines Inc",
+    "matchedTitle": "DELTA AIR LINES, INC.",
+    "cik": 27904,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "47233W109": {
+    "ticker": "JEF",
+    "issuer": "JEFFERIES FINANCIAL GROUP IN",
+    "matchedTitle": "Jefferies Financial Group Inc.",
+    "cik": 96223,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "500754106": {
+    "ticker": "KHC",
+    "issuer": "KRAFT HEINZ CO",
+    "matchedTitle": "Kraft Heinz Co",
+    "cik": 1637459,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "501044101": {
+    "ticker": "KR",
+    "issuer": "KROGER CO",
+    "matchedTitle": "KROGER CO",
+    "cik": 56873,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "526057104": {
+    "ticker": "LEN",
+    "issuer": "LENNAR CORP",
+    "matchedTitle": "LENNAR CORP /NEW/",
+    "cik": 920760,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "526057302": {
+    "ticker": "LEN-B",
+    "issuer": "LENNAR CORP",
+    "matchedTitle": "LENNAR CORP /NEW/",
+    "cik": 920760,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "530909100": {
+    "ticker": "LLYVA",
+    "issuer": "LIBERTY LIVE HOLDINGS INC",
+    "matchedTitle": "Liberty Live Holdings, Inc.",
+    "cik": 2078416,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "530909308": {
+    "ticker": "LLYVK",
+    "issuer": "LIBERTY LIVE HOLDINGS INC",
+    "matchedTitle": "Liberty Live Holdings, Inc.",
+    "cik": 2078416,
+    "source": "https://www.sec.gov/Archives/edgar/data/2078416/000110465926057082/tmb-20260331x10q.htm",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "546347105": {
+    "ticker": "LPX",
+    "issuer": "LOUISIANA PAC CORP",
+    "matchedTitle": "LOUISIANA-PACIFIC CORP",
+    "cik": 60519,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55616P104": {
+    "ticker": "M",
+    "issuer": "MACYS INC",
+    "matchedTitle": "Macy's, Inc.",
+    "cik": 794367,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "615369105": {
+    "ticker": "MCO",
+    "issuer": "MOODYS CORP",
+    "matchedTitle": "MOODYS CORP /DE/",
+    "cik": 1059556,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "62944T105": {
+    "ticker": "NVR",
+    "issuer": "NVR INC",
+    "matchedTitle": "NVR INC",
+    "cik": 906163,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "650111107": {
+    "ticker": "NYT",
+    "issuer": "NEW YORK TIMES CO MTN BE",
+    "matchedTitle": "NEW YORK TIMES CO",
+    "cik": 71691,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "670346105": {
+    "ticker": "NUE",
+    "issuer": "NUCOR CORP",
+    "matchedTitle": "NUCOR CORP",
+    "cik": 73309,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "674599105": {
+    "ticker": "OXY",
+    "issuer": "OCCIDENTAL PETE CORP",
+    "matchedTitle": "OCCIDENTAL PETROLEUM CORP /DE/",
+    "cik": 797468,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "829933100": {
+    "ticker": "SIRI",
+    "issuer": "SIRIUSXM HOLDINGS INC",
+    "matchedTitle": "SIRIUS XM HOLDINGS INC.",
+    "cik": 908937,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.9411764705882353
+  },
+  "92343E102": {
+    "ticker": "VRSN",
+    "issuer": "VERISIGN INC",
+    "matchedTitle": "VERISIGN INC/CA",
+    "cik": 1014473,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "H1467J104": {
+    "ticker": "CB",
+    "issuer": "CHUBB LIMITED",
+    "matchedTitle": "Chubb Ltd",
+    "cik": 896159,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "023135106": {
+    "ticker": "AMZN",
+    "issuer": "AMAZON COM INC",
+    "matchedTitle": "AMAZON COM INC",
+    "cik": 1018724,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "11271J107": {
+    "ticker": "BN",
+    "issuer": "BROOKFIELD CORP",
+    "matchedTitle": "BROOKFIELD Corp /ON/",
+    "cik": 1001085,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "30303M102": {
+    "ticker": "META",
+    "issuer": "META PLATFORMS INC",
+    "matchedTitle": "Meta Platforms, Inc.",
+    "cik": 1326801,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "42806J700": {
+    "ticker": "HTZ",
+    "issuer": "HERTZ GLOBAL HLDGS INC",
+    "matchedTitle": "HERTZ GLOBAL HOLDINGS, INC",
+    "cik": 1657853,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "44267T102": {
+    "ticker": "HHH",
+    "issuer": "HOWARD HUGHES HOLDINGS INC",
+    "matchedTitle": "Howard Hughes Holdings Inc.",
+    "cik": 1981792,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "57636Q104": {
+    "ticker": "MA",
+    "issuer": "MASTERCARD INCORPORATED",
+    "matchedTitle": "Mastercard Inc",
+    "cik": 1141391,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "594918104": {
+    "ticker": "MSFT",
+    "issuer": "MICROSOFT CORP",
+    "matchedTitle": "MICROSOFT CORP",
+    "cik": 789019,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "64110L106": {
+    "ticker": "NFLX",
+    "issuer": "NETFLIX INC.",
+    "matchedTitle": "NETFLIX INC",
+    "cik": 1065280,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "76131D103": {
+    "ticker": "QSR",
+    "issuer": "RESTAURANT BRANDS INTL INC",
+    "matchedTitle": "Restaurant Brands International Inc.",
+    "cik": 1618756,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "78409V104": {
+    "ticker": "SPGI",
+    "issuer": "S&P GLOBAL INC",
+    "matchedTitle": "S&P Global Inc.",
+    "cik": 64040,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "812215200": {
+    "ticker": "SEG",
+    "issuer": "SEAPORT ENTMT GROUP INC",
+    "matchedTitle": "Seaport Entertainment Group Inc.",
+    "cik": 2009684,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "90353T100": {
+    "ticker": "UBER",
+    "issuer": "UBER TECHNOLOGIES INC",
+    "matchedTitle": "Uber Technologies, Inc",
+    "cik": 1543151,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92826C839": {
+    "ticker": "V",
+    "issuer": "VISA INC",
+    "matchedTitle": "VISA INC.",
+    "cik": 1403161,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "007903107": {
+    "ticker": "AMD",
+    "issuer": "ADVANCED MICRO DEVICES INC",
+    "matchedTitle": "ADVANCED MICRO DEVICES INC",
+    "cik": 2488,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "01609W102": {
+    "ticker": "BABA",
+    "issuer": "ALIBABA GROUP HLDG LTD",
+    "matchedTitle": "Alibaba Group Holding Ltd",
+    "cik": 1577552,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "02376R102": {
+    "ticker": "AAL",
+    "issuer": "AMERICAN AIRLINES GROUP INC",
+    "matchedTitle": "American Airlines Group Inc.",
+    "cik": 6201,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "056752108": {
+    "ticker": "BIDU",
+    "issuer": "Baidu Inc",
+    "matchedTitle": "Baidu, Inc.",
+    "cik": 1329099,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "058498106": {
+    "ticker": "BALL",
+    "issuer": "BALL CORP",
+    "matchedTitle": "BALL Corp",
+    "cik": 9389,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "097023105": {
+    "ticker": "BA",
+    "issuer": "BOEING CO",
+    "matchedTitle": "BOEING CO",
+    "cik": 12927,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "11135F101": {
+    "ticker": "AVGO",
+    "issuer": "BROADCOM INC",
+    "matchedTitle": "Broadcom Inc.",
+    "cik": 1730168,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "21873S108": {
+    "ticker": "CRWV",
+    "issuer": "COREWEAVE INC",
+    "matchedTitle": "CoreWeave, Inc.",
+    "cik": 1769628,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "219350105": {
+    "ticker": "GLW",
+    "issuer": "CORNING INC",
+    "matchedTitle": "CORNING INC /NY",
+    "cik": 24741,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29273V100": {
+    "ticker": "ET",
+    "issuer": "ENERGY TRANSFER L P",
+    "matchedTitle": "Energy Transfer LP",
+    "cik": 1276187,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "382550101": {
+    "ticker": "GT",
+    "issuer": "GOODYEAR TIRE & RUBR CO",
+    "matchedTitle": "GOODYEAR TIRE & RUBR CO",
+    "cik": 42582,
+    "source": "https://www.sec.gov/Archives/edgar/data/42582/000162828026053379/gt-20260805.htm",
+    "method": "Reviewed share-class / issuer alias",
+    "note": ""
+  },
+  "47215P106": {
+    "ticker": "JD",
+    "issuer": "JD.COM INC",
+    "matchedTitle": "JD.com, Inc.",
+    "cik": 1549802,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "502431109": {
+    "ticker": "LHX",
+    "issuer": "L3HARRIS TECHNOLOGIES INC",
+    "matchedTitle": "L3HARRIS TECHNOLOGIES, INC./DE/",
+    "cik": 202058,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "512807306": {
+    "ticker": "LRCX",
+    "issuer": "LAM RESEARCH CORP",
+    "matchedTitle": "LAM RESEARCH CORP",
+    "cik": 707549,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55087P104": {
+    "ticker": "LYFT",
+    "issuer": "LYFT INC",
+    "matchedTitle": "Lyft, Inc.",
+    "cik": 1759509,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55336V100": {
+    "ticker": "MPLX",
+    "issuer": "MPLX LP",
+    "matchedTitle": "MPLX LP",
+    "cik": 1552000,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "595112103": {
+    "ticker": "MU",
+    "issuer": "MICRON TECHNOLOGY INC",
+    "matchedTitle": "MICRON TECHNOLOGY INC",
+    "cik": 723125,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "629377508": {
+    "ticker": "NRG",
+    "issuer": "NRG ENERGY INC",
+    "matchedTitle": "NRG ENERGY, INC.",
+    "cik": 1013871,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "67066G104": {
+    "ticker": "NVDA",
+    "issuer": "NVIDIA CORPORATION",
+    "matchedTitle": "NVIDIA CORP",
+    "cik": 1045810,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "722304102": {
+    "ticker": "PDD",
+    "issuer": "PDD HOLDINGS INC",
+    "matchedTitle": "PDD Holdings Inc.",
+    "cik": 1737806,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "747525103": {
+    "ticker": "QCOM",
+    "issuer": "QUALCOMM INC",
+    "matchedTitle": "QUALCOMM INC/DE",
+    "cik": 804328,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "75513E101": {
+    "ticker": "RTX",
+    "issuer": "RTX CORPORATION",
+    "matchedTitle": "RTX Corp",
+    "cik": 101829,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "80004C200": {
+    "ticker": "SNDK",
+    "issuer": "Sandisk Corp",
+    "matchedTitle": "Sandisk Corp",
+    "cik": 2023554,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "84615Q103": {
+    "ticker": "SPCX",
+    "issuer": "SPACE EXPLORATION TECHN CORP",
+    "matchedTitle": "SPACE EXPLORATION TECHNOLOGIES CORP",
+    "cik": 1181412,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "874039100": {
+    "ticker": "TSM",
+    "issuer": "TAIWAN SEMICONDUCTOR MANUFAC",
+    "matchedTitle": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "cik": 1046179,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "91324P102": {
+    "ticker": "UNH",
+    "issuer": "UNITEDHEALTH GROUP INC",
+    "matchedTitle": "UNITEDHEALTH GROUP INC",
+    "cik": 731766,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92840M102": {
+    "ticker": "VST",
+    "issuer": "VISTRA CORP",
+    "matchedTitle": "Vistra Corp.",
+    "cik": 1692819,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "963320106": {
+    "ticker": "WHR",
+    "issuer": "WHIRLPOOL CORP",
+    "matchedTitle": "WHIRLPOOL CORP /DE/",
+    "cik": 106640,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "D18190898": {
+    "ticker": "DB",
+    "issuer": "DEUTSCHE BK AG",
+    "matchedTitle": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+    "cik": 1159508,
+    "source": "https://www.sec.gov/Archives/edgar/vprr/1900/19003692.pdf",
+    "method": "Reviewed share-class / issuer alias",
+    "note": ""
+  },
+  "N07059210": {
+    "ticker": "ASML",
+    "issuer": "ASML HLDG NV",
+    "matchedTitle": "ASML HOLDING NV",
+    "cik": 937966,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "000899104": {
+    "ticker": "ADMA",
+    "issuer": "Adma Biologics Inc",
+    "matchedTitle": "ADMA BIOLOGICS, INC.",
+    "cik": 1368514,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00835Q202": {
+    "ticker": "AEVA",
+    "issuer": "Aeva Technologies Inc",
+    "matchedTitle": "Aeva Technologies, Inc.",
+    "cik": 1789029,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "013872106": {
+    "ticker": "AA",
+    "issuer": "ALCOA CORP",
+    "matchedTitle": "Alcoa Corp",
+    "cik": 1675149,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "020398707": {
+    "ticker": "ALM",
+    "issuer": "Almonty Inds Inc",
+    "matchedTitle": "Almonty Industries Inc.",
+    "cik": 1670061,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "042068205": {
+    "ticker": "ARM",
+    "issuer": "Arm Holdings Plc",
+    "matchedTitle": "ARM HOLDINGS PLC /UK",
+    "cik": 1973239,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "051774107": {
+    "ticker": "AUR",
+    "issuer": "AURORA INNOVATION INC",
+    "matchedTitle": "Aurora Innovation, Inc.",
+    "cik": 1828108,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "07373V105": {
+    "ticker": "BEAM",
+    "issuer": "Beam Therapeutics Inc",
+    "matchedTitle": "Beam Therapeutics Inc.",
+    "cik": 1745999,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "07782B104": {
+    "ticker": "BLTE",
+    "issuer": "Belite Bio Inc Sponsored",
+    "matchedTitle": "BELITE BIO, INC",
+    "cik": 1889109,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "093712107": {
+    "ticker": "BE",
+    "issuer": "Bloom Energy Corp",
+    "matchedTitle": "Bloom Energy Corp",
+    "cik": 1664703,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "12510Q100": {
+    "ticker": "CCC",
+    "issuer": "CCC INTELLIGENT SOLUTIONS HL",
+    "matchedTitle": "CCC Intelligent Solutions Holdings Inc.",
+    "cik": 1818201,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "12514G108": {
+    "ticker": "CDW",
+    "issuer": "Cdw Corp",
+    "matchedTitle": "CDW Corp",
+    "cik": 1402057,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "142152107": {
+    "ticker": "CAI",
+    "issuer": "CARIS LIFE SCIENCES INC",
+    "matchedTitle": "Caris Life Sciences, Inc.",
+    "cik": 2019410,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "146869102": {
+    "ticker": "CVNA",
+    "issuer": "CARVANA CO",
+    "matchedTitle": "CARVANA CO.",
+    "cik": 1690820,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "149568107": {
+    "ticker": "CVCO",
+    "issuer": "Cavco Inds Inc Del",
+    "matchedTitle": "CAVCO INDUSTRIES, INC.",
+    "cik": 278166,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "15101Q207": {
+    "ticker": "CLS",
+    "issuer": "CELESTICA INC",
+    "matchedTitle": "CELESTICA INC",
+    "cik": 1030894,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "185899101": {
+    "ticker": "CLF",
+    "issuer": "Cleveland-Cliffs Inc New",
+    "matchedTitle": "CLEVELAND-CLIFFS INC.",
+    "cik": 764065,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "18915M107": {
+    "ticker": "NET",
+    "issuer": "CLOUDFLARE INC",
+    "matchedTitle": "Cloudflare, Inc.",
+    "cik": 1477333,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "19247G107": {
+    "ticker": "COHR",
+    "issuer": "Coherent Corp",
+    "matchedTitle": "COHERENT CORP.",
+    "cik": 820318,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "22266T109": {
+    "ticker": "CPNG",
+    "issuer": "COUPANG INC",
+    "matchedTitle": "Coupang, Inc.",
+    "cik": 1834584,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "23306J309": {
+    "ticker": "DBVT",
+    "issuer": "Dbv Technologies S A Sponsored",
+    "matchedTitle": "DBV Technologies S.A.",
+    "cik": 1613780,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "234264109": {
+    "ticker": "DAKT",
+    "issuer": "Daktronics Inc",
+    "matchedTitle": "DAKTRONICS INC /SD/",
+    "cik": 915779,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "235851102": {
+    "ticker": "DHR",
+    "issuer": "DANAHER CORP DEL",
+    "matchedTitle": "DANAHER CORP /DE/",
+    "cik": 313616,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "24477V105": {
+    "ticker": "DFTX",
+    "issuer": "Definium Therapeutics Inc",
+    "matchedTitle": "Definium Therapeutics, Inc.",
+    "cik": 1813814,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "278768106": {
+    "ticker": "ECHO",
+    "issuer": "Echostar Corp",
+    "matchedTitle": "EchoStar CORP",
+    "cik": 1415404,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29362U104": {
+    "ticker": "ENTG",
+    "issuer": "ENTEGRIS INC",
+    "matchedTitle": "ENTEGRIS INC",
+    "cik": 1101302,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29444U700": {
+    "ticker": "EQIX",
+    "issuer": "EQUINIX INC",
+    "matchedTitle": "EQUINIX INC",
+    "cik": 1101239,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "315616102": {
+    "ticker": "FFIV",
+    "issuer": "F5 Inc",
+    "matchedTitle": "F5, INC.",
+    "cik": 1048695,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "343412102": {
+    "ticker": "FLR",
+    "issuer": "FLUOR CORP",
+    "matchedTitle": "FLUOR CORP",
+    "cik": 1124198,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "349381103": {
+    "ticker": "FIGR",
+    "issuer": "FIGURE TECHNOLOGY SOLUTIO",
+    "matchedTitle": "Figure Technology Solutions, Inc.",
+    "cik": 2064124,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "35137L105": {
+    "ticker": "FOXA",
+    "issuer": "Fox Corp",
+    "matchedTitle": "Fox Corp",
+    "cik": 1754301,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "35137L204": {
+    "ticker": "FOX",
+    "issuer": "Fox Corp",
+    "matchedTitle": "Fox Corp",
+    "cik": 1754301,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "399909100": {
+    "ticker": "GGAL",
+    "issuer": "Grupo Financiero Galicia S.A",
+    "matchedTitle": "GRUPO FINANCIERO GALICIA SA",
+    "cik": 1114700,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "444859102": {
+    "ticker": "HUM",
+    "issuer": "HUMANA INC",
+    "matchedTitle": "HUMANA INC",
+    "cik": 49071,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "44812J104": {
+    "ticker": "HUT",
+    "issuer": "HUT 8 CORP",
+    "matchedTitle": "Hut 8 Corp.",
+    "cik": 1964789,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "44916Y106": {
+    "ticker": "PURR",
+    "issuer": "Hyperliquid Strategies Inc",
+    "matchedTitle": "Hyperliquid Strategies Inc",
+    "cik": 2078856,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "457669307": {
+    "ticker": "INSM",
+    "issuer": "Insmed Inc",
+    "matchedTitle": "INSMED Inc",
+    "cik": 1104506,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "458140100": {
+    "ticker": "INTC",
+    "issuer": "INTEL CORP",
+    "matchedTitle": "INTEL CORP",
+    "cik": 50863,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "466313103": {
+    "ticker": "JBL",
+    "issuer": "Jabil Inc",
+    "matchedTitle": "JABIL INC",
+    "cik": 898293,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "518415104": {
+    "ticker": "LSCC",
+    "issuer": "Lattice Semiconductor Corp",
+    "matchedTitle": "LATTICE SEMICONDUCTOR CORP",
+    "cik": 855658,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "532457108": {
+    "ticker": "LLY",
+    "issuer": "ELI LILLY & CO",
+    "matchedTitle": "ELI LILLY & Co",
+    "cik": 59478,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55024U109": {
+    "ticker": "LITE",
+    "issuer": "LUMENTUM HLDGS INC",
+    "matchedTitle": "Lumentum Holdings Inc.",
+    "cik": 1633978,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "58733R102": {
+    "ticker": "MELI",
+    "issuer": "MERCADOLIBRE INC",
+    "matchedTitle": "MERCADOLIBRE INC",
+    "cik": 1099590,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "61225M102": {
+    "ticker": "GLUE",
+    "issuer": "Monte Rosa Therapeutics Inc",
+    "matchedTitle": "Monte Rosa Therapeutics, Inc.",
+    "cik": 1826457,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "632307104": {
+    "ticker": "NTRA",
+    "issuer": "NATERA INC",
+    "matchedTitle": "Natera, Inc.",
+    "cik": 1604821,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "63942X106": {
+    "ticker": "NVTS",
+    "issuer": "Navitas Semiconductor Corp",
+    "matchedTitle": "Navitas Semiconductor Corp",
+    "cik": 1821769,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "67080N101": {
+    "ticker": "NUVB",
+    "issuer": "NUVATION BIO INC",
+    "matchedTitle": "NUVATION BIO INC",
+    "cik": 1811063,
+    "source": "https://www.sec.gov/Archives/edgar/data/1811063/000119312526296398/d136399dex991.htm",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Ticker verified in issuer announcement filed with SEC"
+  },
+  "68062P106": {
+    "ticker": "OLMA",
+    "issuer": "Olema Pharmaceuticals Inc",
+    "matchedTitle": "Olema Pharmaceuticals, Inc.",
+    "cik": 1750284,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "68404L201": {
+    "ticker": "OPCH",
+    "issuer": "Option Care Health Inc",
+    "matchedTitle": "Option Care Health, Inc.",
+    "cik": 1014739,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "697435105": {
+    "ticker": "PANW",
+    "issuer": "Palo Alto Networks Inc",
+    "matchedTitle": "Palo Alto Networks Inc",
+    "cik": 1327567,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "74366E102": {
+    "ticker": "PTGX",
+    "issuer": "Protagonist Therapeutics Inc",
+    "matchedTitle": "Protagonist Therapeutics, Inc",
+    "cik": 1377121,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "74623V103": {
+    "ticker": "PCT",
+    "issuer": "PURECYCLE TECHNOLOGIES INC",
+    "matchedTitle": "PureCycle Technologies, Inc.",
+    "cik": 1830033,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "74743L100": {
+    "ticker": "Q",
+    "issuer": "Qnity Electronics Inc",
+    "matchedTitle": "Qnity Electronics, Inc.",
+    "cik": 2058873,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "750917106": {
+    "ticker": "RMBS",
+    "issuer": "Rambus Inc Del",
+    "matchedTitle": "RAMBUS INC",
+    "cik": 917273,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "75734B100": {
+    "ticker": "RDDT",
+    "issuer": "REDDIT INC",
+    "matchedTitle": "Reddit, Inc.",
+    "cik": 1713445,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "75943R102": {
+    "ticker": "RLAY",
+    "issuer": "Relay Therapeutics Inc",
+    "matchedTitle": "Relay Therapeutics, Inc.",
+    "cik": 1812364,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "759916109": {
+    "ticker": "RGEN",
+    "issuer": "Repligen Corp",
+    "matchedTitle": "REPLIGEN CORP",
+    "cik": 730272,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "76155X100": {
+    "ticker": "RVMD",
+    "issuer": "Revolution Medicines Inc",
+    "matchedTitle": "Revolution Medicines, Inc.",
+    "cik": 1628171,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "76243J105": {
+    "ticker": "RYTM",
+    "issuer": "Rhythm Pharmaceuticals Inc",
+    "matchedTitle": "RHYTHM PHARMACEUTICALS, INC.",
+    "cik": 1649904,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "767292105": {
+    "ticker": "RIOT",
+    "issuer": "Riot Platforms Inc",
+    "matchedTitle": "Riot Platforms, Inc.",
+    "cik": 1167419,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "77311W101": {
+    "ticker": "RKT",
+    "issuer": "ROCKET COS INC",
+    "matchedTitle": "Rocket Companies, Inc.",
+    "cik": 1805284,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "77543R102": {
+    "ticker": "ROKU",
+    "issuer": "ROKU INC",
+    "matchedTitle": "ROKU, INC",
+    "cik": 1428439,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "81141R100": {
+    "ticker": "SE",
+    "issuer": "SEA LTD",
+    "matchedTitle": "Sea Ltd",
+    "cik": 1703399,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "83056P715": {
+    "ticker": "SKE",
+    "issuer": "Skeena Res Ltd New",
+    "matchedTitle": "Skeena Resources Ltd",
+    "cik": 1713748,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "830830105": {
+    "ticker": "SKY",
+    "issuer": "Champion Homes Inc",
+    "matchedTitle": "Champion Homes, Inc.",
+    "cik": 90896,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "83443Q103": {
+    "ticker": "SOLS",
+    "issuer": "SOLSTICE ADVANCED MATLS INC",
+    "matchedTitle": "Solstice Advanced Materials Inc.",
+    "cik": 2064953,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "84265V105": {
+    "ticker": "SCCO",
+    "issuer": "Southern Copper Corp",
+    "matchedTitle": "SOUTHERN COPPER CORP/",
+    "cik": 1001838,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "861012102": {
+    "ticker": "STM",
+    "issuer": "STMICROELECTRONICS N V",
+    "matchedTitle": "STMicroelectronics N.V.",
+    "cik": 932787,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "86384P109": {
+    "ticker": "STUB",
+    "issuer": "STUBHUB HLDGS INC",
+    "matchedTitle": "StubHub Holdings, Inc.",
+    "cik": 1337634,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "88025U109": {
+    "ticker": "TXG",
+    "issuer": "10X Genomics Inc",
+    "matchedTitle": "10x Genomics, Inc.",
+    "cik": 1770787,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "881624209": {
+    "ticker": "TEVA",
+    "issuer": "TEVA PHARMACEUTICAL INDS LTD",
+    "matchedTitle": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+    "cik": 818686,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "883556102": {
+    "ticker": "TMO",
+    "issuer": "THERMO FISHER SCIENTIFIC INC",
+    "matchedTitle": "THERMO FISHER SCIENTIFIC INC.",
+    "cik": 97745,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "90138F102": {
+    "ticker": "TWLO",
+    "issuer": "TWILIO INC",
+    "matchedTitle": "TWILIO INC",
+    "cik": 1447669,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "90184D100": {
+    "ticker": "TWST",
+    "issuer": "Twist Bioscience Corp",
+    "matchedTitle": "Twist Bioscience Corp",
+    "cik": 1581280,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "910047109": {
+    "ticker": "UAL",
+    "issuer": "United Airls Hldgs Inc",
+    "matchedTitle": "United Airlines Holdings, Inc.",
+    "cik": 100517,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "91332U101": {
+    "ticker": "U",
+    "issuer": "Unity Software Inc",
+    "matchedTitle": "Unity Software Inc.",
+    "cik": 1810806,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "91823B109": {
+    "ticker": "UWMC",
+    "issuer": "Uwm Holdings Corporation",
+    "matchedTitle": "UWM Holdings Corp",
+    "cik": 1783398,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92837L109": {
+    "ticker": "VIST",
+    "issuer": "Vista Energy S.A.B. De C.V.",
+    "matchedTitle": "Vista Energy, S.A.B.de C.V.",
+    "cik": 1762506,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "929740108": {
+    "ticker": "WAB",
+    "issuer": "Wabtec",
+    "matchedTitle": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+    "cik": 943452,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "960413102": {
+    "ticker": "WLK",
+    "issuer": "Westlake Corporation",
+    "matchedTitle": "WESTLAKE CORP",
+    "cik": 1262823,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "980745103": {
+    "ticker": "WWD",
+    "issuer": "WOODWARD INC",
+    "matchedTitle": "Woodward, Inc.",
+    "cik": 108312,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98420N105": {
+    "ticker": "XENE",
+    "issuer": "Xenon Pharmaceuticals Inc",
+    "matchedTitle": "Xenon Pharmaceuticals Inc.",
+    "cik": 1582313,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "984245100": {
+    "ticker": "YPF",
+    "issuer": "Ypf Sociedad Anonima",
+    "matchedTitle": "YPF SOCIEDAD ANONIMA",
+    "cik": 904851,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G0896C103": {
+    "ticker": "TBBB",
+    "issuer": "Bbb Foods Inc",
+    "matchedTitle": "BBB FOODS INC",
+    "cik": 1978954,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G11448100": {
+    "ticker": "BTDR",
+    "issuer": "BITDEER TECHNOLOGIES GROUP",
+    "matchedTitle": "Bitdeer Technologies Group",
+    "cik": 1899123,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G25508105": {
+    "ticker": "CRH",
+    "issuer": "CRH PLC",
+    "matchedTitle": "CRH PUBLIC LTD CO",
+    "cik": 849395,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G3730V105": {
+    "ticker": "FTAI",
+    "issuer": "Ftai Aviation Ltd",
+    "matchedTitle": "FTAI Aviation Ltd.",
+    "cik": 1590364,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G54950103": {
+    "ticker": "LIN",
+    "issuer": "LINDE PLC",
+    "matchedTitle": "LINDE PLC",
+    "cik": 1707925,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G7997R103": {
+    "ticker": "STX",
+    "issuer": "SEAGATE TECHNOLOGY HLDNGS PL",
+    "matchedTitle": "Seagate Technology Holdings plc",
+    "cik": 1137789,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "N4732M103": {
+    "ticker": "JBS",
+    "issuer": "Jbs N.V.",
+    "matchedTitle": "JBS N.V.",
+    "cik": 1791942,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "N53745100": {
+    "ticker": "LYB",
+    "issuer": "Lyondellbasell Industries Nv",
+    "matchedTitle": "LyondellBasell Industries N.V.",
+    "cik": 1489393,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "N62509109": {
+    "ticker": "NAMS",
+    "issuer": "NEWAMSTERDAM PHARMA COMPANY",
+    "matchedTitle": "NewAmsterdam Pharma Co N.V.",
+    "cik": 1936258,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "Q4982L109": {
+    "ticker": "IREN",
+    "issuer": "Iren Limited",
+    "matchedTitle": "IREN Ltd",
+    "cik": 1878848,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "Y95308105": {
+    "ticker": "WVE",
+    "issuer": "Wave Life Sciences Ltd",
+    "matchedTitle": "Wave Life Sciences, Inc.",
+    "cik": 1631574,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00187Y100": {
+    "ticker": "APG",
+    "issuer": "API GROUP CORP",
+    "matchedTitle": "APi Group Corp",
+    "cik": 1796209,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "038169207": {
+    "ticker": "APLD",
+    "issuer": "APPLIED DIGITAL CORP",
+    "matchedTitle": "Applied Digital Corp.",
+    "cik": 1144879,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "03990B101": {
+    "ticker": "ARES",
+    "issuer": "ARES MANAGEMENT CORPORATION",
+    "matchedTitle": "Ares Management Corp",
+    "cik": 1176948,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "071705107": {
+    "ticker": "BLCO",
+    "issuer": "BAUSCH PLUS LOMB CORP",
+    "matchedTitle": "Bausch & Lomb Corp",
+    "cik": 1860742,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "092667104": {
+    "ticker": "SRTA",
+    "issuer": "STRATA CRITICAL MEDICAL INC",
+    "matchedTitle": "Strata Critical Medical, Inc.",
+    "cik": 1779128,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "144285103": {
+    "ticker": "CRS",
+    "issuer": "CARPENTER TECHNOLOGY CORP",
+    "matchedTitle": "CARPENTER TECHNOLOGY CORP",
+    "cik": 17843,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "21874A106": {
+    "ticker": "CORZ",
+    "issuer": "CORE SCIENTIFIC INC NEW",
+    "matchedTitle": "Core Scientific, Inc./tx",
+    "cik": 1839341,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "296013105": {
+    "ticker": "EROC",
+    "issuer": "EROCK INC",
+    "matchedTitle": "ERock, Inc.",
+    "cik": 2110029,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "343928107": {
+    "ticker": "FLYX",
+    "issuer": "FLYEXCLUSIVE INC",
+    "matchedTitle": "FLYEXCLUSIVE INC.",
+    "cik": 1843973,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "482480100": {
+    "ticker": "KLAC",
+    "issuer": "KLA CORP",
+    "matchedTitle": "KLA CORP",
+    "cik": 319201,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "49338L103": {
+    "ticker": "KEYS",
+    "issuer": "KEYSIGHT TECHNOLOGIES INC",
+    "matchedTitle": "Keysight Technologies, Inc.",
+    "cik": 1601046,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "538034109": {
+    "ticker": "LYV",
+    "issuer": "LIVE NATION ENTERTAINMENT IN",
+    "matchedTitle": "Live Nation Entertainment, Inc.",
+    "cik": 1335258,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "576323109": {
+    "ticker": "MTZ",
+    "issuer": "MASTEC INC",
+    "matchedTitle": "MASTEC INC",
+    "cik": 15615,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "62548M209": {
+    "ticker": "CTEV",
+    "issuer": "CLARITEV CORPORATION",
+    "matchedTitle": "Claritev Corp",
+    "cik": 1793229,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "655844108": {
+    "ticker": "NSC",
+    "issuer": "NORFOLK SOUTHN CORP",
+    "matchedTitle": "NORFOLK SOUTHERN CORP",
+    "cik": 702165,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.9333333333333333
+  },
+  "71377A103": {
+    "ticker": "PFGC",
+    "issuer": "PERFORMANCE FOOD GROUP CO",
+    "matchedTitle": "Performance Food Group Co",
+    "cik": 1618673,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "82835W108": {
+    "ticker": "SPRY",
+    "issuer": "ARS PHARMACEUTICALS INC",
+    "matchedTitle": "ARS Pharmaceuticals, Inc.",
+    "cik": 1671858,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "852234103": {
+    "ticker": "XYZ",
+    "issuer": "BLOCK INC",
+    "matchedTitle": "Block, Inc.",
+    "cik": 1512673,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "871829107": {
+    "ticker": "SYY",
+    "issuer": "SYSCO CORP",
+    "matchedTitle": "SYSCO CORP",
+    "cik": 96021,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "87305R109": {
+    "ticker": "TTMI",
+    "issuer": "TTM TECHNOLOGIES INC",
+    "matchedTitle": "TTM TECHNOLOGIES INC",
+    "cik": 1116942,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "879433829": {
+    "ticker": "TDS",
+    "issuer": "TELEPHONE & DATA SYS INC",
+    "matchedTitle": "TELEPHONE & DATA SYSTEMS INC /DE/",
+    "cik": 1051512,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "88023U101": {
+    "ticker": "SGI",
+    "issuer": "SOMNIGROUP INTERNATIONAL INC",
+    "matchedTitle": "SOMNIGROUP INTERNATIONAL INC.",
+    "cik": 1206264,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "893641100": {
+    "ticker": "TDG",
+    "issuer": "TRANSDIGM GROUP INC",
+    "matchedTitle": "TransDigm Group INC",
+    "cik": 1260221,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "907818108": {
+    "ticker": "UNP",
+    "issuer": "UNION PAC CORP",
+    "matchedTitle": "UNION PACIFIC CORP",
+    "cik": 100885,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "934423104": {
+    "ticker": "WBD",
+    "issuer": "WARNER BROS DISCOVERY INC",
+    "matchedTitle": "Warner Bros.Discovery, Inc.",
+    "cik": 1437107,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G8068L108": {
+    "ticker": "SN",
+    "issuer": "SHARKNINJA INC",
+    "matchedTitle": "SharkNinja, Inc.",
+    "cik": 1957132,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "Y2573F102": {
+    "ticker": "FLEX",
+    "issuer": "FLEX LTD",
+    "matchedTitle": "FLEX LTD.",
+    "cik": 866374,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "03064D108": {
+    "ticker": "COLD",
+    "issuer": "AMERICOLD REALTY TRUST INC",
+    "matchedTitle": "AMERICOLD REALTY TRUST",
+    "cik": 1455863,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "036752103": {
+    "ticker": "ELV",
+    "issuer": "ELEVANCE HEALTH INC FORMERLY",
+    "matchedTitle": "Elevance Health, Inc.",
+    "cik": 1156039,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "12572Q105": {
+    "ticker": "CME",
+    "issuer": "CME GROUP INC",
+    "matchedTitle": "CME GROUP INC.",
+    "cik": 1156375,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "26969P108": {
+    "ticker": "EXP",
+    "issuer": "EAGLE MATLS INC",
+    "matchedTitle": "EAGLE MATERIALS INC",
+    "cik": 918646,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "31488V107": {
+    "ticker": "FERG",
+    "issuer": "FERGUSON ENTERPRISES INC",
+    "matchedTitle": "Ferguson Enterprises Inc./DE/",
+    "cik": 2011641,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "36165L108": {
+    "ticker": "GDS",
+    "issuer": "GDS HLDGS LTD",
+    "matchedTitle": "GDS Holdings Ltd",
+    "cik": 1526125,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "372460105": {
+    "ticker": "GPC",
+    "issuer": "GENUINE PARTS CO",
+    "matchedTitle": "GENUINE PARTS CO",
+    "cik": 40987,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "40054J109": {
+    "ticker": "AERO",
+    "issuer": "GRUPO AEROMEXICO SAB DE CV",
+    "matchedTitle": "Grupo Aeromexico, S.A.B.de C.V.",
+    "cik": 1561861,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.9361702127659575
+  },
+  "60855R100": {
+    "ticker": "MOH",
+    "issuer": "MOLINA HEALTHCARE INC",
+    "matchedTitle": "MOLINA HEALTHCARE, INC.",
+    "cik": 1179929,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "67011P100": {
+    "ticker": "DNOW",
+    "issuer": "DNOW INC",
+    "matchedTitle": "DNOW Inc.",
+    "cik": 1599617,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "71531U102": {
+    "ticker": "PS",
+    "issuer": "PERSHING SQUARE INC",
+    "matchedTitle": "PERSHING SQUARE INC.",
+    "cik": 2026053,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "879369106": {
+    "ticker": "TFX",
+    "issuer": "TELEFLEX INCORPORATED",
+    "matchedTitle": "TELEFLEX INC",
+    "cik": 96943,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92243G108": {
+    "ticker": "PCVX",
+    "issuer": "VAXCYTE INC",
+    "matchedTitle": "Vaxcyte, Inc.",
+    "cik": 1649094,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "95082P105": {
+    "ticker": "WCC",
+    "issuer": "WESCO INTL INC",
+    "matchedTitle": "WESCO INTERNATIONAL INC",
+    "cik": 929008,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G0403H108": {
+    "ticker": "AON",
+    "issuer": "AON PLC",
+    "matchedTitle": "Aon plc",
+    "cik": 315293,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G0750C108": {
+    "ticker": "AXTA",
+    "issuer": "AXALTA COATING SYS LTD",
+    "matchedTitle": "Axalta Coating Systems Ltd.",
+    "cik": 1616862,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G4412G101": {
+    "ticker": "HLF",
+    "issuer": "HERBALIFE LTD",
+    "matchedTitle": "HERBALIFE LTD",
+    "cik": 1180262,
+    "source": "https://www.sec.gov/Archives/edgar/data/1180262/000121390026051010/ea0288353-8k_herbalife.htm",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Common share ticker verified in issuer 8-K"
+  },
+  "G61188127": {
+    "ticker": "LBTYK",
+    "issuer": "LIBERTY GLOBAL LTD",
+    "matchedTitle": "Liberty Global Ltd.",
+    "cik": 1570585,
+    "source": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000125/lbtya-20260731.htm",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G66721104": {
+    "ticker": "NCLH",
+    "issuer": "NORWEGIAN CRUISE LINE HLDGS",
+    "matchedTitle": "Norwegian Cruise Line Holdings Ltd.",
+    "cik": 1513761,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G96629103": {
+    "ticker": "WTW",
+    "issuer": "WILLIS TOWERS WATSON PLC LTD",
+    "matchedTitle": "WILLIS TOWERS WATSON PLC",
+    "cik": 1140536,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00404A109": {
+    "ticker": "ACHC",
+    "issuer": "ACADIA HEALTHCARE COMPANY IN",
+    "matchedTitle": "Acadia Healthcare Company, Inc.",
+    "cik": 1520697,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "024061103": {
+    "ticker": "DCH",
+    "issuer": "DAUCH CORP",
+    "matchedTitle": "DAUCH CORP",
+    "cik": 1062231,
+    "source": "https://www.sec.gov/Archives/edgar/data/1062231/000106223126000045/xslF345X05/wk-form4_1772488666.xml",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Dauch issuer and trading symbol verified in issuer Form 4"
+  },
+  "03674X106": {
+    "ticker": "AR",
+    "issuer": "ANTERO RESOURCES CORP",
+    "matchedTitle": "ANTERO RESOURCES Corp",
+    "cik": 1433270,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "05603J108": {
+    "ticker": "BKV",
+    "issuer": "BKV CORP",
+    "matchedTitle": "BKV Corp",
+    "cik": 1838406,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "10922N103": {
+    "ticker": "BHF",
+    "issuer": "BRIGHTHOUSE FINL INC",
+    "matchedTitle": "Brighthouse Financial, Inc.",
+    "cik": 1685040,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "125523100": {
+    "ticker": "CI",
+    "issuer": "THE CIGNA GROUP",
+    "matchedTitle": "Cigna Group",
+    "cik": 1739940,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "15135B101": {
+    "ticker": "CNC",
+    "issuer": "CENTENE CORP DEL",
+    "matchedTitle": "CENTENE CORP",
+    "cik": 1071739,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "20030N101": {
+    "ticker": "CMCSA",
+    "issuer": "COMCAST CORP NEW",
+    "matchedTitle": "COMCAST CORP",
+    "cik": 1166691,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "218937100": {
+    "ticker": "CNR",
+    "issuer": "CORE NATURAL RESOURCES INC",
+    "matchedTitle": "Core Natural Resources, Inc.",
+    "cik": 1710366,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "22407B108": {
+    "ticker": "COYA",
+    "issuer": "COYA THERAPEUTICS INC",
+    "matchedTitle": "Coya Therapeutics, Inc.",
+    "cik": 1835022,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "227046109": {
+    "ticker": "CROX",
+    "issuer": "CROCS INC",
+    "matchedTitle": "Crocs, Inc.",
+    "cik": 1334036,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "243537107": {
+    "ticker": "DECK",
+    "issuer": "DECKERS OUTDOOR CORP",
+    "matchedTitle": "DECKERS OUTDOOR CORP",
+    "cik": 910521,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "34964C106": {
+    "ticker": "FBIN",
+    "issuer": "FORTUNE BRANDS INNOVATIONS I",
+    "matchedTitle": "Fortune Brands Innovations, Inc.",
+    "cik": 1519751,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "36269B105": {
+    "ticker": "GANX",
+    "issuer": "GAIN THERAPEUTICS INC",
+    "matchedTitle": "Gain Therapeutics, Inc.",
+    "cik": 1819411,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "36315X101": {
+    "ticker": "LKFT",
+    "issuer": "LAKEFRONT BIOTHERAPEUTICS NV",
+    "matchedTitle": "Lakefront Biotherapeutics NV",
+    "cik": 1421876,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "38268T103": {
+    "ticker": "GPRO",
+    "issuer": "GOPRO INC",
+    "matchedTitle": "GoPro, Inc.",
+    "cik": 1500435,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "388689101": {
+    "ticker": "GPK",
+    "issuer": "GRAPHIC PACKAGING HLDG CO",
+    "matchedTitle": "GRAPHIC PACKAGING HOLDING CO",
+    "cik": 1408075,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "392709101": {
+    "ticker": "GRBK",
+    "issuer": "GREEN BRICK PARTNERS INC",
+    "matchedTitle": "Green Brick Partners, Inc.",
+    "cik": 1373670,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "45258J102": {
+    "ticker": "IMVT",
+    "issuer": "IMMUNOVANT INC",
+    "matchedTitle": "Immunovant, Inc.",
+    "cik": 1764013,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "69331C108": {
+    "ticker": "PCG",
+    "issuer": "PG&E CORP",
+    "matchedTitle": "PG&E Corp",
+    "cik": 1004980,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "693656100": {
+    "ticker": "PVH",
+    "issuer": "PVH CORPORATION",
+    "matchedTitle": "PVH CORP./DE/",
+    "cik": 78239,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "69932A204": {
+    "ticker": "PSKY",
+    "issuer": "PARAMOUNT SKYDANCE CORP",
+    "matchedTitle": "Skydance Corp",
+    "cik": 2041610,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "70450Y103": {
+    "ticker": "PYPL",
+    "issuer": "PAYPAL HLDGS INC",
+    "matchedTitle": "PayPal Holdings, Inc.",
+    "cik": 1633917,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "70614W100": {
+    "ticker": "PTON",
+    "issuer": "PELOTON INTERACTIVE INC",
+    "matchedTitle": "PELOTON INTERACTIVE, INC.",
+    "cik": 1639825,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "707569109": {
+    "ticker": "PENN",
+    "issuer": "PENN ENTERTAINMENT INC",
+    "matchedTitle": "PENN Entertainment, Inc.",
+    "cik": 921738,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "741623102": {
+    "ticker": "PRMB",
+    "issuer": "PRIMO BRANDS CORPORATION",
+    "matchedTitle": "Primo Brands Corp",
+    "cik": 2042694,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "76118Y104": {
+    "ticker": "REZI",
+    "issuer": "RESIDEO TECHNOLOGIES INC",
+    "matchedTitle": "RESIDEO TECHNOLOGIES, INC.",
+    "cik": 1740332,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "78442P106": {
+    "ticker": "SLM",
+    "issuer": "SLM CORP",
+    "matchedTitle": "SLM Corp",
+    "cik": 1032033,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "806407102": {
+    "ticker": "HSIC",
+    "issuer": "SCHEIN HENRY INC",
+    "matchedTitle": "HENRY SCHEIN INC",
+    "cik": 1000228,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "831349105": {
+    "ticker": "SLDE",
+    "issuer": "SLIDE INS HLDGS INC",
+    "matchedTitle": "Slide Insurance Holdings, Inc.",
+    "cik": 1886428,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "83601L102": {
+    "ticker": "SHC",
+    "issuer": "SOTERA HEALTH CO",
+    "matchedTitle": "Sotera Health Co",
+    "cik": 1822479,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "84790A105": {
+    "ticker": "SPB",
+    "issuer": "SPECTRUM BRANDS HOLDINGS INC",
+    "matchedTitle": "Spectrum Brands Holdings, Inc.",
+    "cik": 109177,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "87162W100": {
+    "ticker": "SNX",
+    "issuer": "TD SYNNEX CORPORATION",
+    "matchedTitle": "TD SYNNEX CORP",
+    "cik": 1177394,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "896945201": {
+    "ticker": "TRIP",
+    "issuer": "TRIPADVISOR INC",
+    "matchedTitle": "TripAdvisor, Inc.",
+    "cik": 1526520,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "925283103": {
+    "ticker": "VSNT",
+    "issuer": "VERSANT MEDIA GROUP INC",
+    "matchedTitle": "Versant Media Group, Inc.",
+    "cik": 2067876,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92556V106": {
+    "ticker": "VTRS",
+    "issuer": "VIATRIS INC",
+    "matchedTitle": "Viatris Inc",
+    "cik": 1792044,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "926400102": {
+    "ticker": "VSXY",
+    "issuer": "VICTORIAS SECRET AND CO",
+    "matchedTitle": "Victoria's Secret & Co.",
+    "cik": 1856437,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G1890L107": {
+    "ticker": "CPRI",
+    "issuer": "CAPRI HOLDINGS LIMITED",
+    "matchedTitle": "CAPRI HOLDINGS LIMITED",
+    "cik": 1530721,
+    "source": "https://www.sec.gov/Archives/edgar/data/1530721/000153072126000081/cpri-20260627.htm",
+    "method": "Reviewed share-class / issuer alias",
+    "note": ""
+  },
+  "G48833118": {
+    "ticker": "WFRD",
+    "issuer": "WEATHERFORD INTL PLC",
+    "matchedTitle": "Weatherford International plc",
+    "cik": 1603923,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G61188101": {
+    "ticker": "LBTYA",
+    "issuer": "LIBERTY GLOBAL LTD",
+    "matchedTitle": "Liberty Global Ltd.",
+    "cik": 1570585,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G76279101": {
+    "ticker": "ROIV",
+    "issuer": "ROIVANT SCIENCES LTD",
+    "matchedTitle": "Roivant Sciences Ltd.",
+    "cik": 1635088,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G9600F104": {
+    "ticker": "VGNT",
+    "issuer": "VERSIGENT PLC",
+    "matchedTitle": "Versigent PLC",
+    "cik": 2078008,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "M9T951109": {
+    "ticker": "ZIM",
+    "issuer": "ZIM INTEGRATED SHIPPING SERV",
+    "matchedTitle": "ZIM Integrated Shipping Services Ltd.",
+    "cik": 1654126,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "N20944109": {
+    "ticker": "CNH",
+    "issuer": "CNH INDL N V",
+    "matchedTitle": "CNH Industrial N.V.",
+    "cik": 1567094,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "Y2065G121": {
+    "ticker": "DHT",
+    "issuer": "DHT HOLDINGS INC",
+    "matchedTitle": "DHT Holdings, Inc.",
+    "cik": 1331284,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "084670702": {
+    "ticker": "BRK-B",
+    "issuer": "BERKSHIRE HATHAWAY INC DEL",
+    "matchedTitle": "BERKSHIRE HATHAWAY INC",
+    "cik": 1067983,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "093671105": {
+    "ticker": "HRB",
+    "issuer": "BLOCK H & R INC",
+    "matchedTitle": "H&R BLOCK INC",
+    "cik": 12659,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "27579R104": {
+    "ticker": "EWBC",
+    "issuer": "EAST WEST BANCORP INC",
+    "matchedTitle": "EAST WEST BANCORP INC",
+    "cik": 1069157,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55354G100": {
+    "ticker": "MSCI",
+    "issuer": "MSCI INC",
+    "matchedTitle": "MSCI Inc.",
+    "cik": 1408198,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "88034P109": {
+    "ticker": "TME",
+    "issuer": "TENCENT MUSIC ENTERTAINM",
+    "matchedTitle": "Tencent Music Entertainment Group",
+    "cik": 1744676,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "00510N102": {
+    "ticker": "TIC",
+    "issuer": "TIC SOLUTIONS INC",
+    "matchedTitle": "TIC Solutions, Inc.",
+    "cik": 2032966,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00650F109": {
+    "ticker": "ADPT",
+    "issuer": "ADAPTIVE BIOTECHNOLOGIES COR",
+    "matchedTitle": "Adaptive Biotechnologies Corp",
+    "cik": 1478320,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "009158106": {
+    "ticker": "APD",
+    "issuer": "AIR PRODUCTS AND CHEMICALS I",
+    "matchedTitle": "Air Products & Chemicals, Inc.",
+    "cik": 2969,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "01741R102": {
+    "ticker": "ATI",
+    "issuer": "ATI INC",
+    "matchedTitle": "ATI INC",
+    "cik": 1018963,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "02155H200": {
+    "ticker": "ALT",
+    "issuer": "ALTIMMUNE INC",
+    "matchedTitle": "Altimmune, Inc.",
+    "cik": 1326190,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "026874784": {
+    "ticker": "AIG",
+    "issuer": "AMERICAN INTL GROUP INC",
+    "matchedTitle": "AMERICAN INTERNATIONAL GROUP, INC.",
+    "cik": 5272,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "04317A107": {
+    "ticker": "ARTV",
+    "issuer": "ARTIVA BIOTHERAPEUTICS INC",
+    "matchedTitle": "Artiva Biotherapeutics, Inc.",
+    "cik": 1817241,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "053484101": {
+    "ticker": "AVB",
+    "issuer": "AVALONBAY CMNTYS INC",
+    "matchedTitle": "AVALONBAY CMNTYS INC",
+    "cik": 915912,
+    "source": "https://www.sec.gov/Archives/edgar/data/915912/000091591226000006/avb-20260320.htm",
+    "method": "Reviewed share-class / issuer alias",
+    "note": ""
+  },
+  "05534B760": {
+    "ticker": "BCE",
+    "issuer": "BCE INC",
+    "matchedTitle": "BCE INC",
+    "cik": 718940,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "09061G101": {
+    "ticker": "BMRN",
+    "issuer": "BIOMARIN PHARMACEUTICAL INC",
+    "matchedTitle": "BIOMARIN PHARMACEUTICAL INC",
+    "cik": 1048477,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "10806X102": {
+    "ticker": "BBIO",
+    "issuer": "BRIDGEBIO PHARMA INC",
+    "matchedTitle": "BridgeBio Pharma, Inc.",
+    "cik": 1743881,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "10950A106": {
+    "ticker": "BTSG",
+    "issuer": "BRIGHTSPRING HEALTH SVCS INC",
+    "matchedTitle": "BrightSpring Health Services, Inc.",
+    "cik": 1865782,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "116794108": {
+    "ticker": "BRKR",
+    "issuer": "BRUKER CORP",
+    "matchedTitle": "BRUKER CORP",
+    "cik": 1109354,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "12503M108": {
+    "ticker": "CBOE",
+    "issuer": "CBOE GLOBAL MKTS INC",
+    "matchedTitle": "Cboe Global Markets, Inc.",
+    "cik": 1374310,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "126408103": {
+    "ticker": "CSX",
+    "issuer": "CSX CORP",
+    "matchedTitle": "CSX CORP",
+    "cik": 277948,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "126650100": {
+    "ticker": "CVS",
+    "issuer": "CVS HEALTH CORP",
+    "matchedTitle": "CVS HEALTH Corp",
+    "cik": 64803,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "133131102": {
+    "ticker": "CPT",
+    "issuer": "CAMDEN PPTY TR",
+    "matchedTitle": "CAMDEN PROPERTY TRUST",
+    "cik": 906345,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "143658300": {
+    "ticker": "CCL",
+    "issuer": "CARNIVAL CORP",
+    "matchedTitle": "Carnival Corp Ltd.",
+    "cik": 815097,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "21871X109": {
+    "ticker": "CRBG",
+    "issuer": "COREBRIDGE FINL INC",
+    "matchedTitle": "Corebridge Financial, Inc.",
+    "cik": 1889539,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "253393102": {
+    "ticker": "DKS",
+    "issuer": "DICKS SPORTING GOODS INC",
+    "matchedTitle": "DICK'S SPORTING GOODS, INC.",
+    "cik": 1089063,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "253868103": {
+    "ticker": "DLR",
+    "issuer": "DIGITAL RLTY TR INC",
+    "matchedTitle": "DIGITAL REALTY TRUST, INC.",
+    "cik": 1297996,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "254687106": {
+    "ticker": "DIS",
+    "issuer": "DISNEY WALT CO",
+    "matchedTitle": "Walt Disney Co",
+    "cik": 1744489,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "28176E108": {
+    "ticker": "EW",
+    "issuer": "EDWARDS LIFESCIENCES CORP",
+    "matchedTitle": "Edwards Lifesciences Corp",
+    "cik": 1099800,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29445S100": {
+    "ticker": "EQPT",
+    "issuer": "EQUIPMENTSHARE COM INC",
+    "matchedTitle": "EquipmentShare.com Inc",
+    "cik": 1693736,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29452E101": {
+    "ticker": "EQH",
+    "issuer": "EQUITABLE HLDGS INC",
+    "matchedTitle": "Equitable Holdings, Inc.",
+    "cik": 1333986,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "31428X106": {
+    "ticker": "FDX",
+    "issuer": "FEDEX CORP",
+    "matchedTitle": "FEDEX CORP",
+    "cik": 1048911,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "314352105": {
+    "ticker": "FDXF",
+    "issuer": "FEDEX FGHT HLDG CO INC",
+    "matchedTitle": "FedEx Freight Holding Company, Inc.",
+    "cik": 2082247,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "31556C106": {
+    "ticker": "FRVO",
+    "issuer": "FERVO ENERGY CO",
+    "matchedTitle": "Fervo Energy Co",
+    "cik": 1853868,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "34385P108": {
+    "ticker": "LAB",
+    "issuer": "STANDARD BIOTOOLS INC",
+    "matchedTitle": "STANDARD BIOTOOLS INC.",
+    "cik": 1162194,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "34631F102": {
+    "ticker": "FPS",
+    "issuer": "FORGENT POWER SOLUTIONS INC",
+    "matchedTitle": "Forgent Power Solutions, Inc.",
+    "cik": 2080126,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "34959J108": {
+    "ticker": "FTV",
+    "issuer": "FORTIVE CORP",
+    "matchedTitle": "Fortive Corp",
+    "cik": 1659166,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "363576109": {
+    "ticker": "AJG",
+    "issuer": "GALLAGHER ARTHUR J & CO",
+    "matchedTitle": "Arthur J.Gallagher & Co.",
+    "cik": 354190,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "37045V100": {
+    "ticker": "GM",
+    "issuer": "GENERAL MTRS CO",
+    "matchedTitle": "General Motors Co",
+    "cik": 1467858,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "37611X209": {
+    "ticker": "DNA",
+    "issuer": "GINKGO BIOWORKS HOLDINGS INC",
+    "matchedTitle": "Ginkgo Bioworks Holdings, Inc.",
+    "cik": 1830214,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "40412C101": {
+    "ticker": "HCA",
+    "issuer": "HCA HEALTHCARE INC",
+    "matchedTitle": "HCA Healthcare, Inc.",
+    "cik": 860730,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "418056107": {
+    "ticker": "HAS",
+    "issuer": "HASBRO INC",
+    "matchedTitle": "HASBRO, INC.",
+    "cik": 46080,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "437076102": {
+    "ticker": "HD",
+    "issuer": "HOME DEPOT INC",
+    "matchedTitle": "HOME DEPOT, INC.",
+    "cik": 354950,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "45676K103": {
+    "ticker": "INFQ",
+    "issuer": "INFLEQTION INC",
+    "matchedTitle": "Infleqtion, Inc.",
+    "cik": 2007825,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "45841N107": {
+    "ticker": "IBKR",
+    "issuer": "INTERACTIVE BROKERS GROUP IN",
+    "matchedTitle": "Interactive Brokers Group, Inc.",
+    "cik": 1381197,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "45866F104": {
+    "ticker": "ICE",
+    "issuer": "INTERCONTINENTAL EXCHANGE IN",
+    "matchedTitle": "Intercontinental Exchange, Inc.",
+    "cik": 1571949,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "46625H100": {
+    "ticker": "JPM",
+    "issuer": "JPMORGAN CHASE & CO",
+    "matchedTitle": "JPMORGAN CHASE & CO",
+    "cik": 19617,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "526107107": {
+    "ticker": "LII",
+    "issuer": "LENNOX INTL INC",
+    "matchedTitle": "LENNOX INTERNATIONAL INC",
+    "cik": 1069202,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "550021109": {
+    "ticker": "LULU",
+    "issuer": "LULULEMON ATHLETICA INC",
+    "matchedTitle": "lululemon athletica inc.",
+    "cik": 1397187,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "580135101": {
+    "ticker": "MCD",
+    "issuer": "MCDONALDS CORP",
+    "matchedTitle": "MCDONALDS CORP",
+    "cik": 63908,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "58507V107": {
+    "ticker": "MDLN",
+    "issuer": "MEDLINE INC",
+    "matchedTitle": "Medline Inc.",
+    "cik": 2046386,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "59522J103": {
+    "ticker": "MAA",
+    "issuer": "MID-AMER APT CMNTYS INC",
+    "matchedTitle": "MID AMERICA APARTMENT COMMUNITIES INC.",
+    "cik": 912595,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "617446448": {
+    "ticker": "MS",
+    "issuer": "MORGAN STANLEY",
+    "matchedTitle": "MORGAN STANLEY",
+    "cik": 895421,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "687604108": {
+    "ticker": "ORKA",
+    "issuer": "ORUKA THERAPEUTICS INC",
+    "matchedTitle": "Oruka Therapeutics, Inc.",
+    "cik": 907654,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "693475105": {
+    "ticker": "PNC",
+    "issuer": "PNC FINL SVCS GROUP INC",
+    "matchedTitle": "PNC FINANCIAL SERVICES GROUP, INC.",
+    "cik": 713676,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "713317105": {
+    "ticker": "PEPG",
+    "issuer": "PEPGEN INC",
+    "matchedTitle": "PepGen Inc.",
+    "cik": 1835597,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "743315103": {
+    "ticker": "PGR",
+    "issuer": "PROGRESSIVE CORP",
+    "matchedTitle": "PROGRESSIVE CORP/OH/",
+    "cik": 80661,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "74768A104": {
+    "ticker": "QNT",
+    "issuer": "QUANTINUUM INC",
+    "matchedTitle": "Quantinuum Inc.",
+    "cik": 2110105,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "750940108": {
+    "ticker": "RAL",
+    "issuer": "RALLIANT CORP",
+    "matchedTitle": "Ralliant Corp",
+    "cik": 2041385,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "75120L209": {
+    "ticker": "RLYB",
+    "issuer": "RALLYBIO CORP",
+    "matchedTitle": "Rallybio Corp",
+    "cik": 1739410,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "758750103": {
+    "ticker": "RRX",
+    "issuer": "REGAL REXNORD CORPORATION",
+    "matchedTitle": "REGAL REXNORD CORP",
+    "cik": 82811,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "808513105": {
+    "ticker": "SCHW",
+    "issuer": "SCHWAB CHARLES CORP",
+    "matchedTitle": "SCHWAB CHARLES CORP",
+    "cik": 316709,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "824348106": {
+    "ticker": "SHW",
+    "issuer": "SHERWIN WILLIAMS CO",
+    "matchedTitle": "SHERWIN WILLIAMS CO",
+    "cik": 89800,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "829401108": {
+    "ticker": "SION",
+    "issuer": "SIONNA THERAPEUTICS INC",
+    "matchedTitle": "Sionna Therapeutics, Inc.",
+    "cik": 2036042,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "833445109": {
+    "ticker": "SNOW",
+    "issuer": "SNOWFLAKE INC",
+    "matchedTitle": "Snowflake Inc.",
+    "cik": 1640147,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "83417M104": {
+    "ticker": "SEDG",
+    "issuer": "SOLAREDGE TECHNOLOGIES INC",
+    "matchedTitle": "SOLAREDGE TECHNOLOGIES, INC.",
+    "cik": 1419612,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "872590104": {
+    "ticker": "TMUS",
+    "issuer": "T-MOBILE US INC",
+    "matchedTitle": "T-Mobile US, Inc.",
+    "cik": 1283699,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "874054109": {
+    "ticker": "TTWO",
+    "issuer": "TAKE-TWO INTERACTIVE SOFTWAR",
+    "matchedTitle": "TAKE TWO INTERACTIVE SOFTWARE INC",
+    "cik": 946581,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.9824561403508771
+  },
+  "88160R101": {
+    "ticker": "TSLA",
+    "issuer": "TESLA INC",
+    "matchedTitle": "Tesla, Inc.",
+    "cik": 1318605,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "889478103": {
+    "ticker": "TOL",
+    "issuer": "TOLL BROTHERS INC",
+    "matchedTitle": "Toll Brothers, Inc.",
+    "cik": 794170,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "892672106": {
+    "ticker": "TW",
+    "issuer": "TRADEWEB MKTS INC",
+    "matchedTitle": "Tradeweb Markets Inc.",
+    "cik": 1758730,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "89532M101": {
+    "ticker": "TRVI",
+    "issuer": "TREVI THERAPEUTICS INC",
+    "matchedTitle": "Trevi Therapeutics, Inc.",
+    "cik": 1563880,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "912008109": {
+    "ticker": "USFD",
+    "issuer": "US FOODS HLDG CORP",
+    "matchedTitle": "US Foods Holding Corp.",
+    "cik": 1665918,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "922967104": {
+    "ticker": "MANE",
+    "issuer": "VERADERMICS INC",
+    "matchedTitle": "Veradermics, Inc",
+    "cik": 1827635,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "941848103": {
+    "ticker": "WAT",
+    "issuer": "WATERS CORP",
+    "matchedTitle": "WATERS CORP /DE/",
+    "cik": 1000697,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "955306105": {
+    "ticker": "WST",
+    "issuer": "WEST PHARMACEUTICAL SVSC INC",
+    "matchedTitle": "WEST PHARMACEUTICAL SERVICES INC",
+    "cik": 105770,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "98386P102": {
+    "ticker": "XE",
+    "issuer": "X-ENERGY INC",
+    "matchedTitle": "X-Energy, Inc.",
+    "cik": 2088896,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G0260P102": {
+    "ticker": "AS",
+    "issuer": "AMER SPORTS INC",
+    "matchedTitle": "Amer Sports, Inc.",
+    "cik": 1988894,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G2004J103": {
+    "ticker": "CCL",
+    "issuer": "CARNIVAL CORP LTD",
+    "matchedTitle": "Carnival Corp Ltd.",
+    "cik": 815097,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G2R11M108": {
+    "ticker": "DPC",
+    "issuer": "DPC HOLDINGS PLC",
+    "matchedTitle": "DPC Holdings PLC",
+    "cik": 2107018,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G3265R107": {
+    "ticker": "APTV",
+    "issuer": "APTIV PLC",
+    "matchedTitle": "Aptiv PLC",
+    "cik": 1521332,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G51502105": {
+    "ticker": "JCI",
+    "issuer": "JOHNSON CONTROLS INTERNATION",
+    "matchedTitle": "Johnson Controls International plc",
+    "cik": 833444,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "H42097107": {
+    "ticker": "UBS",
+    "issuer": "UBS GROUP AG",
+    "matchedTitle": "UBS Group AG",
+    "cik": 1610520,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "N3167Y103": {
+    "ticker": "RACE",
+    "issuer": "FERRARI N V",
+    "matchedTitle": "Ferrari N.V.",
+    "cik": 1648416,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "N69605108": {
+    "ticker": "PHVS",
+    "issuer": "PHARVARIS N V",
+    "matchedTitle": "Pharvaris N.V.",
+    "cik": 1830487,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "N82405106": {
+    "ticker": "STLA",
+    "issuer": "STELLANTIS N.V",
+    "matchedTitle": "Stellantis N.V.",
+    "cik": 1605484,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "032095101": {
+    "ticker": "APH",
+    "issuer": "AMPHENOL CORP",
+    "matchedTitle": "AMPHENOL CORP /DE/",
+    "cik": 820313,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "038222105": {
+    "ticker": "AMAT",
+    "issuer": "APPLIED MATLS INC",
+    "matchedTitle": "APPLIED MATERIALS INC /DE",
+    "cik": 6951,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "03831W108": {
+    "ticker": "APP",
+    "issuer": "APPLOVIN CORP",
+    "matchedTitle": "AppLovin Corp",
+    "cik": 1751008,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "04010E109": {
+    "ticker": "AGX",
+    "issuer": "ARGAN INC",
+    "matchedTitle": "ARGAN INC",
+    "cik": 100591,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "09857L108": {
+    "ticker": "BKNG",
+    "issuer": "BOOKING HOLDINGS INC",
+    "matchedTitle": "Booking Holdings Inc.",
+    "cik": 1075531,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "101137107": {
+    "ticker": "BSX",
+    "issuer": "BOSTON SCIENTIFIC CORP",
+    "matchedTitle": "BOSTON SCIENTIFIC CORP",
+    "cik": 885725,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "171779309": {
+    "ticker": "CIEN",
+    "issuer": "CIENA CORP",
+    "matchedTitle": "CIENA CORP",
+    "cik": 936395,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "184496107": {
+    "ticker": "CLH",
+    "issuer": "CLEAN HARBORS INC",
+    "matchedTitle": "CLEAN HARBORS INC",
+    "cik": 822818,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "43300A203": {
+    "ticker": "HLT",
+    "issuer": "HILTON WORLDWIDE HLDGS INC",
+    "matchedTitle": "Hilton Worldwide Holdings Inc.",
+    "cik": 1585689,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "48251W104": {
+    "ticker": "KKR",
+    "issuer": "KKR & CO L P DEL",
+    "matchedTitle": "KKR & Co.Inc.",
+    "cik": 1404912,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "50012A108": {
+    "ticker": "KGS",
+    "issuer": "KODIAK GAS SVCS INC",
+    "matchedTitle": "Kodiak Gas Services, Inc.",
+    "cik": 1767042,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "50212V100": {
+    "ticker": "LPLA",
+    "issuer": "LPL FINL HLDGS INC",
+    "matchedTitle": "LPL Financial Holdings Inc.",
+    "cik": 1397911,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "58155Q103": {
+    "ticker": "MCK",
+    "issuer": "MCKESSON CORP",
+    "matchedTitle": "MCKESSON CORP",
+    "cik": 927653,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "778920306": {
+    "ticker": "SHAZW",
+    "issuer": "SHARONAI HOLDINGS INC",
+    "matchedTitle": "SharonAI Holdings Inc.",
+    "cik": 2068385,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "859241101": {
+    "ticker": "STRL",
+    "issuer": "STERLING INFRASTRUCTURE INC",
+    "matchedTitle": "STERLING INFRASTRUCTURE, INC.",
+    "cik": 874238,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "87422Q109": {
+    "ticker": "TLN",
+    "issuer": "TALEN ENERGY CORP",
+    "matchedTitle": "Talen Energy Corp",
+    "cik": 1622536,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "88033G407": {
+    "ticker": "THC",
+    "issuer": "TENET HEALTHCARE CORP",
+    "matchedTitle": "TENET HEALTHCARE CORP",
+    "cik": 70318,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "880770102": {
+    "ticker": "TER",
+    "issuer": "TERADYNE INC",
+    "matchedTitle": "TERADYNE, INC",
+    "cik": 97210,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "88080T104": {
+    "ticker": "WULF",
+    "issuer": "TERAWULF INC",
+    "matchedTitle": "TERAWULF INC.",
+    "cik": 1083301,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "929160109": {
+    "ticker": "VMC",
+    "issuer": "VULCAN MATLS CO",
+    "matchedTitle": "Vulcan Materials CO",
+    "cik": 1396009,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G6683N103": {
+    "ticker": "NU",
+    "issuer": "NU HLDGS LTD",
+    "matchedTitle": "Nu Holdings Ltd.",
+    "cik": 1691493,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "H5919C104": {
+    "ticker": "ONON",
+    "issuer": "ON HLDG AG",
+    "matchedTitle": "On Holding AG",
+    "cik": 1858985,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "L8681T102": {
+    "ticker": "SPOT",
+    "issuer": "SPOTIFY TECHNOLOGY S A",
+    "matchedTitle": "Spotify Technology S.A.",
+    "cik": 1639920,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "N97284108": {
+    "ticker": "NBIS",
+    "issuer": "NEBIUS GROUP N.V.",
+    "matchedTitle": "Nebius Group N.V.",
+    "cik": 1513845,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00165C302": {
+    "ticker": "AMC",
+    "issuer": "AMC ENTMT HLDGS INC",
+    "matchedTitle": "AMC ENTERTAINMENT HOLDINGS, INC.",
+    "cik": 1411579,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "038923108": {
+    "ticker": "ABR",
+    "issuer": "ARBOR REALTY TRUST INC",
+    "matchedTitle": "ARBOR REALTY TRUST INC",
+    "cik": 1253986,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "08862E109": {
+    "ticker": "BYND",
+    "issuer": "BEYOND MEAT INC",
+    "matchedTitle": "BEYOND MEAT, INC.",
+    "cik": 1655210,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "099502106": {
+    "ticker": "BAH",
+    "issuer": "BOOZ ALLEN HAMILTON HLDG COR",
+    "matchedTitle": "Booz Allen Hamilton Holding Corp",
+    "cik": 1443646,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "12541W209": {
+    "ticker": "CHRW",
+    "issuer": "C H ROBINSON WORLDWIDE IN",
+    "matchedTitle": "C.H.ROBINSON WORLDWIDE, INC.",
+    "cik": 1043277,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "15675D103": {
+    "ticker": "CBRS",
+    "issuer": "CEREBRAS SYSTEMS INC",
+    "matchedTitle": "Cerebras Systems Inc.",
+    "cik": 2021728,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "15961R303": {
+    "ticker": "CHPT",
+    "issuer": "CHARGEPOINT HOLDINGS INC",
+    "matchedTitle": "ChargePoint Holdings, Inc.",
+    "cik": 1777393,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "16935C109": {
+    "ticker": "CHYM",
+    "issuer": "CHIME FINL INC",
+    "matchedTitle": "Chime Financial, Inc.",
+    "cik": 1795586,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "199908104": {
+    "ticker": "FIX",
+    "issuer": "COMFORT SYS USA INC",
+    "matchedTitle": "COMFORT SYSTEMS USA INC",
+    "cik": 1035983,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "21037T109": {
+    "ticker": "CEG",
+    "issuer": "CONSTELLATION ENERGY CORP",
+    "matchedTitle": "Constellation Energy Corp",
+    "cik": 1868275,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "25809K105": {
+    "ticker": "DASH",
+    "issuer": "DOORDASH INC",
+    "matchedTitle": "DoorDash, Inc.",
+    "cik": 1792789,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29355A107": {
+    "ticker": "ENPH",
+    "issuer": "ENPHASE ENERGY INC",
+    "matchedTitle": "Enphase Energy, Inc.",
+    "cik": 1463101,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "31946M103": {
+    "ticker": "FCNCA",
+    "issuer": "FIRST CTZNS BANCSHARES INC D",
+    "matchedTitle": "FIRST CITIZENS BANCSHARES INC /DE/",
+    "cik": 798941,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "36828A101": {
+    "ticker": "GEV",
+    "issuer": "GE VERNOVA INC",
+    "matchedTitle": "GE Vernova Inc.",
+    "cik": 1996810,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "368736104": {
+    "ticker": "GNRC",
+    "issuer": "GENERAC HLDGS INC",
+    "matchedTitle": "GENERAC HOLDINGS INC.",
+    "cik": 1474735,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "46120E602": {
+    "ticker": "ISRG",
+    "issuer": "INTUITIVE SURGICAL INC",
+    "matchedTitle": "INTUITIVE SURGICAL INC",
+    "cik": 1035267,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "58463J304": {
+    "ticker": "MPT",
+    "issuer": "MEDICAL PROPERTIES TRUST INC",
+    "matchedTitle": "MEDICAL PROPERTIES TRUST INC",
+    "cik": 1287865,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "670002401": {
+    "ticker": "NVAX",
+    "issuer": "NOVAVAX INC",
+    "matchedTitle": "NOVAVAX INC",
+    "cik": 1000694,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "72352L106": {
+    "ticker": "PINS",
+    "issuer": "PINTEREST INC",
+    "matchedTitle": "PINTEREST, INC.",
+    "cik": 1506293,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "72919P202": {
+    "ticker": "PLUG",
+    "issuer": "PLUG PWR INC",
+    "matchedTitle": "PLUG POWER INC",
+    "cik": 1093691,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "74767V109": {
+    "ticker": "QS",
+    "issuer": "QUANTUMSCAPE CORP",
+    "matchedTitle": "QuantumScape Corp",
+    "cik": 1811414,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "76680R206": {
+    "ticker": "RNG",
+    "issuer": "RINGCENTRAL INC",
+    "matchedTitle": "RingCentral, Inc.",
+    "cik": 1384905,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "85208M102": {
+    "ticker": "SFM",
+    "issuer": "SPROUTS FMRS MKT INC",
+    "matchedTitle": "Sprouts Farmers Market, Inc.",
+    "cik": 1575515,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "860897107": {
+    "ticker": "SFIX",
+    "issuer": "STITCH FIX INC",
+    "matchedTitle": "Stitch Fix, Inc.",
+    "cik": 1576942,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "871607107": {
+    "ticker": "SNPS",
+    "issuer": "SYNOPSYS INC",
+    "matchedTitle": "SYNOPSYS INC",
+    "cik": 883241,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "88339J105": {
+    "ticker": "TTD",
+    "issuer": "THE TRADE DESK INC",
+    "matchedTitle": "Trade Desk, Inc.",
+    "cik": 1671933,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "90364P105": {
+    "ticker": "PATH",
+    "issuer": "UIPATH INC",
+    "matchedTitle": "UiPath, Inc.",
+    "cik": 1734722,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "91680M107": {
+    "ticker": "UPST",
+    "issuer": "UPSTART HLDGS INC",
+    "matchedTitle": "Upstart Holdings, Inc.",
+    "cik": 1647639,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92537N108": {
+    "ticker": "VRT",
+    "issuer": "VERTIV HOLDINGS CO",
+    "matchedTitle": "Vertiv Holdings Co",
+    "cik": 1674101,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98954M101": {
+    "ticker": "ZG",
+    "issuer": "ZILLOW GROUP INC",
+    "matchedTitle": "ZILLOW GROUP, INC.",
+    "cik": 1617640,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98954M200": {
+    "ticker": "Z",
+    "issuer": "ZILLOW GROUP INC",
+    "matchedTitle": "ZILLOW GROUP, INC.",
+    "cik": 1617640,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G29183103": {
+    "ticker": "ETN",
+    "issuer": "EATON CORP PLC",
+    "matchedTitle": "Eaton Corp plc",
+    "cik": 1551182,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00138L108": {
+    "ticker": "RERE",
+    "issuer": "ATRENEW INC",
+    "matchedTitle": "ATRenew Inc.",
+    "cik": 1838957,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "03769M106": {
+    "ticker": "APO",
+    "issuer": "APOLLO GLOBAL MGMT INC",
+    "matchedTitle": "Apollo Global Management, Inc.",
+    "cik": 1858681,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "17253J106": {
+    "ticker": "CIFR",
+    "issuer": "CIPHER DIGITAL INC",
+    "matchedTitle": "Cipher Digital Inc.",
+    "cik": 1819989,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "219948106": {
+    "ticker": "CPAY",
+    "issuer": "CORPAY INC",
+    "matchedTitle": "CORPAY, INC.",
+    "cik": 1175454,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "22160N109": {
+    "ticker": "CSGP",
+    "issuer": "COSTAR GROUP INC",
+    "matchedTitle": "COSTAR GROUP, INC.",
+    "cik": 1057352,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "316841105": {
+    "ticker": "FIG",
+    "issuer": "FIGMA INC",
+    "matchedTitle": "Figma, Inc.",
+    "cik": 1579878,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "36866J105": {
+    "ticker": "GEMI",
+    "issuer": "GEMINI SPACE STA INC",
+    "matchedTitle": "Gemini Space Station, Inc.",
+    "cik": 2055592,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "531229755": {
+    "ticker": "FWONA",
+    "issuer": "LIBERTY MEDIA CORP DEL",
+    "matchedTitle": "Liberty Media Corp",
+    "cik": 1560385,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55318A108": {
+    "ticker": "MNTN",
+    "issuer": "MNTN INC",
+    "matchedTitle": "MNTN, Inc.",
+    "cik": 1891027,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "64119N608": {
+    "ticker": "NTSK",
+    "issuer": "NETSKOPE INC",
+    "matchedTitle": "Netskope Inc",
+    "cik": 2063196,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "70450C101": {
+    "ticker": "PAYP",
+    "issuer": "PAYPAY CORP",
+    "matchedTitle": "PayPay Corp",
+    "cik": 2080845,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "732908108": {
+    "ticker": "PONY",
+    "issuer": "PONY AI INC",
+    "matchedTitle": "Pony AI Inc.",
+    "cik": 1969302,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "74275K108": {
+    "ticker": "PCOR",
+    "issuer": "PROCORE TECHNOLOGIES INC",
+    "matchedTitle": "PROCORE TECHNOLOGIES, INC.",
+    "cik": 1611052,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "770701100": {
+    "ticker": "RVI",
+    "issuer": "ROBINHOOD VENTURES FD I",
+    "matchedTitle": "Robinhood Ventures Fund I",
+    "cik": 2085091,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "81762P102": {
+    "ticker": "NOW",
+    "issuer": "SERVICENOW INC",
+    "matchedTitle": "ServiceNow, Inc.",
+    "cik": 1373715,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98980G102": {
+    "ticker": "ZS",
+    "issuer": "ZSCALER INC",
+    "matchedTitle": "Zscaler, Inc.",
+    "cik": 1713683,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G00894108": {
+    "ticker": "ARX",
+    "issuer": "ACCELERANT HOLDINGS",
+    "matchedTitle": "Accelerant Holdings",
+    "cik": 1997350,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G16910120": {
+    "ticker": "BLSH",
+    "issuer": "BULLISH",
+    "matchedTitle": "Bullish",
+    "cik": 1872195,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G32089107": {
+    "ticker": "ETOR",
+    "issuer": "ETORO GROUP LTD",
+    "matchedTitle": "eToro Group Ltd.",
+    "cik": 1493318,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G5279N105": {
+    "ticker": "KLAR",
+    "issuer": "KLARNA GROUP PLC",
+    "matchedTitle": "Klarna Group plc",
+    "cik": 2003292,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G9572D103": {
+    "ticker": "BULL",
+    "issuer": "WEBULL CORP",
+    "matchedTitle": "Webull Corp",
+    "cik": 1866364,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00108J109": {
+    "ticker": "ACMR",
+    "issuer": "ACM RESH INC",
+    "matchedTitle": "ACM Research, Inc.",
+    "cik": 1680062,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00130H105": {
+    "ticker": "AES",
+    "issuer": "AES CORP",
+    "matchedTitle": "AES CORP",
+    "cik": 874761,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "002824100": {
+    "ticker": "ABT",
+    "issuer": "ABBOTT LABORATORIES",
+    "matchedTitle": "ABBOTT LABORATORIES",
+    "cik": 1800,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "004239109": {
+    "ticker": "AKR",
+    "issuer": "ACADIA RLTY TR",
+    "matchedTitle": "ACADIA REALTY TRUST",
+    "cik": 899629,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00676P107": {
+    "ticker": "ADEA",
+    "issuer": "ADEIA INC",
+    "matchedTitle": "Adeia Inc.",
+    "cik": 1803696,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "00724F101": {
+    "ticker": "ADBE",
+    "issuer": "ADOBE INC",
+    "matchedTitle": "ADOBE INC.",
+    "cik": 796343,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "01021M104": {
+    "ticker": "AKTS",
+    "issuer": "AKTIS ONCOLOGY INC",
+    "matchedTitle": "Aktis Oncology, Inc.",
+    "cik": 2035832,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "010911105": {
+    "ticker": "ALMR",
+    "issuer": "ALAMAR BIOSCIENCES INC",
+    "matchedTitle": "Alamar Biosciences, Inc.",
+    "cik": 2104204,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "018802108": {
+    "ticker": "LNT",
+    "issuer": "ALLIANT ENERGY CORP",
+    "matchedTitle": "ALLIANT ENERGY CORP",
+    "cik": 352541,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "023939101": {
+    "ticker": "AMTM",
+    "issuer": "AMENTUM HOLDINGS INC",
+    "matchedTitle": "Amentum Holdings, Inc.",
+    "cik": 2011286,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "025537101": {
+    "ticker": "AEP",
+    "issuer": "AMERICAN ELEC PWR CO INC",
+    "matchedTitle": "AMERICAN ELECTRIC POWER CO INC",
+    "cik": 4904,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.9545454545454546
+  },
+  "033853102": {
+    "ticker": "ANDG",
+    "issuer": "ANDERSEN GROUP INC",
+    "matchedTitle": "Andersen Group Inc.",
+    "cik": 2065708,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "03761U502": {
+    "ticker": "MFIC",
+    "issuer": "MIDCAP FINANCIAL INVSTMNT CO",
+    "matchedTitle": "MidCap Financial Investment Corp",
+    "cik": 1278752,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "03815J107": {
+    "ticker": "AADX",
+    "issuer": "APPLIED AEROSPACE & DEFENSE",
+    "matchedTitle": "Applied Aerospace & Defense, Inc.",
+    "cik": 2118195,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "039483102": {
+    "ticker": "ADM",
+    "issuer": "ARCHER DANIELS MIDLAND CO",
+    "matchedTitle": "Archer-Daniels-Midland Co",
+    "cik": 7084,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "039653100": {
+    "ticker": "ACA",
+    "issuer": "ARCOSA INC",
+    "matchedTitle": "Arcosa, Inc.",
+    "cik": 1739445,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "04271T100": {
+    "ticker": "ARRY",
+    "issuer": "ARRAY TECHNOLOGIES INC",
+    "matchedTitle": "Array Technologies, Inc.",
+    "cik": 1820721,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "04339D105": {
+    "ticker": "ARXS",
+    "issuer": "ARXIS INC",
+    "matchedTitle": "Arxis, Inc.",
+    "cik": 2093536,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "049468101": {
+    "ticker": "TEAM",
+    "issuer": "ATLASSIAN CORPORATION",
+    "matchedTitle": "Atlassian Corp",
+    "cik": 1650372,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "05348Y105": {
+    "ticker": "AVLN",
+    "issuer": "AVALYN PHARMACEUTICALS INC",
+    "matchedTitle": "Avalyn Pharma Inc.",
+    "cik": 1540171,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "06652K103": {
+    "ticker": "BKU",
+    "issuer": "BANKUNITED INC",
+    "matchedTitle": "BankUnited, Inc.",
+    "cik": 1504008,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "088929104": {
+    "ticker": "BGC",
+    "issuer": "BGC GROUP INC",
+    "matchedTitle": "BGC Group, Inc.",
+    "cik": 1094831,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "090043100": {
+    "ticker": "BILL",
+    "issuer": "BILL HOLDINGS INC",
+    "matchedTitle": "BILL Holdings, Inc.",
+    "cik": 1786352,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "090168105": {
+    "ticker": "BLLN",
+    "issuer": "BILLIONTOONE INC",
+    "matchedTitle": "BillionToOne, Inc.",
+    "cik": 2070849,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "09073M104": {
+    "ticker": "TECH",
+    "issuer": "BIO-TECHNE CORP",
+    "matchedTitle": "BIO-TECHNE Corp",
+    "cik": 842023,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "092244102": {
+    "ticker": "BRCB",
+    "issuer": "BLACK ROCK COFFEE BAR INC",
+    "matchedTitle": "Black Rock Coffee Bar, Inc.",
+    "cik": 2068577,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "09260D107": {
+    "ticker": "BX",
+    "issuer": "BLACKSTONE INC",
+    "matchedTitle": "Blackstone Inc.",
+    "cik": 1393818,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "09261X102": {
+    "ticker": "BXSL",
+    "issuer": "BLACKSTONE SECD LENDING FD",
+    "matchedTitle": "Blackstone Secured Lending Fund",
+    "cik": 1736035,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "09581B103": {
+    "ticker": "OWL",
+    "issuer": "BLUE OWL CAPITAL INC",
+    "matchedTitle": "BLUE OWL CAPITAL INC.",
+    "cik": 1823945,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "095924106": {
+    "ticker": "OTF",
+    "issuer": "BLUE OWL TECHNOLOGY FIN CORP",
+    "matchedTitle": "Blue Owl Technology Finance Corp.",
+    "cik": 1747777,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "09681N106": {
+    "ticker": "BOBS",
+    "issuer": "BOBS DISC FURNITURE INC",
+    "matchedTitle": "Bob's Discount Furniture, Inc.",
+    "cik": 2085187,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "099724106": {
+    "ticker": "BWA",
+    "issuer": "BORGWARNER INC",
+    "matchedTitle": "BORGWARNER INC",
+    "cik": 908255,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "10948W103": {
+    "ticker": "AAMI",
+    "issuer": "ACADIAN ASSET MANAGEMENT INC",
+    "matchedTitle": "Acadian Asset Management Inc.",
+    "cik": 1748824,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "12008R107": {
+    "ticker": "BLDR",
+    "issuer": "BUILDERS FIRSTSOURCE INC",
+    "matchedTitle": "Builders FirstSource, Inc.",
+    "cik": 1316835,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "125269100": {
+    "ticker": "CF",
+    "issuer": "CF INDUSTRIES HOLD",
+    "matchedTitle": "CF Industries Holdings, Inc.",
+    "cik": 1324404,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "125896100": {
+    "ticker": "CMS",
+    "issuer": "CMS ENERGY CORP",
+    "matchedTitle": "CMS ENERGY CORP",
+    "cik": 811156,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "127537207": {
+    "ticker": "CDZI",
+    "issuer": "CADIZ INC",
+    "matchedTitle": "CADIZ INC",
+    "cik": 727273,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "12769G100": {
+    "ticker": "CZR",
+    "issuer": "CAESARS ENTERTAINMENT INC NE",
+    "matchedTitle": "Caesars Entertainment, Inc.",
+    "cik": 1590895,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "13321L108": {
+    "ticker": "CCJ",
+    "issuer": "CAMECO CORP",
+    "matchedTitle": "CAMECO CORP",
+    "cik": 1009001,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "14174T107": {
+    "ticker": "CTRE",
+    "issuer": "CARETRUST REIT INC",
+    "matchedTitle": "CareTrust REIT, Inc.",
+    "cik": 1590717,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "14316J108": {
+    "ticker": "CG",
+    "issuer": "CARLYLE GROUP INC",
+    "matchedTitle": "Carlyle Group Inc.",
+    "cik": 1527166,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "152413100": {
+    "ticker": "CBC",
+    "issuer": "CENTRAL BANCOMPANY",
+    "matchedTitle": "Central Bancompany, Inc.",
+    "cik": 2065601,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "172573107": {
+    "ticker": "CRCL",
+    "issuer": "CIRCLE INTERNET GROUP INC",
+    "matchedTitle": "Circle Internet Group, Inc.",
+    "cik": 1876042,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "174610105": {
+    "ticker": "CFG",
+    "issuer": "CITIZENS FINL GROUP INC",
+    "matchedTitle": "CITIZENS FINANCIAL GROUP INC/RI",
+    "cik": 759944,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "20451Q104": {
+    "ticker": "CODI",
+    "issuer": "COMPASS DIVERSIFIED",
+    "matchedTitle": "Compass Diversified Holdings",
+    "cik": 1345126,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "21874C102": {
+    "ticker": "CNM",
+    "issuer": "CORE & MAIN INC",
+    "matchedTitle": "Core & Main, Inc.",
+    "cik": 1856525,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "233331107": {
+    "ticker": "DTE",
+    "issuer": "DTE ENERGY CO",
+    "matchedTitle": "DTE ENERGY CO",
+    "cik": 936340,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "23804L103": {
+    "ticker": "DDOG",
+    "issuer": "DATADOG INC",
+    "matchedTitle": "Datadog, Inc.",
+    "cik": 1561550,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "25401T603": {
+    "ticker": "DBRG",
+    "issuer": "DIGITALBRIDGE GROUP INC",
+    "matchedTitle": "DigitalBridge Group, Inc.",
+    "cik": 1679688,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "25746U109": {
+    "ticker": "D",
+    "issuer": "DOMINION ENERGY INC",
+    "matchedTitle": "DOMINION ENERGY, INC",
+    "cik": 715957,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "26614N102": {
+    "ticker": "DD",
+    "issuer": "DUPONT DE NEMOURS INC",
+    "matchedTitle": "DuPont de Nemours, Inc.",
+    "cik": 1666700,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "267475101": {
+    "ticker": "DY",
+    "issuer": "DYCOM INDS INC",
+    "matchedTitle": "DYCOM INDUSTRIES INC",
+    "cik": 67215,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "28256A109": {
+    "ticker": "ENRD",
+    "issuer": "EINRIDE AB",
+    "matchedTitle": "Einride AB",
+    "cik": 2095096,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29084Q100": {
+    "ticker": "EME",
+    "issuer": "EMCOR GROUP INC",
+    "matchedTitle": "EMCOR Group, Inc.",
+    "cik": 105634,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29275Y102": {
+    "ticker": "ENS",
+    "issuer": "ENERSYS",
+    "matchedTitle": "EnerSys",
+    "cik": 1289308,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29364G103": {
+    "ticker": "ETR",
+    "issuer": "ENTERGY CORP NEW",
+    "matchedTitle": "ENTERGY CORP /DE/",
+    "cik": 65984,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "29786A106": {
+    "ticker": "ETSY",
+    "issuer": "ETSY INC",
+    "matchedTitle": "ETSY INC",
+    "cik": 1370637,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "30040W108": {
+    "ticker": "ES",
+    "issuer": "EVERSOURCE ENERGY",
+    "matchedTitle": "EVERSOURCE ENERGY",
+    "cik": 72741,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "30052F100": {
+    "ticker": "EVGO",
+    "issuer": "EVGO INC",
+    "matchedTitle": "EVgo Inc.",
+    "cik": 1821159,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "30161N101": {
+    "ticker": "EXC",
+    "issuer": "EXELON CORP",
+    "matchedTitle": "EXELON CORP",
+    "cik": 1109357,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "314911108": {
+    "ticker": "FRMI",
+    "issuer": "FERMI INC",
+    "matchedTitle": "Fermi Inc.",
+    "cik": 2071778,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "336433107": {
+    "ticker": "FSLR",
+    "issuer": "FIRST SOLAR INC",
+    "matchedTitle": "FIRST SOLAR, INC.",
+    "cik": 1274494,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "337932107": {
+    "ticker": "FE",
+    "issuer": "FIRSTENERGY CORP",
+    "matchedTitle": "FIRSTENERGY CORP",
+    "cik": 1031296,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "35671D857": {
+    "ticker": "FCX",
+    "issuer": "FREEPORT MCMORAN INC",
+    "matchedTitle": "FREEPORT-MCMORAN INC",
+    "cik": 831259,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "35834F104": {
+    "ticker": "TE",
+    "issuer": "T1 ENERGY INC",
+    "matchedTitle": "T1 Energy Inc.",
+    "cik": 1992243,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "36168Q104": {
+    "ticker": "GFL",
+    "issuer": "GFL ENVIRONMENTAL INC",
+    "matchedTitle": "GFL Environmental Inc.",
+    "cik": 1780232,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "36317J209": {
+    "ticker": "GLXY",
+    "issuer": "GALAXY DIGITAL INC.",
+    "matchedTitle": "Galaxy Digital Inc.",
+    "cik": 1859392,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "37890B100": {
+    "ticker": "GBTG",
+    "issuer": "GLOBAL BUSINESS TRAVEL GROUP",
+    "matchedTitle": "Global Business Travel Group, Inc.",
+    "cik": 1820872,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "37959E102": {
+    "ticker": "GL",
+    "issuer": "GLOBE LIFE INC",
+    "matchedTitle": "GLOBE LIFE INC.",
+    "cik": 320335,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "398182303": {
+    "ticker": "AHR",
+    "issuer": "AMERICAN HEALTHCARE REIT INC",
+    "matchedTitle": "American Healthcare REIT, Inc.",
+    "cik": 1632970,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "43849R105": {
+    "ticker": "HONA",
+    "issuer": "HONEYWELL AEROSPACE INC",
+    "matchedTitle": "Honeywell Aerospace Inc.",
+    "cik": 2089271,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "438516106": {
+    "ticker": "HON",
+    "issuer": "HONEYWELL INTL INC",
+    "matchedTitle": "HONEYWELL INTERNATIONAL INC",
+    "cik": 773840,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "438516205": {
+    "ticker": "HON",
+    "issuer": "HONEYWELL INTL INC",
+    "matchedTitle": "HONEYWELL INTERNATIONAL INC",
+    "cik": 773840,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "45073V108": {
+    "ticker": "ITT",
+    "issuer": "ITT INC",
+    "matchedTitle": "ITT INC.",
+    "cik": 216228,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "451107106": {
+    "ticker": "IDA",
+    "issuer": "IDACORP INC",
+    "matchedTitle": "IDACORP INC",
+    "cik": 1057877,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "453204109": {
+    "ticker": "PI",
+    "issuer": "IMPINJ INC",
+    "matchedTitle": "IMPINJ INC",
+    "cik": 1114995,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "457152106": {
+    "ticker": "INGM",
+    "issuer": "INGRAM MICRO HLDG CORP",
+    "matchedTitle": "Ingram Micro Holding Corp",
+    "cik": 1897762,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "465741106": {
+    "ticker": "ITRI",
+    "issuer": "ITRON INC",
+    "matchedTitle": "ITRON, INC.",
+    "cik": 780571,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "46982L108": {
+    "ticker": "J",
+    "issuer": "JACOBS SOLUTIONS INC",
+    "matchedTitle": "JACOBS SOLUTIONS INC.",
+    "cik": 52988,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "471024109": {
+    "ticker": "JAN",
+    "issuer": "JANUS LIVING INC",
+    "matchedTitle": "Janus Living, Inc.",
+    "cik": 2100805,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "478160104": {
+    "ticker": "JNJ",
+    "issuer": "JOHNSON & JOHNSON",
+    "matchedTitle": "JOHNSON & JOHNSON",
+    "cik": 200406,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "486917107": {
+    "ticker": "KEEL",
+    "issuer": "KEEL INFRASTRUCTURE CORP",
+    "matchedTitle": "Keel Infrastructure Corp.",
+    "cik": 1812477,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "49177J102": {
+    "ticker": "KVUE",
+    "issuer": "KENVUE INC",
+    "matchedTitle": "Kenvue Inc.",
+    "cik": 1944048,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "49803T300": {
+    "ticker": "KRG",
+    "issuer": "KITE REALTY GROUP TRUST",
+    "matchedTitle": "KITE REALTY GROUP TRUST",
+    "cik": 1286043,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "500081104": {
+    "ticker": "KDK",
+    "issuer": "KODIAK AI INC.",
+    "matchedTitle": "Kodiak AI, Inc.",
+    "cik": 1853138,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "50077B207": {
+    "ticker": "KTOS",
+    "issuer": "KRATOS DEFENSE & SEC SOLUTIO",
+    "matchedTitle": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+    "cik": 1069258,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "52476L109": {
+    "ticker": "LGN",
+    "issuer": "LEGENCE CORP",
+    "matchedTitle": "Legence Corp.",
+    "cik": 2052568,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "53229X101": {
+    "ticker": "LFTO",
+    "issuer": "LIFTOFF MOBILE INC",
+    "matchedTitle": "Liftoff Mobile, Inc.",
+    "cik": 1850351,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "533714101": {
+    "ticker": "LCLN",
+    "issuer": "LINCOLN INTL INC",
+    "matchedTitle": "Lincoln International, Inc.",
+    "cik": 1925283,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "534187109": {
+    "ticker": "LNC",
+    "issuer": "LINCOLN NATL CORP IND",
+    "matchedTitle": "LINCOLN NATIONAL CORP",
+    "cik": 59558,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "55277P104": {
+    "ticker": "MGEE",
+    "issuer": "MGE ENERGY INC",
+    "matchedTitle": "MGE ENERGY INC",
+    "cik": 1161728,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55293N109": {
+    "ticker": "MDA",
+    "issuer": "MDA SPACE LTD",
+    "matchedTitle": "MDA Space Ltd.",
+    "cik": 1857047,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "552953101": {
+    "ticker": "MGM",
+    "issuer": "MGM RESORTS INTERNATIONAL",
+    "matchedTitle": "MGM Resorts International",
+    "cik": 789570,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "553368101": {
+    "ticker": "MP",
+    "issuer": "MP MATERIALS CORP",
+    "matchedTitle": "MP Materials Corp./ DE",
+    "cik": 1801368,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "554382101": {
+    "ticker": "MAC",
+    "issuer": "MACERICH CO",
+    "matchedTitle": "MACERICH CO",
+    "cik": 912242,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "55658T105": {
+    "ticker": "MAIR",
+    "issuer": "MADISON AIR SOLUTIONS CORP",
+    "matchedTitle": "Madison Air Solutions Corp",
+    "cik": 2098430,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "573874104": {
+    "ticker": "MRVL",
+    "issuer": "MARVELL TECHNOLOGY INC",
+    "matchedTitle": "Marvell Technology, Inc.",
+    "cik": 1835632,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "576690101": {
+    "ticker": "MTRN",
+    "issuer": "MATERION CORP",
+    "matchedTitle": "MATERION Corp",
+    "cik": 1104657,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "579780206": {
+    "ticker": "MKC",
+    "issuer": "MCCORMICK & CO INC",
+    "matchedTitle": "MCCORMICK & CO INC",
+    "cik": 63754,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "591774104": {
+    "ticker": "MCB",
+    "issuer": "METROPOLITAN BK HLDG CORP",
+    "matchedTitle": "Metropolitan Bank Holding Corp.",
+    "cik": 1476034,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "59356Q108": {
+    "ticker": "MIAX",
+    "issuer": "MIAMI INTL HLDGS INC",
+    "matchedTitle": "MIAMI INTERNATIONAL HOLDINGS, INC.",
+    "cik": 1438472,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "595017104": {
+    "ticker": "MCHP",
+    "issuer": "MICROCHIP TECHNOLOGY INC.",
+    "matchedTitle": "MICROCHIP TECHNOLOGY INC",
+    "cik": 827054,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "596278101": {
+    "ticker": "MIDD",
+    "issuer": "MIDDLEBY CORP",
+    "matchedTitle": "MIDDLEBY Corp",
+    "cik": 769520,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "63001N106": {
+    "ticker": "NATL",
+    "issuer": "NCR ATLEOS CORPORATION",
+    "matchedTitle": "NCR Atleos Corp",
+    "cik": 1974138,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "64073B103": {
+    "ticker": "NP",
+    "issuer": "NEPTUNE INS HLDGS INC",
+    "matchedTitle": "Neptune Insurance Holdings Inc.",
+    "cik": 2067129,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "649445400": {
+    "ticker": "FLG",
+    "issuer": "FLAGSTAR BANK NATIONAL ASSOC",
+    "matchedTitle": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
+    "cik": 910073,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "666807102": {
+    "ticker": "NOC",
+    "issuer": "NORTHROP GRUMMAN CORP",
+    "matchedTitle": "NORTHROP GRUMMAN CORP /DE/",
+    "cik": 1133421,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "67079K100": {
+    "ticker": "SMR",
+    "issuer": "NUSCALE PWR CORP",
+    "matchedTitle": "NUSCALE POWER Corp",
+    "cik": 1822966,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "682189105": {
+    "ticker": "ON",
+    "issuer": "ON SEMICONDUCTOR CORP",
+    "matchedTitle": "ON SEMICONDUCTOR CORP",
+    "cik": 1097864,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "68237F108": {
+    "ticker": "OFRM",
+    "issuer": "ONCE UPON A FARM PBC",
+    "matchedTitle": "Once Upon a Farm, PBC",
+    "cik": 1696556,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "68389X204": {
+    "ticker": "ORCL",
+    "issuer": "ORACLE CORP",
+    "matchedTitle": "ORACLE CORP",
+    "cik": 1341439,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "69121K104": {
+    "ticker": "OBDC",
+    "issuer": "BLUE OWL CAPITAL CORPORATION",
+    "matchedTitle": "Blue Owl Capital Corp",
+    "cik": 1655888,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "69351T106": {
+    "ticker": "PPL",
+    "issuer": "PPL CORP",
+    "matchedTitle": "PPL Corp",
+    "cik": 922224,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "698813102": {
+    "ticker": "PZZA",
+    "issuer": "PAPA JOHNS INTL INC",
+    "matchedTitle": "PAPA JOHNS INTERNATIONAL INC",
+    "cik": 901491,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "70451X104": {
+    "ticker": "PAYO",
+    "issuer": "PAYONEER GLOBAL INC",
+    "matchedTitle": "Payoneer Global Inc.",
+    "cik": 1845815,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "70975L107": {
+    "ticker": "PEN",
+    "issuer": "PENUMBRA INC",
+    "matchedTitle": "Penumbra Inc",
+    "cik": 1321732,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "718172109": {
+    "ticker": "PM",
+    "issuer": "PHILIP MORRIS INTL INC",
+    "matchedTitle": "Philip Morris International Inc.",
+    "cik": 1413329,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "72348N109": {
+    "ticker": "PNFP",
+    "issuer": "PINNACLE FINL PARTNERS INC",
+    "matchedTitle": "Pinnacle Financial Partners, Inc.",
+    "cik": 2082866,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "736508847": {
+    "ticker": "POR",
+    "issuer": "PORTLAND GEN ELEC CO",
+    "matchedTitle": "PORTLAND GENERAL ELECTRIC CO /OR/",
+    "cik": 784977,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "74164F103": {
+    "ticker": "PRIM",
+    "issuer": "PRIMORIS SVCS CORP",
+    "matchedTitle": "Primoris Services Corp",
+    "cik": 1361538,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "750491102": {
+    "ticker": "RDNT",
+    "issuer": "RADNET INC",
+    "matchedTitle": "RadNet, Inc.",
+    "cik": 790526,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "753422104": {
+    "ticker": "RPD",
+    "issuer": "RAPID7 INC",
+    "matchedTitle": "Rapid7, Inc.",
+    "cik": 1560327,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "75381A108": {
+    "ticker": "REA",
+    "issuer": "RARE EARTHS AMERICAS INC",
+    "matchedTitle": "Rare Earths Americas, Inc.",
+    "cik": 2095743,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "75524B104": {
+    "ticker": "RBC",
+    "issuer": "RBC BEARINGS INC",
+    "matchedTitle": "RBC Bearings INC",
+    "cik": 1324948,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "781846209": {
+    "ticker": "RUSHA",
+    "issuer": "RUSH ENTERPRISES INC",
+    "matchedTitle": "RUSH ENTERPRISES INC \\TX\\",
+    "cik": 1012019,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "782011100": {
+    "ticker": "RSI",
+    "issuer": "RUSH STREET INTERACTIVE INC",
+    "matchedTitle": "Rush Street Interactive, Inc.",
+    "cik": 1793659,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "784305104": {
+    "ticker": "HTO",
+    "issuer": "H2O AMERICA",
+    "matchedTitle": "H2O AMERICA",
+    "cik": 766829,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "78475V103": {
+    "ticker": "MWH",
+    "issuer": "SOLV ENERGY INC",
+    "matchedTitle": "SOLV Energy, Inc.",
+    "cik": 2065636,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "79466L302": {
+    "ticker": "CRM",
+    "issuer": "SALESFORCE INC",
+    "matchedTitle": "Salesforce, Inc.",
+    "cik": 1108524,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "816851109": {
+    "ticker": "SRE",
+    "issuer": "SEMPRA",
+    "matchedTitle": "SEMPRA",
+    "cik": 1032208,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "82846H405": {
+    "ticker": "QXO",
+    "issuer": "QXO INC",
+    "matchedTitle": "QXO, Inc.",
+    "cik": 1236275,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "82982T106": {
+    "ticker": "SITM",
+    "issuer": "SITIME CORP",
+    "matchedTitle": "SITIME Corp",
+    "cik": 1451809,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "842873101": {
+    "ticker": "SFST",
+    "issuer": "SOUTHERN FIRST BANCSHARES",
+    "matchedTitle": "SOUTHERN FIRST BANCSHARES INC",
+    "cik": 1090009,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "85423L103": {
+    "ticker": "SARO",
+    "issuer": "STANDARDAERO INC",
+    "matchedTitle": "StandardAero, Inc.",
+    "cik": 2025410,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "866966104": {
+    "ticker": "SUNB",
+    "issuer": "SUNBELT RENTALS HOLDINGS INC",
+    "matchedTitle": "Sunbelt Rentals Holdings, Inc.",
+    "cik": 2083785,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "86771W105": {
+    "ticker": "RUN",
+    "issuer": "SUNRUN INC",
+    "matchedTitle": "Sunrun Inc.",
+    "cik": 1469367,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "86800U500": {
+    "ticker": "SMCI",
+    "issuer": "SUPER MICRO COMPUTER INC",
+    "matchedTitle": "Super Micro Computer, Inc.",
+    "cik": 1375365,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "87256C101": {
+    "ticker": "TKO",
+    "issuer": "TKO GROUP HOLDINGS INC",
+    "matchedTitle": "TKO Group Holdings, Inc.",
+    "cik": 1973266,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "872657101": {
+    "ticker": "TPG",
+    "issuer": "TPG INC",
+    "matchedTitle": "TPG Inc.",
+    "cik": 1880661,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "880345103": {
+    "ticker": "TNC",
+    "issuer": "TENNANT CO",
+    "matchedTitle": "TENNANT CO",
+    "cik": 97134,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "880779103": {
+    "ticker": "TEX",
+    "issuer": "TEREX CORP NEW",
+    "matchedTitle": "TEREX CORP",
+    "cik": 97216,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "882508104": {
+    "ticker": "TXN",
+    "issuer": "TEXAS INSTRS INC",
+    "matchedTitle": "TEXAS INSTRUMENTS INC",
+    "cik": 97476,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "887389104": {
+    "ticker": "TKR",
+    "issuer": "TIMKEN CO",
+    "matchedTitle": "TIMKEN CO",
+    "cik": 98362,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "903731107": {
+    "ticker": "ULS",
+    "issuer": "UL SOLUTIONS INC",
+    "matchedTitle": "UL Solutions Inc.",
+    "cik": 1901440,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "91733P107": {
+    "ticker": "USAR",
+    "issuer": "USA RARE EARTH INC",
+    "matchedTitle": "USA Rare Earth, Inc.",
+    "cik": 1970622,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "918284100": {
+    "ticker": "VSEC",
+    "issuer": "VSE CORP",
+    "matchedTitle": "VSE CORP",
+    "cik": 102752,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "922280102": {
+    "ticker": "VRNS",
+    "issuer": "VARONIS SYS INC",
+    "matchedTitle": "VARONIS SYSTEMS INC",
+    "cik": 1361113,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92343V104": {
+    "ticker": "VZ",
+    "issuer": "VERIZON COMMUNICATIONS INC",
+    "matchedTitle": "VERIZON COMMUNICATIONS INC",
+    "cik": 732712,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92345Y106": {
+    "ticker": "VRSK",
+    "issuer": "VERISK ANALYTICS INC",
+    "matchedTitle": "Verisk Analytics, Inc.",
+    "cik": 1442145,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "928298108": {
+    "ticker": "VSH",
+    "issuer": "VISHAY INTERTECHNOLOGY INC",
+    "matchedTitle": "VISHAY INTERTECHNOLOGY INC",
+    "cik": 103730,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92892B103": {
+    "ticker": "VOYG",
+    "issuer": "VOYAGER TECHNOLOGIES INC",
+    "matchedTitle": "Voyager Technologies, Inc./TX",
+    "cik": 1788060,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "92939U106": {
+    "ticker": "WEC",
+    "issuer": "WEC ENERGY GROUP INC",
+    "matchedTitle": "WEC ENERGY GROUP, INC.",
+    "cik": 783325,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "931142103": {
+    "ticker": "WMT",
+    "issuer": "WALMART INC",
+    "matchedTitle": "Walmart Inc.",
+    "cik": 104169,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98389B100": {
+    "ticker": "XEL",
+    "issuer": "XCEL ENERGY INC",
+    "matchedTitle": "XCEL ENERGY INC",
+    "cik": 72903,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98585C100": {
+    "ticker": "YSWY",
+    "issuer": "YESWAY INC",
+    "matchedTitle": "Yesway, Inc.",
+    "cik": 1859836,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "987084100": {
+    "ticker": "YSS",
+    "issuer": "YORK SPACE SYSTEMS INC",
+    "matchedTitle": "York Space Systems Inc.",
+    "cik": 2086587,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98956A105": {
+    "ticker": "ZETA",
+    "issuer": "ZETA GLOBAL HOLDINGS CORP",
+    "matchedTitle": "Zeta Global Holdings Corp.",
+    "cik": 1851003,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "98978V103": {
+    "ticker": "ZTS",
+    "issuer": "ZOETIS INC",
+    "matchedTitle": "Zoetis Inc.",
+    "cik": 1555280,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G1151C101": {
+    "ticker": "ACN",
+    "issuer": "ACCENTURE PLC IRELAND",
+    "matchedTitle": "Accenture plc",
+    "cik": 1467373,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G1828S109": {
+    "ticker": "CEPV",
+    "issuer": "CANTOR EQUITY PARTNERS V INC",
+    "matchedTitle": "Cantor Equity Partners V, Inc.",
+    "cik": 2034266,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G39387108": {
+    "ticker": "GFS",
+    "issuer": "GLOBALFOUNDRIES INC",
+    "matchedTitle": "GLOBALFOUNDRIES Inc.",
+    "cik": 1709048,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G4124C109": {
+    "ticker": "GRAB",
+    "issuer": "GRAB HOLDINGS LIMITED",
+    "matchedTitle": "Grab Holdings Ltd",
+    "cik": 1855612,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "G8267P108": {
+    "ticker": "SW",
+    "issuer": "SMURFIT WESTROCK PLC",
+    "matchedTitle": "Smurfit Westrock plc",
+    "cik": 2005951,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "H11356104": {
+    "ticker": "BG",
+    "issuer": "BUNGE GLOBAL SA",
+    "matchedTitle": "Bunge Global SA",
+    "cik": 1996862,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "H2927K103": {
+    "ticker": "AMRZ",
+    "issuer": "AMRIZE LTD",
+    "matchedTitle": "Amrize Ltd",
+    "cik": 2035989,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "M98068105": {
+    "ticker": "WIX",
+    "issuer": "WIX COM LTD",
+    "matchedTitle": "Wix.com Ltd.",
+    "cik": 1576789,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "N52A8C105": {
+    "ticker": "INIO",
+    "issuer": "INNIO NV",
+    "matchedTitle": "INNIO N.V.",
+    "cik": 2109150,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "22822V101": {
+    "ticker": "CCI",
+    "issuer": "CROWN CASTLE INC",
+    "matchedTitle": "CROWN CASTLE INC.",
+    "cik": 1051470,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "40415F101": {
+    "ticker": "HDB",
+    "issuer": "HDFC BANK LTD",
+    "matchedTitle": "HDFC BANK LTD",
+    "cik": 1144967,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "42824C109": {
+    "ticker": "HPE",
+    "issuer": "HEWLETT PACKARD ENTERPRISE C",
+    "matchedTitle": "Hewlett Packard Enterprise Co",
+    "cik": 1645590,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.98
+  },
+  "68390D106": {
+    "ticker": "OR",
+    "issuer": "OR ROYALTIES INC.",
+    "matchedTitle": "OR Royalties Inc.",
+    "cik": 1627272,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "713448108": {
+    "ticker": "PEP",
+    "issuer": "PEPSICO INC",
+    "matchedTitle": "PEPSICO INC",
+    "cik": 77476,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "718546104": {
+    "ticker": "PSX",
+    "issuer": "PHILLIPS 66",
+    "matchedTitle": "Phillips 66",
+    "cik": 1534701,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "844741108": {
+    "ticker": "LUV",
+    "issuer": "SOUTHWEST AIRLS CO",
+    "matchedTitle": "SOUTHWEST AIRLINES CO",
+    "cik": 92380,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "867224107": {
+    "ticker": "SU",
+    "issuer": "SUNCOR ENERGY INC NEW",
+    "matchedTitle": "SUNCOR ENERGY INC",
+    "cik": 311337,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "89679M104": {
+    "ticker": "TFPM",
+    "issuer": "TRIPLE FLAG PRECIOUS METAL",
+    "matchedTitle": "Triple Flag Precious Metals Corp.",
+    "cik": 1829726,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.9811320754716981
+  },
+  "912932100": {
+    "ticker": "UNIT",
+    "issuer": "UNITI GROUP LLC",
+    "matchedTitle": "Uniti Group Inc.",
+    "cik": 2020795,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Reviewed share-class / issuer alias",
+    "note": "Reviewed issuer alias or specific reported share class"
+  },
+  "G7997W102": {
+    "ticker": "SDRL",
+    "issuer": "SEADRILL LTD",
+    "matchedTitle": "SEADRILL Ltd",
+    "cik": 1737706,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "H8817H100": {
+    "ticker": "RIG",
+    "issuer": "TRANSOCEAN LTD",
+    "matchedTitle": "Transocean Ltd.",
+    "cik": 1451505,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "009066101": {
+    "ticker": "ABNB",
+    "issuer": "AIRBNB INC",
+    "matchedTitle": "Airbnb, Inc.",
+    "cik": 1559720,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "03027X100": {
+    "ticker": "AMT",
+    "issuer": "AMERICAN TOWER CORP NEW",
+    "matchedTitle": "AMERICAN TOWER CORP /MA/",
+    "cik": 1053507,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "217204106": {
+    "ticker": "CPRT",
+    "issuer": "COPART INC",
+    "matchedTitle": "COPART INC",
+    "cik": 900075,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "303250104": {
+    "ticker": "FICO",
+    "issuer": "FAIR ISAAC CORP",
+    "matchedTitle": "FAIR ISAAC CORP",
+    "cik": 814547,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "67103H107": {
+    "ticker": "ORLY",
+    "issuer": "OREILLY AUTOMOTIVE INC",
+    "matchedTitle": "O REILLY AUTOMOTIVE INC",
+    "cik": 898173,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 0.972972972972973
+  },
+  "71385M107": {
+    "ticker": "PRM",
+    "issuer": "PERIMETER SOLUTIONS INC",
+    "matchedTitle": "Perimeter Solutions, Inc.",
+    "cik": 1880319,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "776696106": {
+    "ticker": "ROP",
+    "issuer": "ROPER TECHNOLOGIES INC",
+    "matchedTitle": "ROPER TECHNOLOGIES INC",
+    "cik": 882835,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  },
+  "H82027105": {
+    "ticker": "SOPH",
+    "issuer": "SOPHIA GENETICS SA",
+    "matchedTitle": "SOPHiA GENETICS SA",
+    "cik": 1840706,
+    "source": "https://www.sec.gov/files/company_tickers.json",
+    "method": "Unique SEC normalized issuer-name match",
+    "matchScore": 1
+  }
+}

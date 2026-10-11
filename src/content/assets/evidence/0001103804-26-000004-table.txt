@@ -1,0 +1,96 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1103804/000110380426000004/xslForm13F_X02/MSFS13F033126.XML)
+citeturn76view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn34view1","id":5}); Total lines: 93
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ADAPTIVE BIOTECHNOLOGIES COR  | COM  | 00650F109  |    | 416,312,667  | 29,993,708  | SH  |    | SOLE  |    | 29,993,708  | 0  | 0
+L17: AIR PRODUCTS AND CHEMICALS I  | COM  | 009158106  |    | 1,192,198,557  | 4,104,095  | SH  |    | SOLE  |    | 4,104,095  | 0  | 0
+L18: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 688,954,939  | 2,395,865  | SH  |    | SOLE  |    | 2,395,865  | 0  | 0
+L19: AMAZON COM INC  | COM  | 023135106  |    | 248,971,790  | 1,195,428  | SH  |    | SOLE  |    | 1,195,428  | 0  | 0
+L20: AMER SPORTS INC  | COM SHS  | G0260P102  |    | 239,344,070  | 7,270,476  | SH  |    | SOLE  |    | 7,270,476  | 0  | 0
+L21: AMERICAN INTL GROUP INC  | COM NEW  | 026874784  |    | 317,647,031  | 4,221,223  | SH  |    | SOLE  |    | 4,221,223  | 0  | 0
+L22: AON PLC  | SHS CL A  | G0403H108  |    | 350,898,657  | 1,087,114  | SH  |    | SOLE  |    | 1,087,114  | 0  | 0
+L23: API GROUP CORP  | COM STK  | 00187Y100  |    | 236,515,240  | 5,837,000  | SH  |    | SOLE  |    | 5,837,000  | 0  | 0
+L24: APPLE INC  | COM  | 037833100  |    | 911,881,936  | 3,593,057  | SH  |    | SOLE  |    | 3,593,057  | 0  | 0
+L25: ATI INC  | COM  | 01741R102  |    | 484,795,343  | 3,332,843  | SH  |    | SOLE  |    | 3,332,843  | 0  | 0
+L26: BIOMARIN PHARMACEUTICAL INC  | COM  | 09061G101  |    | 398,936,730  | 7,062,077  | SH  |    | SOLE  |    | 7,062,077  | 0  | 0
+L27: BOEING CO  | COM  | 097023105  |    | 636,108,040  | 3,196,041  | SH  |    | SOLE  |    | 3,196,041  | 0  | 0
+L28: BRIDGEBIO PHARMA INC  | COM  | 10806X102  |    | 879,419,149  | 11,842,434  | SH  |    | SOLE  |    | 11,842,434  | 0  | 0
+L29: CAMDEN PPTY TR  | SH BEN INT  | 133131102  |    | 460,505,378  | 4,715,394  | SH  |    | SOLE  |    | 4,715,394  | 0  | 0
+L30: CAPITAL ONE FINL CORP  | COM  | 14040H105  |    | 294,145,389  | 1,612,374  | SH  |    | SOLE  |    | 1,612,374  | 0  | 0
+L31: CARNIVAL CORP  | COMMON STOCK  | 143658300  |    | 355,108,486  | 13,721,348  | SH  |    | SOLE  |    | 13,721,348  | 0  | 0
+L32: CARVANA CO  | CL A  | 146869102  |    | 873,987,403  | 2,780,035  | SH  |    | SOLE  |    | 2,780,035  | 0  | 0
+L33: CBOE GLOBAL MKTS INC  | COM  | 12503M108  |    | 193,493,366  | 688,417  | SH  |    | SOLE  |    | 688,417  | 0  | 0
+L34: CELESTICA INC  | COM  | 15101Q207  |    | 466,177,302  | 1,654,989  | SH  |    | SOLE  |    | 1,654,989  | 0  | 0
+L35: CHUBB LTD SWITZ  | COM  | H1467J104  |    | 422,082,935  | 1,295,011  | SH  |    | SOLE  |    | 1,295,011  | 0  | 0
+L36: COREWEAVE INC  | COM CL A  | 21873S108  |    | 108,259,522  | 1,397,438  | SH  |    | SOLE  |    | 1,397,438  | 0  | 0
+L37: CSX CORP  | COM  | 126408103  |    | 766,734,035  | 18,678,052  | SH  |    | SOLE  |    | 18,678,052  | 0  | 0
+L38: DAMORA THERAPEUTICS INC  | COM NEW  | 36322Q206  |    | 59,857,024  | 2,311,082  | SH  |    | SOLE  |    | 2,311,082  | 0  | 0
+L39: DICKS SPORTING GOODS INC  | COM  | 253393102  |    | 250,672,269  | 1,264,170  | SH  |    | SOLE  |    | 1,264,170  | 0  | 0
+L40: DISNEY WALT CO  | COM  | 254687106  |    | 1,281,705,768  | 13,298,462  | SH  |    | SOLE  |    | 13,298,462  | 0  | 0
+L41: EDWARDS LIFESCIENCES CORP  | COM  | 28176E108  |    | 87,894,046  | 1,097,578  | SH  |    | SOLE  |    | 1,097,578  | 0  | 0
+L42: EQUIPMENTSHARE COM INC  | COM CL A  | 29445S100  |    | 20,370,000  | 1,000,000  | SH  |    | SOLE  |    | 1,000,000  | 0  | 0
+L43: FEDEX CORP  | COM  | 31428X106  |    | 688,198,530  | 1,932,165  | SH  |    | SOLE  |    | 1,932,165  | 0  | 0
+L44: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 19,025,500  | 650,000  | SH  |    | SOLE  |    | 650,000  | 0  | 0
+L45: FORTIVE CORP  | COM  | 34959J108  |    | 1,242,660,569  | 22,479,388  | SH  |    | SOLE  |    | 22,479,388  | 0  | 0
+L46: GALLAGHER ARTHUR J & CO  | COM  | 363576109  |    | 157,549,172  | 727,441  | SH  |    | SOLE  |    | 727,441  | 0  | 0
+L47: GENERAL MTRS CO  | COM  | 37045V100  |    | 683,682,254  | 9,176,943  | SH  |    | SOLE  |    | 9,176,943  | 0  | 0
+L48: GINKGO BIOWORKS HOLDINGS INC  | CL A NEW  | 37611X209  |    | 21,927,795  | 3,577,128  | SH  |    | SOLE  |    | 3,577,128  | 0  | 0
+L49: HASBRO INC  | COM  | 418056107  |    | 349,961,227  | 3,738,902  | SH  |    | SOLE  |    | 3,738,902  | 0  | 0
+L50: HCA HEALTHCARE INC  | COM  | 40412C101  |    | 508,795,941  | 1,075,133  | SH  |    | SOLE  |    | 1,075,133  | 0  | 0
+L51: HOME DEPOT INC  | COM  | 437076102  |    | 165,845,085  | 504,257  | SH  |    | SOLE  |    | 504,257  | 0  | 0
+L52: INHIBRX BIOSCIENCES INC  | COM  | 45720N103  |    | 96,656,907  | 1,437,705  | SH  |    | SOLE  |    | 1,437,705  | 0  | 0
+L53: INTERACTIVE BROKERS GROUP IN  | COM CL A  | 45841N107  |    | 93,517,646  | 1,394,329  | SH  |    | SOLE  |    | 1,394,329  | 0  | 0
+L54: INTERCONTINENTAL EXCHANGE IN  | COM  | 45866F104  |    | 760,747,003  | 4,836,896  | SH  |    | SOLE  |    | 4,836,896  | 0  | 0
+L55: JOHNSON CONTROLS INTERNATION  | SHS  | G51502105  |    | 578,788,917  | 4,419,923  | SH  |    | SOLE  |    | 4,419,923  | 0  | 0
+L56: JPMORGAN CHASE & CO  | COM  | 46625H100  |    | 795,413,935  | 2,704,018  | SH  |    | SOLE  |    | 2,704,018  | 0  | 0
+L57: LENNOX INTL INC  | COM  | 526107107  |    | 729,806,830  | 1,572,419  | SH  |    | SOLE  |    | 1,572,419  | 0  | 0
+L58: LULULEMON ATHLETICA INC  | COM  | 550021109  |    | 150,124,961  | 980,568  | SH  |    | SOLE  |    | 980,568  | 0  | 0
+L59: MCDONALDS CORP  | COM  | 580135101  |    | 1,126,622,763  | 3,625,029  | SH  |    | SOLE  |    | 3,625,029  | 0  | 0
+L60: MEDLINE INC  | COM CL A  | 58507V107  |    | 508,812,644  | 11,433,992  | SH  |    | SOLE  |    | 11,433,992  | 0  | 0
+L61: META PLATFORMS INC  | CL A  | 30303M102  |    | 607,931,035  | 1,062,575  | SH  |    | SOLE  |    | 1,062,575  | 0  | 0
+L62: MICROSOFT CORP  | COM  | 594918104  |    | 854,887,626  | 2,309,446  | SH  |    | SOLE  |    | 2,309,446  | 0  | 0
+L63: MID-AMER APT CMNTYS INC  | COM  | 59522J103  |    | 585,981,096  | 4,798,404  | SH  |    | SOLE  |    | 4,798,404  | 0  | 0
+L64: NEWAMSTERDAM PHARMA COMPANY  | ORDINARY SHARES  | N62509109  |    | 134,556,180  | 4,203,567  | SH  |    | SOLE  |    | 4,203,567  | 0  | 0
+L65: ORIC PHARMACEUTICALS INC  | COM  | 68622P109  |    | 73,796,833  | 5,824,533  | SH  |    | SOLE  |    | 5,824,533  | 0  | 0
+L66: ORUKA THERAPEUTICS INC  | COM  | 687604108  |    | 130,801,145  | 2,666,690  | SH  |    | SOLE  |    | 2,666,690  | 0  | 0
+L67: PEPGEN INC  | COM  | 713317105  |    | 6,163,908  | 3,482,434  | SH  |    | SOLE  |    | 3,482,434  | 0  | 0
+L68: PHARVARIS N V  | COM  | N69605108  |    | 103,206,008  | 3,653,310  | SH  |    | SOLE  |    | 3,653,310  | 0  | 0
+L69: PNC FINL SVCS GROUP INC  | COM  | 693475105  |    | 629,907,574  | 3,027,092  | SH  |    | SOLE  |    | 3,027,092  | 0  | 0
+L70: PROGRESSIVE CORP  | COM  | 743315103  |    | 320,466,656  | 1,616,559  | SH  |    | SOLE  |    | 1,616,559  | 0  | 0
+L71: RALLIANT CORP  | COM  | 750940108  |    | 88,790,449  | 2,134,899  | SH  |    | SOLE  |    | 2,134,899  | 0  | 0
+L72: RALLYBIO CORP  | COM  | 75120L209  |    | 4,703,393  | 524,347  | SH  |    | SOLE  |    | 524,347  | 0  | 0
+L73: REDDIT INC  | CL A  | 75734B100  |    | 343,575,229  | 2,551,617  | SH  |    | SOLE  |    | 2,551,617  | 0  | 0
+L74: REGAL REXNORD CORPORATION  | COM  | 758750103  |    | 588,530,278  | 3,142,851  | SH  |    | SOLE  |    | 3,142,851  | 0  | 0
+L75: ROIVANT SCIENCES LTD  | SHS  | G76279101  |    | 184,272,810  | 6,652,448  | SH  |    | SOLE  |    | 6,652,448  | 0  | 0
+L76: SCHWAB CHARLES CORP  | COM  | 808513105  |    | 1,378,212,377  | 14,664,954  | SH  |    | SOLE  |    | 14,664,954  | 0  | 0
+L77: SEA LTD  | SPONSORD ADS  | 81141R100  |    | 392,287,201  | 4,737,196  | SH  |    | SOLE  |    | 4,737,196  | 0  | 0
+L78: SHERWIN WILLIAMS CO  | COM  | 824348106  |    | 997,797,462  | 3,112,767  | SH  |    | SOLE  |    | 3,112,767  | 0  | 0
+L79: SIONNA THERAPEUTICS INC  | COM  | 829401108  |    | 128,094,806  | 3,195,181  | SH  |    | SOLE  |    | 3,195,181  | 0  | 0
+L80: STANDARD BIOTOOLS INC  | COM  | 34385P108  |    | 53,918,021  | 58,651,170  | SH  |    | SOLE  |    | 58,651,170  | 0  | 0
+L81: STELLANTIS N.V  | SHS  | N82405106  |    | 111,914,533  | 15,980,268  | SH  |    | SOLE  |    | 15,980,268  | 0  | 0
+L82: T-MOBILE US INC  | COM  | 872590104  |    | 623,237,561  | 2,967,374  | SH  |    | SOLE  |    | 2,967,374  | 0  | 0
+L83: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 1,508,989,670  | 4,465,127  | SH  |    | SOLE  |    | 4,465,127  | 0  | 0
+L84: TESLA INC  | COM  | 88160R101  |    | 926,981,302  | 2,493,561  | SH  |    | SOLE  |    | 2,493,561  | 0  | 0
+L85: THERMO FISHER SCIENTIFIC INC  | COM  | 883556102  |    | 819,884,328  | 1,668,025  | SH  |    | SOLE  |    | 1,668,025  | 0  | 0
+L86: TIC SOLUTIONS INC  | COM  | 00510N102  |    | 235,725,618  | 35,824,562  | SH  |    | SOLE  |    | 35,824,562  | 0  | 0
+L87: TREVI THERAPEUTICS INC  | COM  | 89532M101  |    | 38,159,823  | 3,198,644  | SH  |    | SOLE  |    | 3,198,644  | 0  | 0
+L88: TWILIO INC  | CL A  | 90138F102  |    | 56,715,881  | 450,770  | SH  |    | SOLE  |    | 450,770  | 0  | 0
+L89: VERADERMICS INC  | COMMON STOCK  | 922967104  |    | 106,758,548  | 1,690,555  | SH  |    | SOLE  |    | 1,690,555  | 0  | 0
+L90: VISA INC  | COM CL A  | 92826C839  |    | 1,912,630,634  | 6,328,185  | SH  |    | SOLE  |    | 6,328,185  | 0  | 0
+L91: WATERS CORP  | COM  | 941848103  |    | 374,174,384  | 1,256,462  | SH  |    | SOLE  |    | 1,256,462  | 0  | 0
+L92: WEST PHARMACEUTICAL SVSC INC  | COM  | 955306105  |    | 104,503,847  | 416,948  | SH  |    | SOLE  |    | 416,948  | 0  | 0
+

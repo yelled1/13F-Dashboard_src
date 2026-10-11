@@ -1,0 +1,33 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1709323/000204358526000013/xslForm13F_X02/13fhciq126.xml)
+citeturn73view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn33view1","id":5}); Total lines: 30
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 731,351,348  | 2,543,300  | SH  |    | SOLE  |    | 2,543,300  | 0  | 0
+L17: ALPHABET INC  | CAP STK CL C  | 02079K107  |    | 703,179,918  | 2,451,300  | SH  |    | SOLE  |    | 2,451,300  | 0  | 0
+L18: APPLE INC  | COM  | 037833100  |    | 28,069,174  | 110,600  | SH  |    | SOLE  |    | 110,600  | 0  | 0
+L19: BK OF AMERICA CORP  | COM  | 060505104  |    | 146,151,866  | 2,997,987  | SH  |    | SOLE  |    | 2,997,987  | 0  | 0
+L20: BERKSHIRE HATHAWAY INC DEL  | CL B NEW  | 084670702  |    | 430,201,321  | 897,749  | SH  |    | SOLE  |    | 897,749  | 0  | 0
+L21: CROCS INC  | COM  | 227046109  |    | 73,646,461  | 887,093  | SH  |    | SOLE  |    | 887,093  | 0  | 0
+L22: EAST WEST BANCORP INC  | COM  | 27579R104  |    | 296,403,233  | 2,776,351  | SH  |    | SOLE  |    | 2,776,351  | 0  | 0
+L23: BLOCK H & R INC  | COM  | 093671105  |    | 51,637,996  | 1,626,906  | SH  |    | SOLE  |    | 1,626,906  | 0  | 0
+L24: MOODYS CORP  | COM  | 615369105  |    | 51,383,270  | 117,784  | SH  |    | SOLE  |    | 117,784  | 0  | 0
+L25: MSCI INC  | COM  | 55354G100  |    | 10,208,310  | 18,939  | SH  |    | SOLE  |    | 18,939  | 0  | 0
+L26: OCCIDENTAL PETE CORP  | COM  | 674599105  |    | 95,322,500  | 1,466,500  | SH  |    | SOLE  |    | 1,466,500  | 0  | 0
+L27: PDD HOLDINGS INC  | SPONSORED ADS  | 722304102  |    | 470,845,440  | 4,608,000  | SH  |    | SOLE  |    | 4,608,000  | 0  | 0
+L28: S&P GLOBAL INC  | COM  | 78409V104  |    | 51,663,072  | 121,463  | SH  |    | SOLE  |    | 121,463  | 0  | 0
+L29: TENCENT MUSIC ENTMT GROUP  | SPON ADS  | 88034P109  |    | 61,162,958  | 6,590,836  | SH  |    | SOLE  |    | 6,590,836  | 0  | 0
+

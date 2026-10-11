@@ -1,0 +1,73 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1167483/000091957426003362/xslForm13F_X02/infotable.xml)
+citeturn90view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn37view1","id":5}); Total lines: 70
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ACCELERANT HOLDINGS  | CL A  | G00894108  |    | 1,002,000  | 75,000  | SH  |    | SOLE  |    | 75,000  | 0  | 0
+L17: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 3,057,165,959  | 10,631,402  | SH  |    | SOLE  |    | 10,631,402  | 0  | 0
+L18: AMAZON COM INC  | COM  | 023135106  |    | 2,082,700,000  | 10,000,000  | SH  |    | SOLE  |    | 10,000,000  | 0  | 0
+L19: APOLLO GLOBAL MGMT INC  | COM  | 03769M106  |    | 366,943,274  | 3,293,334  | SH  |    | SOLE  |    | 3,293,334  | 0  | 0
+L20: APPLIED MATLS INC  | COM  | 038222105  |    | 566,311,851  | 1,656,900  | SH  |    | SOLE  |    | 1,656,900  | 0  | 0
+L21: APPLOVIN CORP  | COM CL A  | 03831W108  |    | 398,000,000  | 1,000,000  | SH  |    | SOLE  |    | 1,000,000  | 0  | 0
+L22: ATRENEW INC  | SPONSORED ADS  | 00138L108  |    | 46,108,412  | 9,831,218  | SH  |    | SOLE  |    | 9,831,218  | 0  | 0
+L23: BLOCK INC  | CL A  | 852234103  |    | 240,720,000  | 4,000,000  | SH  |    | SOLE  |    | 4,000,000  | 0  | 0
+L24: BROADCOM INC  | COM  | 11135F101  |    | 1,109,535,781  | 3,584,814  | SH  |    | SOLE  |    | 3,584,814  | 0  | 0
+L25: BULLISH  | ORD SHS  | G16910120  |    | 3,573,000  | 100,000  | SH  |    | SOLE  |    | 100,000  | 0  | 0
+L26: CHIME FINL INC  | COM SHS CL A  | 16935C109  |    | 207,561,740  | 11,081,780  | SH  |    | SOLE  |    | 11,081,780  | 0  | 0
+L27: CORPAY INC  | COM SHS  | 219948106  |    | 509,856,965  | 1,752,146  | SH  |    | SOLE  |    | 1,752,146  | 0  | 0
+L28: COSTAR GROUP INC  | COM  | 22160N109  |    | 60,510,000  | 1,500,000  | SH  |    | SOLE  |    | 1,500,000  | 0  | 0
+L29: COUPANG INC  | CL A  | 22266T109  |    | 653,161,284  | 34,595,407  | SH  |    | SOLE  |    | 34,595,407  | 0  | 0
+L30: DOORDASH INC  | CL A  | 25809K105  |    | 3,804,351  | 25,337  | SH  |    | SOLE  |    | 25,337  | 0  | 0
+L31: EQUIPMENTSHARE COM INC  | COM CL A  | 29445S100  |    | 93,287,389  | 4,579,646  | SH  |    | SOLE  |    | 4,579,646  | 0  | 0
+L32: ETORO GROUP LTD  | SHS CL A  | G32089107  |    | 2,402,400  | 80,000  | SH  |    | SOLE  |    | 80,000  | 0  | 0
+L33: FIGMA INC  | CLASS A COM STK  | 316841105  |    | 1,268,400  | 60,000  | SH  |    | SOLE  |    | 60,000  | 0  | 0
+L34: FIGURE TECHNOLOGY SOLUTIO  | COM CL A  | 349381103  |    | 6,790,000  | 200,000  | SH  |    | SOLE  |    | 200,000  | 0  | 0
+L35: GE VERNOVA INC  | COM  | 36828A101  |    | 849,326,463  | 972,994  | SH  |    | SOLE  |    | 972,994  | 0  | 0
+L36: GEMINI SPACE STA INC  | CL A COM  | 36866J105  |    | 309,400  | 70,000  | SH  |    | SOLE  |    | 70,000  | 0  | 0
+L37: INTEL CORP  | COM  | 458140100  |    | 72,315,831  | 1,638,700  | SH  |    | SOLE  |    | 1,638,700  | 0  | 0
+L38: JD.COM INC  | SPON ADS CL A  | 47215P106  |    | 10,181,217  | 344,309  | SH  |    | SOLE  |    | 344,309  | 0  | 0
+L39: KLARNA GROUP PLC  | SHS  | G5279N105  |    | 2,290,750  | 175,000  | SH  |    | SOLE  |    | 175,000  | 0  | 0
+L40: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 833,367,797  | 3,900,439  | SH  |    | SOLE  |    | 3,900,439  | 0  | 0
+L41: LIBERTY MEDIA CORP DEL  | COM LBTY ONE S C  | 531229755  |    | 228,023,640  | 2,682,000  | SH  |    | SOLE  |    | 2,682,000  | 0  | 0
+L42: LUMENTUM HLDGS INC  | COM  | 55024U109  |    | 96,137,568  | 136,800  | SH  |    | SOLE  |    | 136,800  | 0  | 0
+L43: MERCADOLIBRE INC  | COM  | 58733R102  |    | 233,428,074  | 135,006  | SH  |    | SOLE  |    | 135,006  | 0  | 0
+L44: META PLATFORMS INC  | CL A  | 30303M102  |    | 1,766,087,500  | 3,086,864  | SH  |    | SOLE  |    | 3,086,864  | 0  | 0
+L45: MICROSOFT CORP  | COM  | 594918104  |    | 925,425,000  | 2,500,000  | SH  |    | SOLE  |    | 2,500,000  | 0  | 0
+L46: MNTN INC  | CL A  | 55318A108  |    | 176,000  | 20,000  | SH  |    | SOLE  |    | 20,000  | 0  | 0
+L47: NETFLIX INC.  | COM  | 64110L106  |    | 234,509,850  | 2,439,000  | SH  |    | SOLE  |    | 2,439,000  | 0  | 0
+L48: NETSKOPE INC  | CL A  | 64119N608  |    | 4,245,000  | 500,000  | SH  |    | SOLE  |    | 500,000  | 0  | 0
+L49: NU HLDGS LTD  | ORD SHS CL A  | G6683N103  |    | 158,537,818  | 11,032,555  | SH  |    | SOLE  |    | 11,032,555  | 0  | 0
+L50: NVIDIA CORPORATION  | COM  | 67066G104  |    | 2,094,849,549  | 12,011,752  | SH  |    | SOLE  |    | 12,011,752  | 0  | 0
+L51: PAYPAY CORP  | SPONSORED ADS  | 70450C101  |    | 8,536,000  | 400,000  | SH  |    | SOLE  |    | 400,000  | 0  | 0
+L52: PONY AI INC  | SPONSORED ADS  | 732908108  |    | 27,376,000  | 2,900,000  | SH  |    | SOLE  |    | 2,900,000  | 0  | 0
+L53: PROCORE TECHNOLOGIES INC  | COM  | 74275K108  |    | 133,351,500  | 2,339,500  | SH  |    | SOLE  |    | 2,339,500  | 0  | 0
+L54: REDDIT INC  | CL A  | 75734B100  |    | 336,625,000  | 2,500,000  | SH  |    | SOLE  |    | 2,500,000  | 0  | 0
+L55: ROBINHOOD VENTURES FD I  | COM SHS  | 770701100  |    | 10,616,000  | 400,000  | SH  |    | SOLE  |    | 400,000  | 0  | 0
+L56: SEA LTD  | SPONSORD ADS  | 81141R100  |    | 1,276,585,296  | 15,415,835  | SH  |    | SOLE  |    | 15,415,835  | 0  | 0
+L57: SERVICENOW INC  | COM  | 81762P102  |    | 156,825,000  | 1,500,000  | SH  |    | SOLE  |    | 1,500,000  | 0  | 0
+L58: SHERWIN WILLIAMS CO  | COM  | 824348106  |    | 82,407,956  | 257,083  | SH  |    | SOLE  |    | 257,083  | 0  | 0
+L59: SPOTIFY TECHNOLOGY S A  | SHS  | L8681T102  |    | 766,526,817  | 1,580,761  | SH  |    | SOLE  |    | 1,580,761  | 0  | 0
+L60: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 1,880,716,758  | 5,565,074  | SH  |    | SOLE  |    | 5,565,074  | 0  | 0
+L61: TAKE-TWO INTERACTIVE SOFTWAR  | COM  | 874054109  |    | 395,000,000  | 2,000,000  | SH  |    | SOLE  |    | 2,000,000  | 0  | 0
+L62: UBER TECHNOLOGIES INC  | COM  | 90353T100  |    | 10,874,234  | 151,178  | SH  |    | SOLE  |    | 151,178  | 0  | 0
+L63: UNITEDHEALTH GROUP INC  | COM  | 91324P102  |    | 94,826,913  | 350,445  | SH  |    | SOLE  |    | 350,445  | 0  | 0
+L64: WEALTHFRONT CORP  | COM  | 947002101  |    | 140,201,112  | 15,156,877  | SH  |    | SOLE  |    | 15,156,877  | 0  | 0
+L65: WEBULL CORP  | ORD SHS  | G9572D103  |    | 32,275,858  | 6,724,137  | SH  |    | SOLE  |    | 6,724,137  | 0  | 0
+L66: XANADU QUANTUM TECHNOLO LTD  | SUB VTG B  | 98390R102  |    | 3,830,000  | 500,000  | SH  |    | SOLE  |    | 500,000  | 0  | 0
+L67: ZILLOW GROUP INC  | CL C CAP STK  | 98954M200  |    | 304,927,441  | 7,368,957  | SH  |    | SOLE  |    | 7,368,957  | 0  | 0
+L68: ZILLOW GROUP INC  | CL A  | 98954M101  |    | 42,372,309  | 1,023,733  | SH  |    | SOLE  |    | 1,023,733  | 0  | 0
+L69: ZSCALER INC  | COM  | 98980G102  |    | 221,625,372  | 1,579,766  | SH  |    | SOLE  |    | 1,579,766  | 0  | 0
+

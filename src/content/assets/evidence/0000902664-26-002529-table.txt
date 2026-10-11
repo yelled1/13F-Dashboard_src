@@ -1,0 +1,382 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1029160/000090266426002529/xslForm13F_X02/infotable.xml)
+citeturn96view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn38view1","id":5}); Total lines: 279
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ABBOTT LABORATORIES  | COM  | 002824100  |    | 4,594,483  | 44,750  | SH  |    | SOLE  | 1  | 44,750  | 0  | 0
+L17: ACADIA HEALTHCARE COMPANY IN  | COM  | 00404A109  |    | 527,117  | 22,536  | SH  |    | SOLE  | 1  | 22,536  | 0  | 0
+L18: ACADIAN ASSET MANAGEMENT INC  | COM  | 10948W103  |    | 35,308,077  | 648,807  | SH  |    | SOLE  | 1  | 648,807  | 0  | 0
+L19: ACCENTURE PLC IRELAND  | SHS CLASS A  | G1151C101  |    | 26,697,766  | 134,640  | SH  |    | SOLE  | 1  | 134,640  | 0  | 0
+L20: ADEIA INC  | COM  | 00676P107  |    | 1,207,988  | 50,270  | SH  |    | SOLE  | 1  | 50,270  | 0  | 0
+L21: ADVANCED MICRO DEVICES INC  | COM  | 007903107  |    | 7,047,832  | 34,645  | SH  |    | SOLE  | 1  | 34,645  | 0  | 0
+L22: AES CORP  | COM  | 00130H105  |    | 21,938,130  | 1,557,000  | SH  |    | SOLE  | 1  | 1,557,000  | 0  | 0
+L23: AKTIS ONCOLOGY INC  | COM  | 01021M104  |    | 1,789,000  | 100,000  | SH  |    | SOLE  | 1  | 100,000  | 0  | 0
+L24: ALCOA CORP  | COM  | 013872106  |    | 429,951  | 6,482  | SH  |    | SOLE  | 1  | 6,482  | 0  | 0
+L25: ALLIANT ENERGY CORP  | COM  | 018802108  |    | 1,324,116  | 18,452  | SH  |    | SOLE  | 1  | 18,452  | 0  | 0
+L26: ALLY FINL INC  | COM  | 02005N100  |    | 28,452,224  | 725,267  | SH  |    | SOLE  | 1  | 725,267  | 0  | 0
+L27: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 165,039,023  | 573,929  | SH  |    | SOLE  | 1  | 573,929  | 0  | 0
+L28: AMAZON COM INC  | COM  | 023135106  |    | 405,249,475  | 1,945,789  | SH  |    | SOLE  | 1  | 1,945,789  | 0  | 0
+L29: AMENTUM HOLDINGS INC  | COM  | 023939101  |    | 2,806,364  | 107,606  | SH  |    | SOLE  | 1  | 107,606  | 0  | 0
+L30: AMER SPORTS INC  | COM SHS  | G0260P102  |    | 1,335,729  | 40,575  | SH  |    | SOLE  | 1  | 40,575  | 0  | 0
+L31: AMERICAN INTL GROUP INC  | COM NEW  | 026874784  |    | 11,281,932  | 149,926  | SH  |    | SOLE  | 1  | 149,926  | 0  | 0
+L32: AMICUS THERAPEUTIC  | COM  | 03152W109  |    | 83,191,070  | 5,753,186  | SH  |    | SOLE  | 1  | 5,753,186  | 0  | 0
+L33: AMRIZE LTD  | SHS  | H2927K103  |    | 4,979,562  | 88,889  | SH  |    | SOLE  | 1  | 88,889  | 0  | 0
+L34: ANDERSEN GROUP INC  | CL A  | 033853102  |    | 1,360,000  | 50,000  | SH  |    | SOLE  | 1  | 50,000  | 0  | 0
+L35: APELLIS PHARMACEUTICALS INC  | COM  | 03753U106  |    | 42,482,880  | 1,056,000  | SH  |    | SOLE  | 1  | 1,056,000  | 0  | 0
+L36: APOLLO GLOBAL MGMT INC  | COM  | 03769M106  |    | 14,635,128  | 131,351  | SH  |    | SOLE  | 1  | 131,351  | 0  | 0
+L37: APPLE INC  | COM  | 037833100  |    | 127,030,524  | 500,534  | SH  |    | SOLE  | 1  | 500,534  | 0  | 0
+L38: ARCELLX INC  | COMMON STOCK  | 03940C100  |    | 22,964,000  | 200,000  | SH  |    | SOLE  | 1  | 200,000  | 0  | 0
+L39: ARES MANAGEMENT CORPORATION  | CL A COM STK  | 03990B101  |    | 21,389,491  | 196,054  | SH  |    | SOLE  | 1  | 196,054  | 0  | 0
+L40: ARRAY TECHNOLOGIES INC  | COM SHS  | 04271T100  |    | 1,990,318  | 275,286  | SH  |    | SOLE  | 1  | 275,286  | 0  | 0
+L41: ATI INC  | COM  | 01741R102  |    | 7,684,943  | 52,832  | SH  |    | SOLE  | 1  | 52,832  | 0  | 0
+L42: ATLASSIAN CORPORATION  | CL A  | 049468101  |    | 36,548,899  | 535,515  | SH  |    | SOLE  | 1  | 535,515  | 0  | 0
+L43: BANKUNITED INC  | COM  | 06652K103  |    | 1,415,450  | 31,343  | SH  |    | SOLE  | 1  | 31,343  | 0  | 0
+L44: BERKSHIRE HATHAWAY INC DEL  | CL B NEW  | 084670702  |    | 63,866,338  | 133,277  | SH  |    | SOLE  | 1  | 133,277  | 0  | 0
+L45: BGC GROUP INC  | CL A  | 088929104  |    | 41,073,193  | 4,199,713  | SH  |    | SOLE  | 1  | 4,199,713  | 0  | 0
+L46: BILL HOLDINGS INC  | NOTE 4/0  | 090043AF7  |    | 186,562,193  | 209,679,000  | PRN  |    | SOLE  | 1  | 209,679,000  | 0  | 0
+L47: BILL HOLDINGS INC  | COM  | 090043100  |    | 4,095,228  | 106,925  | SH  |    | SOLE  | 1  | 106,925  | 0  | 0
+L48: BILLIONTOONE INC  | CL A  | 090168105  |    | 1,144,630  | 14,500  | SH  |    | SOLE  | 1  | 14,500  | 0  | 0
+L49: BLACK ROCK COFFEE BAR INC  | CL A  | 092244102  |    | 4,170,059  | 322,760  | SH  |    | SOLE  | 1  | 322,760  | 0  | 0
+L50: BLACKLINE INC  | NOTE 1.000% 6/0  | 09239BAF6  |    | 94,857,888  | 101,000,000  | PRN  |    | SOLE  | 1  | 101,000,000  | 0  | 0
+L51: BLACKSTONE INC  | COM  | 09260D107  |    | 19,949,500  | 173,489  | SH  |    | SOLE  | 1  | 173,489  | 0  | 0
+L52: BLACKSTONE SECD LENDING FD  | COMMON STOCK  | 09261X102  |    | 20,551,075  | 867,500  | SH  |    | SOLE  | 1  | 867,500  | 0  | 0
+L53: BLUE OWL CAPITAL CORPORATION  | COM  | 69121K104  |    | 27,109,564  | 2,451,136  | SH  |    | SOLE  | 1  | 2,451,136  | 0  | 0
+L54: BLUE OWL CAPITAL INC  | COM CL A  | 09581B103  |    | 18,421,017  | 2,017,636  | SH  |    | SOLE  | 1  | 2,017,636  | 0  | 0
+L55: BLUE OWL TECHNOLOGY FIN CORP  | COMMON STOCK  | 095924106  |    | 12,451,950  | 1,005,000  | SH  |    | SOLE  | 1  | 1,005,000  | 0  | 0
+L56: BOBS DISC FURNITURE INC  | COM SHS  | 09681N106  |    | 1,410,000  | 120,000  | SH  |    | SOLE  | 1  | 120,000  | 0  | 0
+L57: BRIGHTHOUSE FINL INC  | COM  | 10922N103  |    | 50,706,025  | 846,794  | SH  |    | SOLE  | 1  | 846,794  | 0  | 0
+L58: BROADCOM INC  | COM  | 11135F101  |    | 48,007,168  | 155,107  | SH  |    | SOLE  | 1  | 155,107  | 0  | 0
+L59: BUILDERS FIRSTSOURCE INC  | COM  | 12008R107  |    | 218,668  | 2,656  | SH  |    | SOLE  | 1  | 2,656  | 0  | 0
+L60: BULLISH  | ORD SHS  | G16910120  |    | 3,865,986  | 108,200  | SH  |    | SOLE  | 1  | 108,200  | 0  | 0
+L61: BUNGE GLOBAL SA  | COM SHS  | H11356104  |    | 8,742,710  | 68,732  | SH  |    | SOLE  | 1  | 68,732  | 0  | 0
+L62: CADIZ INC  | COM NEW  | 127537207  |    | 143,401  | 29,206  | SH  |    | SOLE  | 1  | 29,206  | 0  | 0
+L63: CANTOR EQUITY PARTNERS II IN  | CL A ORD SHS  | G1827P106  |    | 544,500  | 50,000  | SH  |    | SOLE  | 1  | 50,000  | 0  | 0
+L64: CANTOR EQUITY PARTNERS V INC  | SHS CL A S  | G1828S109  |    | 1,010,000  | 100,000  | SH  |    | SOLE  | 1  | 100,000  | 0  | 0
+L65: CAPITAL ONE FINL CORP  | COM  | 14040H105  |    | 32,856,555  | 180,105  | SH  |    | SOLE  | 1  | 180,105  | 0  | 0
+L66: CARLYLE GROUP INC  | COM  | 14316J108  |    | 11,854,824  | 244,985  | SH  |    | SOLE  | 1  | 244,985  | 0  | 0
+L67: CARPENTER TECHNOLOGY CORP  | COM  | 144285103  |    | 3,325,049  | 8,436  | SH  |    | SOLE  | 1  | 8,436  | 0  | 0
+L68: CEMEX SA EURO MTN BE 144A  | SPON ADR NEW  | 151290889  |    | 34,228,148  | 2,991,971  | SH  |    | SOLE  | 1  | 2,991,971  | 0  | 0
+L69: CENTRAL BANCOMPANY  | COM CL A  | 152413100  |    | 2,223,662  | 92,846  | SH  |    | SOLE  | 1  | 92,846  | 0  | 0
+L70: CF INDUSTRIES HOLD  | COM  | 125269100  |    | 7,511,114  | 57,849  | SH  |    | SOLE  | 1  | 57,849  | 0  | 0
+L71: CHART INDS INC  | COM  | 16115Q308  |    | 97,192,141  | 470,095  | SH  |    | SOLE  | 1  | 470,095  | 0  | 0
+L72: CHEESECAKE FACTORY INC  | NOTE 0.375% 6/1  | 163072AA9  |    | 8,948,719  | 9,000,000  | PRN  |    | SOLE  | 1  | 9,000,000  | 0  | 0
+L73: CHUBB LTD SWITZ  | COM  | H1467J104  |    | 7,460,538  | 22,890  | SH  |    | SOLE  | 1  | 22,890  | 0  | 0
+L74: CIRCLE INTERNET GROUP INC  | COM CL A  | 172573107  |    | 7,221,201  | 75,686  | SH  |    | SOLE  | 1  | 75,686  | 0  | 0
+L75: CITIZENS FINL GROUP INC  | COM  | 174610105  |    | 17,901,465  | 298,507  | SH  |    | SOLE  | 1  | 298,507  | 0  | 0
+L76: CLEAR CHANNEL OUTDOOR HLDGS  | COM  | 18453H106  |    | 12,815,005  | 5,407,175  | SH  |    | SOLE  | 1  | 5,407,175  | 0  | 0
+L77: CLEARWATER ANALYTICS HLDGS I  | CL A  | 185123106  |    | 69,564,228  | 2,941,405  | SH  |    | SOLE  | 1  | 2,941,405  | 0  | 0
+L78: CLOUDFLARE INC  | CL A COM  | 18915M107  |    | 2,224,552  | 10,781  | SH  |    | SOLE  | 1  | 10,781  | 0  | 0
+L79: CME GROUP INC  | COM  | 12572Q105  |    | 8,868,770  | 30,028  | SH  |    | SOLE  | 1  | 30,028  | 0  | 0
+L80: CMS ENERGY CORP  | COM  | 125896100  |    | 80,248,519  | 1,034,397  | SH  |    | SOLE  | 1  | 1,034,397  | 0  | 0
+L81: COCA COLA CO  | COM  | 191216100  |    | 11,456,400  | 150,643  | SH  |    | SOLE  | 1  | 150,643  | 0  | 0
+L82: COMCAST CORP NEW  | CL A  | 20030N101  |    | 413,108  | 14,389  | SH  |    | SOLE  | 1  | 14,389  | 0  | 0
+L83: COMPASS DIVERSIFIED  | SH BEN INT  | 20451Q104  |    | 193,482  | 24,616  | SH  |    | SOLE  | 1  | 24,616  | 0  | 0
+L84: CORE & MAIN INC  | CL A  | 21874C102  |    | 11,482,388  | 232,437  | SH  |    | SOLE  | 1  | 232,437  | 0  | 0
+L85: CORE SCIENTIFIC INC NEW  | COM  | 21874A106  |    | 4,928,153  | 329,422  | SH  |    | SOLE  | 1  | 329,422  | 0  | 0
+L86: CORE SCIENTIFIC INC NEW  | *W EXP 01/23/202  | 21874A114  |    | 7,641,181  | 874,277  | SH  |    | SOLE  | 1  | 874,277  | 0  | 0
+L87: COREBRIDGE FINL INC  | COM  | 21871X109  |    | 50,908,817  | 2,133,647  | SH  |    | SOLE  | 1  | 2,133,647  | 0  | 0
+L88: COREWEAVE INC  | COM CL A  | 21873S108  |    | 34,037,219  | 439,360  | SH  |    | SOLE  | 1  | 439,360  | 0  | 0
+L89: COREWEAVE INC  | COM CL A  | 21873S108  |    | 220,022,547  | 2,840,100  | SH  | Put  | SOLE  | 1  | 2,840,100  | 0  | 0
+L90: COUPANG INC  | CL A  | 22266T109  |    | 1,379,580  | 73,071  | SH  |    | SOLE  | 1  | 73,071  | 0  | 0
+L91: CRH PLC  | ORD  | G25508105  |    | 12,091,428  | 115,025  | SH  |    | SOLE  | 1  | 115,025  | 0  | 0
+L92: DATADOG INC  | CL A COM  | 23804L103  |    | 11,963,895  | 101,346  | SH  |    | SOLE  | 1  | 101,346  | 0  | 0
+L93: DAY ONE BIOPHARMACEUTICALS I  | COM  | 23954D109  |    | 32,998,304  | 1,539,100  | SH  |    | SOLE  | 1  | 1,539,100  | 0  | 0
+L94: DEXCOM INC  | NOTE 0.375% 5/1  | 252131AM9  |    | 58,165,989  | 62,977,000  | PRN  |    | SOLE  | 1  | 62,977,000  | 0  | 0
+L95: DIGITAL RLTY TR INC  | COM  | 253868103  |    | 10,347,298  | 57,418  | SH  |    | SOLE  | 1  | 57,418  | 0  | 0
+L96: DIGITALOCEAN HLDGS INC  | NOTE 12/0  | 25402DAB8  |    | 22,602,070  | 23,095,000  | PRN  |    | SOLE  | 1  | 23,095,000  | 0  | 0
+L97: DISNEY WALT CO  | COM  | 254687106  |    | 1,013,725  | 10,518  | SH  |    | SOLE  | 1  | 10,518  | 0  | 0
+L98: DOORDASH INC  | CL A  | 25809K105  |    | 25,549,524  | 170,160  | SH  |    | SOLE  | 1  | 170,160  | 0  | 0
+L99: DROPBOX INC  | NOTE 3/0  | 26210CAD6  |    | 98,239,953  | 103,500,000  | PRN  |    | SOLE  | 1  | 103,500,000  | 0  | 0
+L100: DTE ENERGY CO  | COM  | 233331107  |    | 646,877  | 4,424  | SH  |    | SOLE  | 1  | 4,424  | 0  | 0
+L101: DUPONT DE NEMOURS INC  | COM  | 26614N102  |    | 16,854,400  | 368,000  | SH  |    | SOLE  | 1  | 368,000  | 0  | 0
+L102: DYCOM INDS INC  | COM  | 267475101  |    | 2,777,646  | 8,198  | SH  |    | SOLE  | 1  | 8,198  | 0  | 0
+L103: ELASTIC N V  | ORD SHS  | N14506104  |    | 38,042,390  | 761,000  | SH  | Call  | SOLE  | 1  | 761,000  | 0  | 0
+L104: ELECTRONIC ARTS INC  | COM  | 285512109  |    | 196,896,219  | 965,793  | SH  |    | SOLE  | 1  | 965,793  | 0  | 0
+L105: ELI LILLY & CO  | COM  | 532457108  |    | 20,417,974  | 22,199  | SH  |    | SOLE  | 1  | 22,199  | 0  | 0
+L106: EMCOR GROUP INC  | COM  | 29084Q100  |    | 242,166  | 328  | SH  |    | SOLE  | 1  | 328  | 0  | 0
+L107: ENERSYS  | COM  | 29275Y102  |    | 4,149,302  | 23,885  | SH  |    | SOLE  | 1  | 23,885  | 0  | 0
+L108: ENHABIT INC  | COM  | 29332G102  |    | 15,762,117  | 1,118,674  | SH  |    | SOLE  | 1  | 1,118,674  | 0  | 0
+L109: ENTERGY CORP NEW  | COM  | 29364G103  |    | 8,671,720  | 77,178  | SH  |    | SOLE  | 1  | 77,178  | 0  | 0
+L110: EQUIPMENTSHARE COM INC  | COM CL A  | 29445S100  |    | 3,055,500  | 150,000  | SH  |    | SOLE  | 1  | 150,000  | 0  | 0
+L111: EQUITY RESIDENTIAL  | SH BEN INT  | 29476L107  |    | 9,540,185  | 161,288  | SH  |    | SOLE  | 1  | 161,288  | 0  | 0
+L112: ETSY INC  | COM  | 29786A106  |    | 10,745,700  | 215,000  | SH  |    | SOLE  | 1  | 215,000  | 0  | 0
+L113: ETSY INC  | NOTE 0.125%10/0  | 29786AAJ5  |    | 36,698,779  | 37,500,000  | PRN  |    | SOLE  | 1  | 37,500,000  | 0  | 0
+L114: EVERSOURCE ENERGY  | COM  | 30040W108  |    | 1,031,648  | 14,891  | SH  |    | SOLE  | 1  | 14,891  | 0  | 0
+L115: EVGO INC  | CL A COM  | 30052F100  |    | 10,382,899  | 6,036,569  | SH  |    | SOLE  | 1  | 6,036,569  | 0  | 0
+L116: EXELON CORP  | COM  | 30161N101  |    | 5,134,061  | 104,734  | SH  |    | SOLE  | 1  | 104,734  | 0  | 0
+L117: FERMI INC  | COM  | 314911108  |    | 92,301  | 15,805  | SH  |    | SOLE  | 1  | 15,805  | 0  | 0
+L118: FIGURE TECHNOLOGY SOLUTIO  | COM CL A  | 349381103  |    | 33,950,000  | 1,000,000  | SH  |    | SOLE  | 1  | 1,000,000  | 0  | 0
+L119: FIRSTENERGY CORP  | COM  | 337932107  |    | 1,061,124  | 20,946  | SH  |    | SOLE  | 1  | 20,946  | 0  | 0
+L120: FLUOR CORP  | COM  | 343412102  |    | 2,370,473  | 50,814  | SH  |    | SOLE  | 1  | 50,814  | 0  | 0
+L121: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 2,991,394  | 102,200  | SH  |    | SOLE  | 1  | 102,200  | 0  | 0
+L122: GALAXY DIGITAL INC.  | CL A  | 36317J209  |    | 5,016,758  | 271,911  | SH  |    | SOLE  | 1  | 271,911  | 0  | 0
+L123: GFL ENVIRONMENTAL INC  | SUB VTG SHS  | 36168Q104  |    | 22,119,276  | 530,184  | SH  |    | SOLE  | 1  | 530,184  | 0  | 0
+L124: GLOBAL PMTS INC  | NOTE 1.500% 3/0  | 37940XAU6  |    | 218,206,755  | 247,500,000  | PRN  |    | SOLE  | 1  | 247,500,000  | 0  | 0
+L125: GLOBALFOUNDRIES INC  | ORDINARY SHARES  | G39387108  |    | 19,765,222  | 444,362  | SH  |    | SOLE  | 1  | 444,362  | 0  | 0
+L126: GLOBE LIFE INC  | COM  | 37959E102  |    | 8,307,753  | 59,695  | SH  |    | SOLE  | 1  | 59,695  | 0  | 0
+L127: GOLDEN ENTMT INC  | COM  | 381013101  |    | 11,479,396  | 430,101  | SH  |    | SOLE  | 1  | 430,101  | 0  | 0
+L128: GRAB HOLDINGS LIMITED  | CLASS A ORD  | G4124C109  |    | 71,070  | 19,418  | SH  |    | SOLE  | 1  | 19,418  | 0  | 0
+L129: GROCERY OUTLET HLDG CORP  | COM  | 39874R101  |    | 260,082  | 36,891  | SH  |    | SOLE  | 1  | 36,891  | 0  | 0
+L130: H2O AMERICA  | COM  | 784305104  |    | 72,090,586  | 1,228,747  | SH  |    | SOLE  | 1  | 1,228,747  | 0  | 0
+L131: HOLOGIC INC  | COM  | 436440101  |    | 76,614,396  | 1,013,552  | SH  |    | SOLE  | 1  | 1,013,552  | 0  | 0
+L132: HONEYWELL INTL INC  | COM  | 438516106  |    | 80,930,494  | 358,052  | SH  |    | SOLE  | 1  | 358,052  | 0  | 0
+
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1029160/000090266426002529/xslForm13F_X02/infotable.xml)
+citeturn98view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn96view0","lineno":133}); Total lines: 279
+L93: DAY ONE BIOPHARMACEUTICALS I  | COM  | 23954D109  |    | 32,998,304  | 1,539,100  | SH  |    | SOLE  | 1  | 1,539,100  | 0  | 0
+L94: DEXCOM INC  | NOTE 0.375% 5/1  | 252131AM9  |    | 58,165,989  | 62,977,000  | PRN  |    | SOLE  | 1  | 62,977,000  | 0  | 0
+L95: DIGITAL RLTY TR INC  | COM  | 253868103  |    | 10,347,298  | 57,418  | SH  |    | SOLE  | 1  | 57,418  | 0  | 0
+L96: DIGITALOCEAN HLDGS INC  | NOTE 12/0  | 25402DAB8  |    | 22,602,070  | 23,095,000  | PRN  |    | SOLE  | 1  | 23,095,000  | 0  | 0
+L97: DISNEY WALT CO  | COM  | 254687106  |    | 1,013,725  | 10,518  | SH  |    | SOLE  | 1  | 10,518  | 0  | 0
+L98: DOORDASH INC  | CL A  | 25809K105  |    | 25,549,524  | 170,160  | SH  |    | SOLE  | 1  | 170,160  | 0  | 0
+L99: DROPBOX INC  | NOTE 3/0  | 26210CAD6  |    | 98,239,953  | 103,500,000  | PRN  |    | SOLE  | 1  | 103,500,000  | 0  | 0
+L100: DTE ENERGY CO  | COM  | 233331107  |    | 646,877  | 4,424  | SH  |    | SOLE  | 1  | 4,424  | 0  | 0
+L101: DUPONT DE NEMOURS INC  | COM  | 26614N102  |    | 16,854,400  | 368,000  | SH  |    | SOLE  | 1  | 368,000  | 0  | 0
+L102: DYCOM INDS INC  | COM  | 267475101  |    | 2,777,646  | 8,198  | SH  |    | SOLE  | 1  | 8,198  | 0  | 0
+L103: ELASTIC N V  | ORD SHS  | N14506104  |    | 38,042,390  | 761,000  | SH  | Call  | SOLE  | 1  | 761,000  | 0  | 0
+L104: ELECTRONIC ARTS INC  | COM  | 285512109  |    | 196,896,219  | 965,793  | SH  |    | SOLE  | 1  | 965,793  | 0  | 0
+L105: ELI LILLY & CO  | COM  | 532457108  |    | 20,417,974  | 22,199  | SH  |    | SOLE  | 1  | 22,199  | 0  | 0
+L106: EMCOR GROUP INC  | COM  | 29084Q100  |    | 242,166  | 328  | SH  |    | SOLE  | 1  | 328  | 0  | 0
+L107: ENERSYS  | COM  | 29275Y102  |    | 4,149,302  | 23,885  | SH  |    | SOLE  | 1  | 23,885  | 0  | 0
+L108: ENHABIT INC  | COM  | 29332G102  |    | 15,762,117  | 1,118,674  | SH  |    | SOLE  | 1  | 1,118,674  | 0  | 0
+L109: ENTERGY CORP NEW  | COM  | 29364G103  |    | 8,671,720  | 77,178  | SH  |    | SOLE  | 1  | 77,178  | 0  | 0
+L110: EQUIPMENTSHARE COM INC  | COM CL A  | 29445S100  |    | 3,055,500  | 150,000  | SH  |    | SOLE  | 1  | 150,000  | 0  | 0
+L111: EQUITY RESIDENTIAL  | SH BEN INT  | 29476L107  |    | 9,540,185  | 161,288  | SH  |    | SOLE  | 1  | 161,288  | 0  | 0
+L112: ETSY INC  | COM  | 29786A106  |    | 10,745,700  | 215,000  | SH  |    | SOLE  | 1  | 215,000  | 0  | 0
+L113: ETSY INC  | NOTE 0.125%10/0  | 29786AAJ5  |    | 36,698,779  | 37,500,000  | PRN  |    | SOLE  | 1  | 37,500,000  | 0  | 0
+L114: EVERSOURCE ENERGY  | COM  | 30040W108  |    | 1,031,648  | 14,891  | SH  |    | SOLE  | 1  | 14,891  | 0  | 0
+L115: EVGO INC  | CL A COM  | 30052F100  |    | 10,382,899  | 6,036,569  | SH  |    | SOLE  | 1  | 6,036,569  | 0  | 0
+L116: EXELON CORP  | COM  | 30161N101  |    | 5,134,061  | 104,734  | SH  |    | SOLE  | 1  | 104,734  | 0  | 0
+L117: FERMI INC  | COM  | 314911108  |    | 92,301  | 15,805  | SH  |    | SOLE  | 1  | 15,805  | 0  | 0
+L118: FIGURE TECHNOLOGY SOLUTIO  | COM CL A  | 349381103  |    | 33,950,000  | 1,000,000  | SH  |    | SOLE  | 1  | 1,000,000  | 0  | 0
+L119: FIRSTENERGY CORP  | COM  | 337932107  |    | 1,061,124  | 20,946  | SH  |    | SOLE  | 1  | 20,946  | 0  | 0
+L120: FLUOR CORP  | COM  | 343412102  |    | 2,370,473  | 50,814  | SH  |    | SOLE  | 1  | 50,814  | 0  | 0
+L121: FORGENT POWER SOLUTIONS INC  | COM SHS CL A  | 34631F102  |    | 2,991,394  | 102,200  | SH  |    | SOLE  | 1  | 102,200  | 0  | 0
+L122: GALAXY DIGITAL INC.  | CL A  | 36317J209  |    | 5,016,758  | 271,911  | SH  |    | SOLE  | 1  | 271,911  | 0  | 0
+L123: GFL ENVIRONMENTAL INC  | SUB VTG SHS  | 36168Q104  |    | 22,119,276  | 530,184  | SH  |    | SOLE  | 1  | 530,184  | 0  | 0
+L124: GLOBAL PMTS INC  | NOTE 1.500% 3/0  | 37940XAU6  |    | 218,206,755  | 247,500,000  | PRN  |    | SOLE  | 1  | 247,500,000  | 0  | 0
+L125: GLOBALFOUNDRIES INC  | ORDINARY SHARES  | G39387108  |    | 19,765,222  | 444,362  | SH  |    | SOLE  | 1  | 444,362  | 0  | 0
+L126: GLOBE LIFE INC  | COM  | 37959E102  |    | 8,307,753  | 59,695  | SH  |    | SOLE  | 1  | 59,695  | 0  | 0
+L127: GOLDEN ENTMT INC  | COM  | 381013101  |    | 11,479,396  | 430,101  | SH  |    | SOLE  | 1  | 430,101  | 0  | 0
+L128: GRAB HOLDINGS LIMITED  | CLASS A ORD  | G4124C109  |    | 71,070  | 19,418  | SH  |    | SOLE  | 1  | 19,418  | 0  | 0
+L129: GROCERY OUTLET HLDG CORP  | COM  | 39874R101  |    | 260,082  | 36,891  | SH  |    | SOLE  | 1  | 36,891  | 0  | 0
+L130: H2O AMERICA  | COM  | 784305104  |    | 72,090,586  | 1,228,747  | SH  |    | SOLE  | 1  | 1,228,747  | 0  | 0
+L131: HOLOGIC INC  | COM  | 436440101  |    | 76,614,396  | 1,013,552  | SH  |    | SOLE  | 1  | 1,013,552  | 0  | 0
+L132: HONEYWELL INTL INC  | COM  | 438516106  |    | 80,930,494  | 358,052  | SH  |    | SOLE  | 1  | 358,052  | 0  | 0
+L133: HUMANA INC  | COM  | 444859102  |    | 11,728,793  | 67,644  | SH  |    | SOLE  | 1  | 67,644  | 0  | 0
+L134: HUNTSMAN CORP  | COM  | 447011107  |    | 545,830  | 41,009  | SH  |    | SOLE  | 1  | 41,009  | 0  | 0
+L135: HUNTSMAN CORP  | COM  | 447011107  |    | 12,211,925  | 917,500  | SH  | Call  | SOLE  | 1  | 917,500  | 0  | 0
+L136: IDACORP INC  | COM  | 451107106  |    | 82,535,151  | 577,290  | SH  |    | SOLE  | 1  | 577,290  | 0  | 0
+L137: IMPINJ INC  | COM  | 453204109  |    | 398,579  | 3,881  | SH  |    | SOLE  | 1  | 3,881  | 0  | 0
+L138: INGRAM MICRO HLDG CORP  | COM  | 457152106  |    | 9,324,000  | 400,000  | SH  |    | SOLE  | 1  | 400,000  | 0  | 0
+L139: INTERACTIVE BROKERS GROUP IN  | COM CL A  | 45841N107  |    | 43,283,222  | 645,344  | SH  |    | SOLE  | 1  | 645,344  | 0  | 0
+L140: IRON MTN INC DEL  | COM  | 46284V101  |    | 31,663,400  | 310,000  | SH  | Call  | SOLE  | 1  | 310,000  | 0  | 0
+L141: ISHARES INC  | MSCI EMRG CHN  | 46434G764  |    | 27,899,601  | 354,686  | SH  |    | SOLE  | 1  | 354,686  | 0  | 0
+L142: ISHARES INC  | MSCI CDA ETF  | 464286509  |    | 5,352,983  | 97,700  | SH  |    | SOLE  | 1  | 97,700  | 0  | 0
+L143: ISHARES TR  | NATIONAL MUN ETF  | 464288414  |    | 25,624,610  | 241,400  | SH  |    | SOLE  | 1  | 241,400  | 0  | 0
+L144: ISHARES TR  | IBOXX INV CP ETF  | 464287242  |    | 2,179,800  | 20,000  | SH  |    | SOLE  | 1  | 20,000  | 0  | 0
+L145: ISHARES TR  | IBOXX HI YD ETF  | 464288513  |    | 19,890,000  | 250,000  | SH  |    | SOLE  | 1  | 250,000  | 0  | 0
+L146: ITRON INC  | COM  | 465741106  |    | 69,672,536  | 777,335  | SH  |    | SOLE  | 1  | 777,335  | 0  | 0
+L147: ITRON INC  | COM  | 465741106  |    | 28,457,525  | 317,500  | SH  | Call  | SOLE  | 1  | 317,500  | 0  | 0
+L148: ITT INC  | COM  | 45073V108  |    | 17,098,162  | 89,740  | SH  |    | SOLE  | 1  | 89,740  | 0  | 0
+L149: JACOBS SOLUTIONS INC  | COM  | 46982L108  |    | 321,509  | 2,526  | SH  |    | SOLE  | 1  | 2,526  | 0  | 0
+L150: JANUS LIVING INC  | CL A-1  | 471024109  |    | 5,392,062  | 228,768  | SH  |    | SOLE  | 1  | 228,768  | 0  | 0
+L151: JAZZ INVESTMENTS I LTD  | NOTE 2.000% 6/1  | 472145AF8  |    | 158,441,825  | 130,399,000  | PRN  |    | SOLE  | 1  | 130,399,000  | 0  | 0
+L152: JBT MAREL CORPORATION  | NOTE 0.250% 5/1  | 477839AB0  |    | 16,916,175  | 17,000,000  | PRN  |    | SOLE  | 1  | 17,000,000  | 0  | 0
+L153: JD.COM INC  | NOTE 0.250% 6/0  | 47215PAJ5  |    | 149,880,473  | 150,158,000  | PRN  |    | SOLE  | 1  | 150,158,000  | 0  | 0
+L154: JOHNSON & JOHNSON  | COM  | 478160104  |    | 8,517,756  | 34,846  | SH  |    | SOLE  | 1  | 34,846  | 0  | 0
+L155: JPMORGAN CHASE & CO  | COM  | 46625H100  |    | 34,816,189  | 118,358  | SH  |    | SOLE  | 1  | 118,358  | 0  | 0
+L156: KENVUE INC  | COM  | 49177J102  |    | 54,431,266  | 3,157,266  | SH  |    | SOLE  | 1  | 3,157,266  | 0  | 0
+L157: KKR & CO INC  | COM  | 48251W104  |    | 22,633,918  | 244,691  | SH  |    | SOLE  | 1  | 244,691  | 0  | 0
+L158: KODIAK AI INC.  | COM  | 500081104  |    | 67,783,237  | 9,767,037  | SH  |    | SOLE  | 1  | 9,767,037  | 0  | 0
+L159: KRANESHARES TRUST  | CSI CHI INTERNET  | 500767306  |    | 8,540,486  | 300,404  | SH  |    | SOLE  | 1  | 300,404  | 0  | 0
+L160: KRATOS DEFENSE & SEC SOLUTIO  | COM NEW  | 50077B207  |    | 352,550  | 5,000  | SH  |    | SOLE  | 1  | 5,000  | 0  | 0
+L161: LEGENCE CORP  | CL A  | 52476L109  |    | 7,489,645  | 132,654  | SH  |    | SOLE  | 1  | 132,654  | 0  | 0
+L162: LIBERTY BROADBAND CORP  | COM SER C  | 530307305  |    | 6,399,921  | 127,235  | SH  |    | SOLE  | 1  | 127,235  | 0  | 0
+L163: LIBERTY MEDIA CORP DEL  | COM LBTY ONE S C  | 531229755  |    | 20,994,244  | 246,933  | SH  |    | SOLE  | 1  | 246,933  | 0  | 0
+L164: LINCOLN NATL CORP IND  | COM  | 534187109  |    | 258,689  | 7,287  | SH  |    | SOLE  | 1  | 7,287  | 0  | 0
+L165: LINDE PLC  | SHS  | G54950103  |    | 128,860,914  | 259,926  | SH  |    | SOLE  | 1  | 259,926  | 0  | 0
+L166: LUCID GROUP INC  | COM NEW  | 549498202  |    | 1,648,690  | 173,000  | SH  |    | SOLE  | 1  | 173,000  | 0  | 0
+L167: LULULEMON ATHLETICA INC  | COM  | 550021109  |    | 375,095  | 2,450  | SH  |    | SOLE  | 1  | 2,450  | 0  | 0
+L168: LUMENTUM HLDGS INC  | NOTE 0.500%12/1  | 55024UAD1  |    | 72,345,624  | 10,250,000  | PRN  |    | SOLE  | 1  | 10,250,000  | 0  | 0
+L169: LUMENTUM HLDGS INC  | NOTE 0.500% 6/1  | 55024UAF6  |    | 114,451,142  | 21,378,000  | PRN  |    | SOLE  | 1  | 21,378,000  | 0  | 0
+L170: MASIMO CORP  | COM  | 574795100  |    | 17,936,055  | 100,838  | SH  |    | SOLE  | 1  | 100,838  | 0  | 0
+L171: MASTEC INC  | COM  | 576323109  |    | 1,264,760  | 3,931  | SH  |    | SOLE  | 1  | 3,931  | 0  | 0
+L172: MASTERCARD INCORPORATED  | CL A  | 57636Q104  |    | 15,215,646  | 30,452  | SH  |    | SOLE  | 1  | 30,452  | 0  | 0
+L173: MATERION CORP  | COM  | 576690101  |    | 3,058,190  | 21,142  | SH  |    | SOLE  | 1  | 21,142  | 0  | 0
+L174: MCCORMICK & CO INC  | COM NON VTG  | 579780206  |    | 5,183,265  | 102,761  | SH  |    | SOLE  | 1  | 102,761  | 0  | 0
+L175: MCDONALDS CORP  | COM  | 580135101  |    | 38,401,834  | 123,562  | SH  |    | SOLE  | 1  | 123,562  | 0  | 0
+L176: MDA SPACE LTD  | COM  | 55293N109  |    | 5,064,000  | 200,000  | SH  |    | SOLE  | 1  | 200,000  | 0  | 0
+L177: MEDLINE INC  | COM CL A  | 58507V107  |    | 57,246,313  | 1,286,434  | SH  |    | SOLE  | 1  | 1,286,434  | 0  | 0
+L178: META PLATFORMS INC  | CL A  | 30303M102  |    | 19,799,703  | 34,607  | SH  |    | SOLE  | 1  | 34,607  | 0  | 0
+L179: METROPOLITAN BK HLDG CORP  | COM  | 591774104  |    | 6,246,750  | 75,000  | SH  |    | SOLE  | 1  | 75,000  | 0  | 0
+L180: MIAMI INTL HLDGS INC  | COM  | 59356Q108  |    | 5,160,792  | 132,600  | SH  |    | SOLE  | 1  | 132,600  | 0  | 0
+L181: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 954,060  | 2,824  | SH  |    | SOLE  | 1  | 2,824  | 0  | 0
+L182: MICROSOFT CORP  | COM  | 594918104  |    | 78,463,454  | 211,966  | SH  |    | SOLE  | 1  | 211,966  | 0  | 0
+L183: MIDCAP FINANCIAL INVSTMNT CO  | COM NEW  | 03761U502  |    | 21,856,180  | 1,944,500  | SH  |    | SOLE  | 1  | 1,944,500  | 0  | 0
+L184: MP MATERIALS CORP  | COM CL A  | 553368101  |    | 455,671  | 9,442  | SH  |    | SOLE  | 1  | 9,442  | 0  | 0
+L185: NATIONAL STORAGE AFFILIATES  | COM SHS BEN IN  | 637870106  |    | 11,979,884  | 317,432  | SH  |    | SOLE  | 1  | 317,432  | 0  | 0
+L186: NCL CORP LTD  | NOTE 1.125% 2/1  | 62886HBD2  |    | 39,494,469  | 40,175,000  | PRN  |    | SOLE  | 1  | 40,175,000  | 0  | 0
+L187: NCR ATLEOS CORPORATION  | COM SHS  | 63001N106  |    | 31,828,609  | 730,349  | SH  |    | SOLE  | 1  | 730,349  | 0  | 0
+L188: NEPTUNE INS HLDGS INC  | CL A  | 64073B103  |    | 4,136,490  | 171,000  | SH  |    | SOLE  | 1  | 171,000  | 0  | 0
+L189: NETFLIX INC.  | COM  | 64110L106  |    | 4,603,181  | 47,875  | SH  |    | SOLE  | 1  | 47,875  | 0  | 0
+L190: NEXTERA ENERGY INC  | UNIT 02/15/2029  | 65339F655  |    | 60,430,906  | 1,200,703  | SH  |    | SOLE  | 1  | 1,200,703  | 0  | 0
+L191: NORTHROP GRUMMAN CORP  | COM  | 666807102  |    | 6,590,438  | 9,660  | SH  |    | SOLE  | 1  | 9,660  | 0  | 0
+L192: NUSCALE PWR CORP  | CL A COM  | 67079K100  |    | 762,702  | 70,360  | SH  |    | SOLE  | 1  | 70,360  | 0  | 0
+L193: NUTANIX INC  | NOTE 0.500%12/1  | 67059NAK4  |    | 2,902,938  | 3,211,000  | PRN  |    | SOLE  | 1  | 3,211,000  | 0  | 0
+L194: NVIDIA CORPORATION  | COM  | 67066G104  |    | 187,167,126  | 1,073,206  | SH  |    | SOLE  | 1  | 1,073,206  | 0  | 0
+L195: OKTA INC  | NOTE 0.375% 6/1  | 679295AF2  |    | 10,416,000  | 10,500,000  | PRN  |    | SOLE  | 1  | 10,500,000  | 0  | 0
+L196: ONCE UPON A FARM PBC  | COM  | 68237F108  |    | 2,452,500  | 150,000  | SH  |    | SOLE  | 1  | 150,000  | 0  | 0
+L197: ONESTREAM INC  | CL A  | 68278B107  |    | 43,925,328  | 1,830,222  | SH  |    | SOLE  | 1  | 1,830,222  | 0  | 0
+L198: OPENDOOR TECHNOLOGIES INC  | *W EXP 11/20/202  | 683712137  |    | 271  | 1,102  | SH  |    | SOLE  | 1  | 1,102  | 0  | 0
+L199: OPENDOOR TECHNOLOGIES INC  | *W EXP 11/20/202  | 683712129  |    | 11,529  | 19,069  | SH  |    | SOLE  | 1  | 19,069  | 0  | 0
+L200: ORACLE CORP  | 6.5 DEP CUM SR D  | 68389X204  |    | 26,057,044  | 569,360  | SH  |    | SOLE  | 1  | 569,360  | 0  | 0
+L201: PEAKSTONE REALTY TRUST  | COMMON SHARES  | 39818P799  |    | 5,176,584  | 247,802  | SH  |    | SOLE  | 1  | 247,802  | 0  | 0
+L202: PENUMBRA INC  | COM  | 70975L107  |    | 66,801,623  | 203,434  | SH  |    | SOLE  | 1  | 203,434  | 0  | 0
+L203: PG&E CORP  | NOTE 4.250%12/0  | 69331CAL2  |    | 181,580,349  | 175,000,000  | PRN  |    | SOLE  | 1  | 175,000,000  | 0  | 0
+L204: PHILIP MORRIS INTL INC  | COM  | 718172109  |    | 18,566,690  | 112,294  | SH  |    | SOLE  | 1  | 112,294  | 0  | 0
+L205: PONY AI INC  | SPONSORED ADS  | 732908108  |    | 12,199,397  | 1,292,309  | SH  |    | SOLE  | 1  | 1,292,309  | 0  | 0
+L206: PONY AI INC  | SPONSORED ADS  | 732908108  |    | 21,054,976  | 2,230,400  | SH  | Call  | SOLE  | 1  | 2,230,400  | 0  | 0
+L207: PORTLAND GEN ELEC CO  | COM NEW  | 736508847  |    | 26,718,929  | 506,328  | SH  |    | SOLE  | 1  | 506,328  | 0  | 0
+L208: PPL CORP  | COM  | 69351T106  |    | 4,477,040  | 117,200  | SH  |    | SOLE  | 1  | 117,200  | 0  | 0
+L209: PROGRESSIVE CORP  | COM  | 743315103  |    | 1,877,729  | 9,472  | SH  |    | SOLE  | 1  | 9,472  | 0  | 0
+L210: PURECYCLE TECHNOLOGIES INC  | COM  | 74623V103  |    | 107,936  | 20,797  | SH  |    | SOLE  | 1  | 20,797  | 0  | 0
+L211: RADNET INC  | COM  | 750491102  |    | 24,504,971  | 438,450  | SH  |    | SOLE  | 1  | 438,450  | 0  | 0
+L212: RAPID7 INC  | COM  | 753422104  |    | 688,750  | 125,000  | SH  |    | SOLE  | 1  | 125,000  | 0  | 0
+
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1029160/000090266426002529/xslForm13F_X02/infotable.xml)
+citeturn99view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn96view0","lineno":213}); Total lines: 279
+L157: KKR & CO INC  | COM  | 48251W104  |    | 22,633,918  | 244,691  | SH  |    | SOLE  | 1  | 244,691  | 0  | 0
+L158: KODIAK AI INC.  | COM  | 500081104  |    | 67,783,237  | 9,767,037  | SH  |    | SOLE  | 1  | 9,767,037  | 0  | 0
+L161: LEGENCE CORP  | CL A  | 52476L109  |    | 7,489,645  | 132,654  | SH  |    | SOLE  | 1  | 132,654  | 0  | 0
+L162: LIBERTY BROADBAND CORP  | COM SER C  | 530307305  |    | 6,399,921  | 127,235  | SH  |    | SOLE  | 1  | 127,235  | 0  | 0
+L163: LIBERTY MEDIA CORP DEL  | COM LBTY ONE S C  | 531229755  |    | 20,994,244  | 246,933  | SH  |    | SOLE  | 1  | 246,933  | 0  | 0
+L164: LINCOLN NATL CORP IND  | COM  | 534187109  |    | 258,689  | 7,287  | SH  |    | SOLE  | 1  | 7,287  | 0  | 0
+L165: LINDE PLC  | SHS  | G54950103  |    | 128,860,914  | 259,926  | SH  |    | SOLE  | 1  | 259,926  | 0  | 0
+L166: LUCID GROUP INC  | COM NEW  | 549498202  |    | 1,648,690  | 173,000  | SH  |    | SOLE  | 1  | 173,000  | 0  | 0
+L167: LULULEMON ATHLETICA INC  | COM  | 550021109  |    | 375,095  | 2,450  | SH  |    | SOLE  | 1  | 2,450  | 0  | 0
+L168: LUMENTUM HLDGS INC  | NOTE 0.500%12/1  | 55024UAD1  |    | 72,345,624  | 10,250,000  | PRN  |    | SOLE  | 1  | 10,250,000  | 0  | 0
+L169: LUMENTUM HLDGS INC  | NOTE 0.500% 6/1  | 55024UAF6  |    | 114,451,142  | 21,378,000  | PRN  |    | SOLE  | 1  | 21,378,000  | 0  | 0
+L170: MASIMO CORP  | COM  | 574795100  |    | 17,936,055  | 100,838  | SH  |    | SOLE  | 1  | 100,838  | 0  | 0
+L171: MASTEC INC  | COM  | 576323109  |    | 1,264,760  | 3,931  | SH  |    | SOLE  | 1  | 3,931  | 0  | 0
+L172: MASTERCARD INCORPORATED  | CL A  | 57636Q104  |    | 15,215,646  | 30,452  | SH  |    | SOLE  | 1  | 30,452  | 0  | 0
+L173: MATERION CORP  | COM  | 576690101  |    | 3,058,190  | 21,142  | SH  |    | SOLE  | 1  | 21,142  | 0  | 0
+L174: MCCORMICK & CO INC  | COM NON VTG  | 579780206  |    | 5,183,265  | 102,761  | SH  |    | SOLE  | 1  | 102,761  | 0  | 0
+L175: MCDONALDS CORP  | COM  | 580135101  |    | 38,401,834  | 123,562  | SH  |    | SOLE  | 1  | 123,562  | 0  | 0
+L176: MDA SPACE LTD  | COM  | 55293N109  |    | 5,064,000  | 200,000  | SH  |    | SOLE  | 1  | 200,000  | 0  | 0
+L177: MEDLINE INC  | COM CL A  | 58507V107  |    | 57,246,313  | 1,286,434  | SH  |    | SOLE  | 1  | 1,286,434  | 0  | 0
+L178: META PLATFORMS INC  | CL A  | 30303M102  |    | 19,799,703  | 34,607  | SH  |    | SOLE  | 1  | 34,607  | 0  | 0
+L179: METROPOLITAN BK HLDG CORP  | COM  | 591774104  |    | 6,246,750  | 75,000  | SH  |    | SOLE  | 1  | 75,000  | 0  | 0
+L180: MIAMI INTL HLDGS INC  | COM  | 59356Q108  |    | 5,160,792  | 132,600  | SH  |    | SOLE  | 1  | 132,600  | 0  | 0
+L181: MICRON TECHNOLOGY INC  | COM  | 595112103  |    | 954,060  | 2,824  | SH  |    | SOLE  | 1  | 2,824  | 0  | 0
+L182: MICROSOFT CORP  | COM  | 594918104  |    | 78,463,454  | 211,966  | SH  |    | SOLE  | 1  | 211,966  | 0  | 0
+L183: MIDCAP FINANCIAL INVSTMNT CO  | COM NEW  | 03761U502  |    | 21,856,180  | 1,944,500  | SH  |    | SOLE  | 1  | 1,944,500  | 0  | 0
+L184: MP MATERIALS CORP  | COM CL A  | 553368101  |    | 455,671  | 9,442  | SH  |    | SOLE  | 1  | 9,442  | 0  | 0
+L185: NATIONAL STORAGE AFFILIATES  | COM SHS BEN IN  | 637870106  |    | 11,979,884  | 317,432  | SH  |    | SOLE  | 1  | 317,432  | 0  | 0
+L186: NCL CORP LTD  | NOTE 1.125% 2/1  | 62886HBD2  |    | 39,494,469  | 40,175,000  | PRN  |    | SOLE  | 1  | 40,175,000  | 0  | 0
+L187: NCR ATLEOS CORPORATION  | COM SHS  | 63001N106  |    | 31,828,609  | 730,349  | SH  |    | SOLE  | 1  | 730,349  | 0  | 0
+L188: NEPTUNE INS HLDGS INC  | CL A  | 64073B103  |    | 4,136,490  | 171,000  | SH  |    | SOLE  | 1  | 171,000  | 0  | 0
+L189: NETFLIX INC.  | COM  | 64110L106  |    | 4,603,181  | 47,875  | SH  |    | SOLE  | 1  | 47,875  | 0  | 0
+L190: NEXTERA ENERGY INC  | UNIT 02/15/2029  | 65339F655  |    | 60,430,906  | 1,200,703  | SH  |    | SOLE  | 1  | 1,200,703  | 0  | 0
+L191: NORTHROP GRUMMAN CORP  | COM  | 666807102  |    | 6,590,438  | 9,660  | SH  |    | SOLE  | 1  | 9,660  | 0  | 0
+L192: NUSCALE PWR CORP  | CL A COM  | 67079K100  |    | 762,702  | 70,360  | SH  |    | SOLE  | 1  | 70,360  | 0  | 0
+L193: NUTANIX INC  | NOTE 0.500%12/1  | 67059NAK4  |    | 2,902,938  | 3,211,000  | PRN  |    | SOLE  | 1  | 3,211,000  | 0  | 0
+L194: NVIDIA CORPORATION  | COM  | 67066G104  |    | 187,167,126  | 1,073,206  | SH  |    | SOLE  | 1  | 1,073,206  | 0  | 0
+L195: OKTA INC  | NOTE 0.375% 6/1  | 679295AF2  |    | 10,416,000  | 10,500,000  | PRN  |    | SOLE  | 1  | 10,500,000  | 0  | 0
+L196: ONCE UPON A FARM PBC  | COM  | 68237F108  |    | 2,452,500  | 150,000  | SH  |    | SOLE  | 1  | 150,000  | 0  | 0
+L197: ONESTREAM INC  | CL A  | 68278B107  |    | 43,925,328  | 1,830,222  | SH  |    | SOLE  | 1  | 1,830,222  | 0  | 0
+L198: OPENDOOR TECHNOLOGIES INC  | *W EXP 11/20/202  | 683712137  |    | 271  | 1,102  | SH  |    | SOLE  | 1  | 1,102  | 0  | 0
+L199: OPENDOOR TECHNOLOGIES INC  | *W EXP 11/20/202  | 683712129  |    | 11,529  | 19,069  | SH  |    | SOLE  | 1  | 19,069  | 0  | 0
+L200: ORACLE CORP  | 6.5 DEP CUM SR D  | 68389X204  |    | 26,057,044  | 569,360  | SH  |    | SOLE  | 1  | 569,360  | 0  | 0
+L201: PEAKSTONE REALTY TRUST  | COMMON SHARES  | 39818P799  |    | 5,176,584  | 247,802  | SH  |    | SOLE  | 1  | 247,802  | 0  | 0
+L202: PENUMBRA INC  | COM  | 70975L107  |    | 66,801,623  | 203,434  | SH  |    | SOLE  | 1  | 203,434  | 0  | 0
+L203: PG&E CORP  | NOTE 4.250%12/0  | 69331CAL2  |    | 181,580,349  | 175,000,000  | PRN  |    | SOLE  | 1  | 175,000,000  | 0  | 0
+L204: PHILIP MORRIS INTL INC  | COM  | 718172109  |    | 18,566,690  | 112,294  | SH  |    | SOLE  | 1  | 112,294  | 0  | 0
+L205: PONY AI INC  | SPONSORED ADS  | 732908108  |    | 12,199,397  | 1,292,309  | SH  |    | SOLE  | 1  | 1,292,309  | 0  | 0
+L206: PONY AI INC  | SPONSORED ADS  | 732908108  |    | 21,054,976  | 2,230,400  | SH  | Call  | SOLE  | 1  | 2,230,400  | 0  | 0
+L207: PORTLAND GEN ELEC CO  | COM NEW  | 736508847  |    | 26,718,929  | 506,328  | SH  |    | SOLE  | 1  | 506,328  | 0  | 0
+L208: PPL CORP  | COM  | 69351T106  |    | 4,477,040  | 117,200  | SH  |    | SOLE  | 1  | 117,200  | 0  | 0
+L209: PROGRESSIVE CORP  | COM  | 743315103  |    | 1,877,729  | 9,472  | SH  |    | SOLE  | 1  | 9,472  | 0  | 0
+L210: PURECYCLE TECHNOLOGIES INC  | COM  | 74623V103  |    | 107,936  | 20,797  | SH  |    | SOLE  | 1  | 20,797  | 0  | 0
+L211: RADNET INC  | COM  | 750491102  |    | 24,504,971  | 438,450  | SH  |    | SOLE  | 1  | 438,450  | 0  | 0
+L212: RAPID7 INC  | COM  | 753422104  |    | 688,750  | 125,000  | SH  |    | SOLE  | 1  | 125,000  | 0  | 0
+L213: RBC BEARINGS INC  | COM  | 75524B104  |    | 2,647,710  | 4,875  | SH  |    | SOLE  | 1  | 4,875  | 0  | 0
+L214: REDDIT INC  | CL A  | 75734B100  |    | 3,240,891  | 24,069  | SH  |    | SOLE  | 1  | 24,069  | 0  | 0
+L215: RIVIAN AUTOMOTIVE INC  | NOTE 4.625% 3/1  | 76954AAB9  |    | 153,674,058  | 143,436,000  | PRN  |    | SOLE  | 1  | 143,436,000  | 0  | 0
+L216: ROCKET COS INC  | COM CL A  | 77311W101  |    | 191,905  | 13,467  | SH  |    | SOLE  | 1  | 13,467  | 0  | 0
+L217: RUSH ENTERPRISES INC  | CL A  | 781846209  |    | 921,375  | 13,937  | SH  |    | SOLE  | 1  | 13,937  | 0  | 0
+L218: S&P GLOBAL INC  | COM  | 78409V104  |    | 7,031,721  | 16,532  | SH  |    | SOLE  | 1  | 16,532  | 0  | 0
+L219: SALESFORCE INC  | COM  | 79466L302  |    | 67,442,191  | 361,291  | SH  |    | SOLE  | 1  | 361,291  | 0  | 0
+L220: SEALED AIR CORP NEW  | COM  | 81211K100  |    | 115,713,148  | 2,751,799  | SH  |    | SOLE  | 1  | 2,751,799  | 0  | 0
+L221: SELECT MED HLDGS CORP  | COM  | 81619Q105  |    | 29,867,275  | 1,833,473  | SH  |    | SOLE  | 1  | 1,833,473  | 0  | 0
+L222: SELECT SECTOR SPDR TR  | STATE STREET FIN  | 81369Y605  |    | 605,770  | 12,270  | SH  |    | SOLE  | 1  | 12,270  | 0  | 0
+L223: SELECT SECTOR SPDR TR  | STATE STREET ENE  | 81369Y506  |    | 303,138,984  | 4,948,400  | SH  | Put  | SOLE  | 1  | 4,948,400  | 0  | 0
+L224: SEMPRA  | COM  | 816851109  |    | 10,549,747  | 108,570  | SH  |    | SOLE  | 1  | 108,570  | 0  | 0
+L225: SEMRUSH HLDGS INC  | CL A COM  | 81686C104  |    | 17,702,566  | 1,482,627  | SH  |    | SOLE  | 1  | 1,482,627  | 0  | 0
+L226: SERVICENOW INC  | COM  | 81762P102  |    | 16,137,188  | 154,349  | SH  |    | SOLE  | 1  | 154,349  | 0  | 0
+L227: SHOALS TECHNOLOGIES GROUP IN  | CL A  | 82489W107  |    | 1,901,462  | 288,976  | SH  |    | SOLE  | 1  | 288,976  | 0  | 0
+L228: SMURFIT WESTROCK PLC  | SHS  | G8267P108  |    | 100,431,405  | 2,520,236  | SH  |    | SOLE  | 1  | 2,520,236  | 0  | 0
+L229: SNAP INC  | NOTE 0.125% 3/0  | 83304AAH9  |    | 9,131,344  | 10,000,000  | PRN  |    | SOLE  | 1  | 10,000,000  | 0  | 0
+L230: SNAP INC  | NOTE 0.500% 5/0  | 83304AAK2  |    | 71,149,774  | 88,000,000  | PRN  |    | SOLE  | 1  | 88,000,000  | 0  | 0
+L231: SNOWFLAKE INC  | COM SHS  | 833445109  |    | 7,212,363  | 47,821  | SH  |    | SOLE  | 1  | 47,821  | 0  | 0
+L232: SOLV ENERGY INC  | COM SHS CL A  | 78475V103  |    | 4,219,215  | 140,500  | SH  |    | SOLE  | 1  | 140,500  | 0  | 0
+L233: SOMNIGROUP INTERNATIONAL INC  | COM  | 88023U101  |    | 13,216,674  | 178,797  | SH  |    | SOLE  | 1  | 178,797  | 0  | 0
+L234: SPDR SERIES TRUST  | STATE STREET SPD  | 78464A474  |    | 910,159  | 30,268  | SH  |    | SOLE  | 1  | 30,268  | 0  | 0
+L235: SPDR SERIES TRUST  | STATE STREET SPD  | 78468R556  |    | 217,632,327  | 1,196,900  | SH  | Put  | SOLE  | 1  | 1,196,900  | 0  | 0
+L236: SPRING VY ACQUISITION CORP I  | SHS CL A  | G8377R101  |    | 2,999,852  | 295,261  | SH  |    | SOLE  | 1  | 295,261  | 0  | 0
+L237: STANDARDAERO INC  | COM  | 85423L103  |    | 18,081,000  | 700,000  | SH  |    | SOLE  | 1  | 700,000  | 0  | 0
+L238: STATE STR SPDR S&P 500 ETF T  | TR UNIT  | 78462F103  |    | 16,258,500  | 25,000  | SH  |    | SOLE  | 1  | 25,000  | 0  | 0
+L239: STATE STR SPDR S&P 500 ETF T  | TR UNIT  | 78462F103  |    | 772,864,056  | 1,188,400  | SH  | Put  | SOLE  | 1  | 1,188,400  | 0  | 0
+L240: STELLANTIS N.V  | SHS  | N82405106  |    | 2,685,274  | 378,741  | SH  |    | SOLE  | 1  | 378,741  | 0  | 0
+L241: STUBHUB HLDGS INC  | CL A  | 86384P109  |    | 780,000  | 125,000  | SH  |    | SOLE  | 1  | 125,000  | 0  | 0
+L242: SUNBELT RENTALS HOLDINGS INC  | SHS  | 866966104  |    | 35,546,560  | 546,114  | SH  |    | SOLE  | 1  | 546,114  | 0  | 0
+L243: SUNRUN INC  | COM  | 86771W105  |    | 264,420  | 19,500  | SH  |    | SOLE  | 1  | 19,500  | 0  | 0
+L244: T1 ENERGY INC  | COM NEW  | 35834F104  |    | 387,887  | 88,357  | SH  |    | SOLE  | 1  | 88,357  | 0  | 0
+L245: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 176,517,368  | 522,318  | SH  |    | SOLE  | 1  | 522,318  | 0  | 0
+L246: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 126,731,250  | 375,000  | SH  | Put  | SOLE  | 1  | 375,000  | 0  | 0
+L247: TALKSPACE INC  | COM  | 87427V103  |    | 14,319,432  | 2,767,040  | SH  |    | SOLE  | 1  | 2,767,040  | 0  | 0
+L248: TENNANT CO  | COM  | 880345103  |    | 1,727,197  | 26,012  | SH  |    | SOLE  | 1  | 26,012  | 0  | 0
+L249: TERNS PHARMACEUTICALS INC  | COM  | 880881107  |    | 16,970,832  | 321,905  | SH  |    | SOLE  | 1  | 321,905  | 0  | 0
+L250: TESLA INC  | COM  | 88160R101  |    | 19,737,323  | 53,093  | SH  |    | SOLE  | 1  | 53,093  | 0  | 0
+L251: THERMON GROUP HLDGS INC  | COM  | 88362T103  |    | 22,583,635  | 448,088  | SH  |    | SOLE  | 1  | 448,088  | 0  | 0
+L252: TKO GROUP HOLDINGS INC  | CL A  | 87256C101  |    | 121,845,399  | 604,242  | SH  |    | SOLE  | 1  | 604,242  | 0  | 0
+L253: TPG INC  | COM CL A  | 872657101  |    | 7,001,546  | 172,835  | SH  |    | SOLE  | 1  | 172,835  | 0  | 0
+L254: TRI POINTE HOMES INC  | COM  | 87265H109  |    | 48,665,837  | 1,041,426  | SH  |    | SOLE  | 1  | 1,041,426  | 0  | 0
+L255: UBER TECHNOLOGIES INC  | COM  | 90353T100  |    | 22,601,053  | 314,209  | SH  |    | SOLE  | 1  | 314,209  | 0  | 0
+L256: UDEMY INC  | COM  | 902685106  |    | 8,877,672  | 1,921,574  | SH  |    | SOLE  | 1  | 1,921,574  | 0  | 0
+L257: UL SOLUTIONS INC  | CLASS A COM SHS  | 903731107  |    | 33,855,450  | 395,000  | SH  |    | SOLE  | 1  | 395,000  | 0  | 0
+L258: UNITEDHEALTH GROUP INC  | COM  | 91324P102  |    | 17,586,456  | 64,993  | SH  |    | SOLE  | 1  | 64,993  | 0  | 0
+L259: USA RARE EARTH INC  | COM  | 91733P107  |    | 317,699  | 20,991  | SH  |    | SOLE  | 1  | 20,991  | 0  | 0
+L260: VANECK ETF TRUST  | SEMICONDUCTR ETF  | 92189F676  |    | 25,036,020  | 65,300  | SH  | Put  | SOLE  | 1  | 65,300  | 0  | 0
+L261: VARONIS SYS INC  | NOTE 1.000% 9/1  | 922280AD4  |    | 59,454,300  | 68,055,000  | PRN  |    | SOLE  | 1  | 68,055,000  | 0  | 0
+L262: VERIS RESIDENTIAL INC  | COM  | 554489104  |    | 28,943,561  | 1,533,840  | SH  |    | SOLE  | 1  | 1,533,840  | 0  | 0
+L263: VERISK ANALYTICS INC  | COM  | 92345Y106  |    | 10,143,086  | 53,455  | SH  |    | SOLE  | 1  | 53,455  | 0  | 0
+L264: VERIZON COMMUNICATIONS INC  | COM  | 92343V104  |    | 2,173,258  | 43,292  | SH  |    | SOLE  | 1  | 43,292  | 0  | 0
+L265: VISTRA CORP  | COM  | 92840M102  |    | 36,727,724  | 244,314  | SH  |    | SOLE  | 1  | 244,314  | 0  | 0
+L266: VOYAGER TECHNOLOGIES INC  | COM CL A  | 92892B103  |    | 1,206,924  | 51,600  | SH  |    | SOLE  | 1  | 51,600  | 0  | 0
+L267: VSE CORP  | COM  | 918284100  |    | 28,987,864  | 157,201  | SH  |    | SOLE  | 1  | 157,201  | 0  | 0
+L268: VSE CORP  | UNIT 02/01/2029  | 918284209  |    | 16,571,601  | 336,856  | SH  |    | SOLE  | 1  | 336,856  | 0  | 0
+L269: WALMART INC  | COM  | 931142103  |    | 7,841,944  | 63,099  | SH  |    | SOLE  | 1  | 63,099  | 0  | 0
+L270: WARNER BROS DISCOVERY INC  | COM SER A  | 934423104  |    | 30,003,071  | 1,092,610  | SH  |    | SOLE  | 1  | 1,092,610  | 0  | 0
+L271: WEBSTER FINL CORP  | COM  | 947890109  |    | 49,412,462  | 711,790  | SH  |    | SOLE  | 1  | 711,790  | 0  | 0
+L272: WEC ENERGY GROUP INC  | COM  | 92939U106  |    | 59,361,531  | 512,754  | SH  |    | SOLE  | 1  | 512,754  | 0  | 0
+L273: WIX COM LTD  | SHS  | M98068105  |    | 22,517,500  | 250,000  | SH  |    | SOLE  | 1  | 250,000  | 0  | 0
+L274: WIX COM LTD  | SHS  | M98068105  |    | 28,065,812  | 311,600  | SH  | Put  | SOLE  | 1  | 311,600  | 0  | 0
+L275: WOLFSPEED INC  | COMMON STOCK  | 97785W106  |    | 4,101,542  | 251,320  | SH  |    | SOLE  | 1  | 251,320  | 0  | 0
+L276: WOLFSPEED INC  | COMMON STOCK  | 97785W106  |    | 1,135,872  | 69,600  | SH  | Call  | SOLE  | 1  | 69,600  | 0  | 0
+L277: WOODWARD INC  | COM  | 980745103  |    | 35,731,154  | 99,830  | SH  |    | SOLE  | 1  | 99,830  | 0  | 0
+L278: XCEL ENERGY INC  | COM  | 98389B100  |    | 40,390,474  | 508,440  | SH  |    | SOLE  | 1  | 508,440  | 0  | 0
+

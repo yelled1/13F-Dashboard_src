@@ -1,0 +1,78 @@
+SEC FORM 13F-HR (https://www.sec.gov/Archives/edgar/data/1135730/000091957426003501/xslForm13F_X02/primary_doc.xml)
+citeturn84view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn36view1","id":3}); Total lines: 75
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F COVER PAGE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: Report for the Calendar Year or Quarter Ended:  | 03-31-2026
+L14: Check here if Amendment  |     | Amendment Number:
+L15: This Amendment (Check only one.):  |     | is a restatement.
+L16:  |     | adds new holdings entries.
+L17: Institutional Investment Manager Filing this Report:
+L18: Name:  | COATUE MANAGEMENT LLC
+L19: Address:  | 9 West 57th Street
+L20:  | 25th Floor
+L21:  | New York, NY  10019
+L22: Form 13F File Number:  | 028-06391
+L23: CRD Number (if applicable):  | 000157910
+L24: SEC File Number (if applicable):  | 801-73669
+L25: The institutional investment manager filing this report and the person by whom it is signed hereby represent that the person signing the report is authorized to submit it, that all information contained herein is true, correct and complete, and that it is understood that all required items, statements, schedules, lists, and tables, are considered integral parts of this form.
+L26: Person Signing this Report on Behalf of Reporting Manager:
+L27: Name:  | Philippe Laffont
+L28: Title:  | Authorized Signatory
+L29: Phone:  | 212-715-5100
+L30: Signature, Place, and Date of Signing:
+L31: /s/ Philippe Laffont  | NEW YORK,  NY  | 05-15-2026
+L32: [Signature]  | [City, State]  | [Date]
+L33: Report Type (Check only one.):
+L34: X  | 13F HOLDINGS REPORT. (Check here if all holdings of this reporting manager are reported in this report.)
+L35:     | 13F NOTICE. (Check here if no holdings reported are in this report, and all holdings are reported by other reporting manager(s).)
+L36:     | 13F COMBINATION REPORT. (Check here if a portion of the holdings for this reporting manager are reported in this report and a portion are reported by other reporting manager(s).)
+L37: Form 13F Summary Page
+L38:  | Report Summary:
+L39:  | Number of Other Included Managers:  | 27  |  |
+L40:  | Form 13F Information Table Entry Total:  | 198
+L41:  | Form 13F Information Table Value Total:  | 29,056,031,305
+L42:  | (round to nearest dollar)
+L43: List of Other Included Managers:
+L44: Provide a numbered list of the name(s) and Form 13F file number(s) of all institutional investment managers with respect to which this report is filed, other than the manager filing this report.
+L45: [If there are no entries in this list, state “NONE” and omit the column headings and list entries.]
+L46:  | No.  | Name  | Form 13F File No.  | CRD No. (if applicable)  | SEC File No. (if applicable)  | CIK
+L47:  | 1  | COATUE OFFSHORE MASTER FUND LP  | 028-17315  |    |    | 0001664809
+L48:  | 2  | Coatue Strategic Maple Long Only Fund LP  | 028-23809  |    |    | 0002010714
+L49:  | 3  | Coatue Long Only Offshore Master Fund Ltd  | 028-16615  |    |    | 0001633822
+L50:  | 4  | Coatue F1 LP  | 028-23808  |    |    | 0002010699
+L51:  | 5  | Coatue Smart Transportation Fund I LP  | 028-20808  |    |    | 0001820111
+L52:  | 6  | Coatue Climate Tech Fund II LP  | 028-24491  |    |    | 0001909273
+L53:  | 7  | Coatue Opportunity Fund II LP  | 028-25217  |    |    | 0002018682
+L54:  | 8  | Coatue Cardinal Main Fund LP  | 028-25214  |    |    | 0002044660
+L55:  | 9  | Coatue Asia Fund LP  | 028-21889  |    |    | 0001877824
+L56:  | 10  | COATUE KONA III LP  | 028-20867  |    |    | 0001698950
+L57:  | 11  | Coatue US 44 LLC  | 028-26599  |    |    | 0001856455
+L58:  | 12  | Coatue Growth Fund IV LP  | 028-20807  |    |    | 0001793842
+L59:  | 13  | Coatue Structured Co-Investment Offshore Fund A LP  | 028-26604  |    |    | 0002044719
+L60:  | 14  | Coatue Tactical Solutions CT Fund B LP  | 028-26608  |    |    | 0001937648
+L61:  | 15  | Coatue Innovative Strategies Fund  | 028-26607  |    |    | 0002044519
+L62:  | 16  | Coatue Structured Fund LP  | 028-26609  |    |    | 0001929193
+L63:  | 17  | Coatue CT 88 LLC  | 028-26605  |    |    | 0001830176
+L64:  | 18  | Coatue CT 158 LP  | 028-26606  |    |    | 0002020991
+L65:  | 19  | COATUE EARLY STAGE FUND LP  | 028-26601  |    |    | 0001758558
+L66:  | 20  | Coatue Growth Fund V LP  | 028-26600  |    |    | 0001848663
+L67:  | 21  | Coatue Tactical Solutions PS Holdings AIV 8 LP  | 028-26968  |    |    | 0002130611
+L68:  | 22  | Coatue Tactical Solutions PS Holdings AIV VII LP  | 028-26969  |    |    | 0002130570
+L69:  | 23  | Coatue Tactical Solutions PS Holdings AIV I LP  | 028-26970  |    |    | 0002130577
+L70:  | 24  | Coatue Crown Fund LP  | 028-26967  |    |    | 0002130566
+L71:  | 25  | Coatue US 70 LLC  | 028-26973  |    |    | 0002130793
+L72:  | 26  | Coatue PE Asia 55 LLC  | 028-26975  |    |    | 0002130586
+L73:  | 27  | Coatue US 21 LLC  | 028-26971  |    |    | 0002130580
+L74: * * *
+

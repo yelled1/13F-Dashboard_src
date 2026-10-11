@@ -1,0 +1,52 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1040273/000104027326000002/xslForm13F_X02/infotable.xml)
+citeturn64view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn30view1","id":5}); Total lines: 49
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: ALPHABET INC  | CAP STK CL A  | 02079K305  |    | 50,323,000  | 175,000  | SH  |    | SOLE  |    | 175,000  | 0  | 0
+L17: AMAZON COM INC  | COM  | 023135106  |    | 404,043,800  | 1,940,000  | SH  |    | SOLE  |    | 1,940,000  | 0  | 0
+L18: API GROUP CORP  | COM STK  | 00187Y100  |    | 82,255,600  | 2,030,000  | SH  |    | SOLE  |    | 2,030,000  | 0  | 0
+L19: ARS PHARMACEUTICALS INC  | COM  | 82835W108  |    | 8,030,000  | 1,000,000  | SH  |    | SOLE  |    | 1,000,000  | 0  | 0
+L20: ASML HLDG NV  | N Y REGISTRY SHS  | N07059210  |    | 15,849,960  | 12,000  | SH  |    | SOLE  |    | 12,000  | 0  | 0
+L21: AURORA INNOVATION INC  | *W EXP 11/03/202  | 051774115  |    | 365,165  | 1,835,000  | SH  |    | SOLE  |    | 1,835,000  | 0  | 0
+L22: AURORA INNOVATION INC  | CLASS A COM  | 051774107  |    | 4,253,748  | 1,032,463  | SH  |    | SOLE  |    | 1,032,463  | 0  | 0
+L23: BROADCOM INC  | COM  | 11135F101  |    | 15,475,500  | 50,000  | SH  |    | SOLE  |    | 50,000  | 0  | 0
+L24: CAPITAL ONE FINL CORP  | COM  | 14040H105  |    | 25,540,200  | 140,000  | SH  |    | SOLE  |    | 140,000  | 0  | 0
+L25: CARPENTER TECHNOLOGY CORP  | COM  | 144285103  |    | 122,186,500  | 310,000  | SH  |    | SOLE  |    | 310,000  | 0  | 0
+L26: CLARITEV CORPORATION  | CL A NEW  | 62548M209  |    | 718,960  | 44,000  | SH  |    | SOLE  |    | 44,000  | 0  | 0
+L27: CRH PLC  | ORD  | G25508105  |    | 199,728,000  | 1,900,000  | SH  |    | SOLE  |    | 1,900,000  | 0  | 0
+L28: DANAHER CORP DEL  | COM  | 235851102  |    | 99,540,000  | 525,000  | SH  |    | SOLE  |    | 525,000  | 0  | 0
+L29: FLYEXCLUSIVE INC  | *W EXP 99/99/999  | 343928115  |    | 88,200  | 367,499  | SH  |    | SOLE  |    | 367,499  | 0  | 0
+L30: FLYEXCLUSIVE INC  | COM CL A  | 343928107  |    | 2,309,720  | 1,022,000  | SH  |    | SOLE  |    | 1,022,000  | 0  | 0
+L31: HERTZ GLOBAL HLDGS INC  | *W EXP 06/30/205  | 42806J148  |    | 9,051,600  | 3,970,000  | SH  |    | SOLE  |    | 3,970,000  | 0  | 0
+L32: HUT 8 CORP  | COM  | 44812J104  |    | 40,791,200  | 869,563  | SH  |    | SOLE  |    | 869,563  | 0  | 0
+L33: KLA CORP  | COM NEW  | 482480100  |    | 16,196,510  | 11,000  | SH  |    | SOLE  |    | 11,000  | 0  | 0
+L34: LAM RESEARCH CORP  | COM NEW  | 512807306  |    | 16,024,500  | 75,000  | SH  |    | SOLE  |    | 75,000  | 0  | 0
+L35: LIVE NATION ENTERTAINMENT IN  | COM  | 538034109  |    | 70,917,150  | 465,000  | SH  |    | SOLE  |    | 465,000  | 0  | 0
+L36: MASTEC INC  | COM  | 576323109  |    | 102,956,800  | 320,000  | SH  |    | SOLE  |    | 320,000  | 0  | 0
+L37: META PLATFORMS INC  | CL A  | 30303M102  |    | 51,491,700  | 90,000  | SH  |    | SOLE  |    | 90,000  | 0  | 0
+L38: NORFOLK SOUTHN CORP  | COM  | 655844108  |    | 28,700,000  | 100,000  | SH  |    | SOLE  |    | 100,000  | 0  | 0
+L39: NVIDIA CORPORATION  | COM  | 67066G104  |    | 33,136,000  | 190,000  | SH  |    | SOLE  |    | 190,000  | 0  | 0
+L40: SHARKNINJA INC  | COM SHS  | G8068L108  |    | 13,820,903  | 130,509  | SH  |    | SOLE  |    | 130,509  | 0  | 0
+L41: SOMNIGROUP INTERNATIONAL INC  | COM  | 88023U101  |    | 167,855,244  | 2,270,769  | SH  |    | SOLE  |    | 2,270,769  | 0  | 0
+L42: SPDR GOLD TR  | GOLD SHS  | 78463V107  |    | 40,877,550  | 95,000  | SH  |    | SOLE  |    | 95,000  | 0  | 0
+L43: STRATA CRITICAL MEDICAL INC  | CL A COM  | 092667104  |    | 20,900,000  | 5,000,000  | SH  |    | SOLE  |    | 5,000,000  | 0  | 0
+L44: TAIWAN SEMICONDUCTOR MANUFAC  | SPONSORED ADS  | 874039100  |    | 92,936,250  | 275,000  | SH  |    | SOLE  |    | 275,000  | 0  | 0
+L45: TELEPHONE & DATA SYS INC  | COM NEW  | 879433829  |    | 277,860,000  | 6,600,000  | SH  |    | SOLE  |    | 6,600,000  | 0  | 0
+L46: TRANSDIGM GROUP INC  | COM  | 893641100  |    | 28,974,000  | 25,000  | SH  |    | SOLE  |    | 25,000  | 0  | 0
+L47: UNION PAC CORP  | COM  | 907818108  |    | 24,262,000  | 100,000  | SH  |    | SOLE  |    | 100,000  | 0  | 0
+L48: VANECK ETF TRUST  | SEMICONDUCTR ETF  | 92189F676  |    | 15,336,000  | 40,000  | SH  |    | SOLE  |    | 40,000  | 0  | 0
+

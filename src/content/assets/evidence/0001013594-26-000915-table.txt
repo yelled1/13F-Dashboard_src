@@ -1,0 +1,48 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1791786/000101359426000915/xslForm13F_X02/form13fInfoTable.xml)
+citeturn114view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn44view3","id":5}); Total lines: 45
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: EQUINIX INC  | COM  | 29444U700  |    | 156,358,500  | 150,000  | SH  |    | DFND  |    | 0  | 150,000  | 0
+L17: ETSY INC  | COM  | 29786A106  |    | 376,650,000  | 5,000,000  | SH  |    | DFND  |    | 0  | 5,000,000  | 0
+L18: HDFC BANK LTD  | SPONSORED ADS  | 40415F101  |    | 20,588,706  | 797,085  | SH  |    | DFND  |    | 0  | 797,085  | 0
+L19: HEWLETT PACKARD ENTERPRISE C  | COM  | 42824C109  |    | 1,455,789,243  | 32,271,985  | SH  |    | DFND  |    | 0  | 32,271,985  | 0
+L20: INVESCO EXCHANGE TRADED FD T  | S&P500 EQL WGT  | 46137V357  |    | 84,044,150  | 395,000  | SH  | Put  | DFND  |    | 0  | 395,000  | 0
+L21: INVESCO QQQ TR  | UNIT SER 1  | 46090E103  |    | 2,562,672,000  | 3,480,000  | SH  | Put  | DFND  |    | 0  | 3,480,000  | 0
+L22: ISHARES TR  | EXPANDED TECH  | 464287515  |    | 1,426,950,000  | 15,750,000  | SH  | Put  | DFND  |    | 0  | 15,750,000  | 0
+L23: ISHARES TR  | RUSSELL 2000 ETF  | 464287655  |    | 75,112,500  | 250,000  | SH  | Put  | DFND  |    | 0  | 250,000  | 0
+L24: ISHARES TR  | U.S. MED DVC ETF  | 464288810  |    | 69,174,000  | 1,400,000  | SH  | Call  | DFND  |    | 0  | 1,400,000  | 0
+L25: ISHARES TR  | U.S. MED DVC ETF  | 464288810  |    | 617,625,000  | 12,500,000  | SH  | Put  | DFND  |    | 0  | 12,500,000  | 0
+L26: NORWEGIAN CRUISE LINE HLDGS  | SHS  | G66721104  |    | 310,021,460  | 14,686,000  | SH  |    | DFND  |    | 0  | 14,686,000  | 0
+L27: OR ROYALTIES INC.  | COM SHS  | 68390D106  |    | 98,400,930  | 3,111,000  | SH  |    | DFND  |    | 0  | 3,111,000  | 0
+L28: PEPSICO INC  | COM  | 713448108  |    | 172,635,000  | 1,275,000  | SH  |    | DFND  |    | 0  | 1,275,000  | 0
+L29: PHILLIPS 66  | COM  | 718546104  |    | 3,254,381,550  | 19,251,000  | SH  |    | DFND  |    | 0  | 19,251,000  | 0
+L30: PINTEREST INC  | CL A  | 72352L106  |    | 588,840,000  | 28,000,000  | SH  |    | DFND  |    | 0  | 28,000,000  | 0
+L31: QUANTINUUM INC  | CL A COM  | 74768A104  |    | 12,261,000  | 150,000  | SH  |    | DFND  |    | 0  | 150,000  | 0
+L32: SEADRILL LTD  | COM  | G7997W102  |    | 167,908,735  | 4,439,681  | SH  |    | DFND  |    | 0  | 4,439,681  | 0
+L33: SELECT SECTOR SPDR TR  | ST STR DISCR ETF  | 81369Y407  |    | 832,688,000  | 7,100,000  | SH  | Put  | DFND  |    | 0  | 7,100,000  | 0
+L34: SELECT SECTOR SPDR TR  | ST STR INDL ETF  | 81369Y704  |    | 958,565,250  | 5,175,000  | SH  | Put  | DFND  |    | 0  | 5,175,000  | 0
+L35: SELECT SECTOR SPDR TR  | ST STR STAPL ETF  | 81369Y308  |    | 799,548,750  | 9,625,000  | SH  | Put  | DFND  |    | 0  | 9,625,000  | 0
+L36: SOUTHWEST AIRLS CO  | COM  | 844741108  |    | 1,249,917,360  | 24,308,000  | SH  |    | DFND  |    | 0  | 24,308,000  | 0
+L37: SPDR SERIES TRUST  | ST STR SP METAL  | 78464A755  |    | 96,237,000  | 900,000  | SH  | Put  | DFND  |    | 0  | 900,000  | 0
+L38: SUNCOR ENERGY INC NEW  | COM  | 867224107  |    | 1,581,090,720  | 29,454,000  | SH  |    | DFND  |    | 0  | 29,454,000  | 0
+L39: SYNOPSYS INC  | COM  | 871607107  |    | 101,480,925  | 227,500  | SH  |    | DFND  |    | 0  | 227,500  | 0
+L40: TRANSOCEAN LTD  | REGISTERED SHS  | H8817H100  |    | 76,415,218  | 15,626,834  | SH  |    | DFND  |    | 0  | 15,626,834  | 0
+L41: TRIPLE FLAG PRECIOUS METAL  | COM  | 89679M104  |    | 3,993,248,804  | 133,241,535  | SH  |    | DFND  |    | 0  | 133,241,535  | 0
+L42: UNITI GROUP LLC  | COM SHS  | 912932100  |    | 676,870,152  | 59,012,219  | SH  |    | DFND  |    | 0  | 59,012,219  | 0
+L43: VANECK ETF TRUST  | GOLD MINERS ETF  | 92189F106  |    | 690,367,500  | 9,150,000  | SH  | Put  | DFND  |    | 0  | 9,150,000  | 0
+L44: VANECK ETF TRUST  | SEMICONDUCTR ETF  | 92189F676  |    | 163,972,500  | 250,000  | SH  | Put  | DFND  |    | 0  | 250,000  | 0
+

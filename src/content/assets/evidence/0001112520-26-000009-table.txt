@@ -1,0 +1,39 @@
+SEC FORM 13-F Information Table (https://www.sec.gov/Archives/edgar/data/1112520/000111252026000009/xslForm13F_X02/infotable.xml)
+citeturn110view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn44view1","id":5}); Total lines: 36
+L0: The Securities and Exchange Commission has not necessarily reviewed the information in this filing and has not determined if it is accurate and complete.
+L1: The reader should not assume that the information is accurate and complete.
+L2:  | UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+L3: Washington, D.C. 20549
+L4: FORM 13F
+L5: FORM 13F INFORMATION TABLE
+L6:  |
+L7: OMB APPROVAL
+L8: OMB Number: 3235-0006
+L9: Estimated average burden
+L10: hours per response: 23.8
+L11: 
+L12: * * *
+L13: COLUMN 1  | COLUMN 2  | COLUMN 3  | COLUMN 4  | COLUMN 5  | COLUMN 6  | COLUMN 7  | COLUMN 8
+L14:  |  |  |  | VALUE  | SHRS OR  | SH/  | PUT/  | INVESTMENT  | OTHER  | VOTING AUTHORITY
+L15: NAME OF ISSUER  | TITLE OF CLASS  | CUSIP  | FIGI  | (to the nearest dollar)  | PRN AMT  | PRN  | CALL  | DISCRETION  | MANAGER  | SOLE  | SHARED  | NONE
+L16: AIRBNB INC  | COM CL A  | 009066101  | BBG001Y2XS07  | 256,913,250  | 2,034,473  | SH  |    | SOLE  |    | 2,034,473  | 0  | 0
+L17: AMERICAN TOWER CORP NEW  | COM  | 03027X100  | BBG000B9Y2N0  | 8,762,232  | 50,772  | SH  |    | SOLE  |    | 50,772  | 0  | 0
+L18: BERKSHIRE HATHAWAY INC DEL  | CL B NEW  | 084670702  | BBG000DWG505  | 4,954,449  | 10,339  | SH  |    | SOLE  |    | 10,339  | 0  | 0
+L19: BROOKFIELD CORP  | CL A LTD VT SH  | 11271J107  | BBG000C9KL89  | 689,085,823  | 17,027,077  | SH  |    | SOLE  |    | 17,027,077  | 0  | 0
+L20: CCC INTELLIGENT SOLUTIONS HL  | COM  | 12510Q100  | BBG00WNSJM49  | 189,078,420  | 31,513,070  | SH  |    | SOLE  |    | 31,513,070  | 0  | 0
+L21: COPART INC  | COM  | 217204106  | BBG000BM9RH1  | 265,564,742  | 7,998,938  | SH  |    | SOLE  |    | 7,998,938  | 0  | 0
+L22: COSTAR GROUP INC  | COM  | 22160N109  | BBG000D7JKW9  | 417,449,333  | 10,348,273  | SH  |    | SOLE  |    | 10,348,273  | 0  | 0
+L23: FAIR ISAAC CORP  | COM  | 303250104  | BBG000DW76Y6  | 388,333,688  | 363,765  | SH  |    | SOLE  |    | 363,765  | 0  | 0
+L24: GOOSEHEAD INS INC  | COM CL A  | 38267D109  | BBG00KHHBMC5  | 18,914,804  | 443,385  | SH  |    | SOLE  |    | 443,385  | 0  | 0
+L25: KKR & CO L P DEL  | COM UNITS  | 48251w104  | BBG000BCQ6J8  | 621,422,174  | 6,718,078  | SH  |    | SOLE  |    | 6,718,078  | 0  | 0
+L26: MASTERCARD INCORPORATED  | CL A  | 57636Q104  | BBG000F1ZSQ2  | 1,139,777,424  | 2,281,106  | SH  |    | SOLE  |    | 2,281,106  | 0  | 0
+L27: MOODYS CORP  | COM  | 615369105  | BBG000F86GP6  | 543,617,232  | 1,246,114  | SH  |    | SOLE  |    | 1,246,114  | 0  | 0
+L28: OREILLY AUTOMOTIVE INC  | COM  | 67103H107  | BBG000BGYWY6  | 358,699,398  | 3,885,813  | SH  |    | SOLE  |    | 3,885,813  | 0  | 0
+L29: PERIMETER SOLUTIONS INC  | COMMON STOCK  | 71385M107  | BBG01QXPR7H6  | 6,105,000  | 250,000  | SH  |    | SOLE  |    | 250,000  | 0  | 0
+L30: ROPER TECHNOLOGIES INC  | COM  | 776696106  | BBG000F1ZSN5  | 444,884,116  | 1,257,232  | SH  |    | SOLE  |    | 1,257,232  | 0  | 0
+L31: SALESFORCE INC  | COM  | 79466L302  | BBG000BN2DC2  | 133,991,539  | 717,799  | SH  |    | SOLE  |    | 717,799  | 0  | 0
+L32: SERVICENOW INC  | COM  | 81762P102  | BBG000M1R011  | 114,597,150  | 1,096,099  | SH  |    | SOLE  |    | 1,096,099  | 0  | 0
+L33: SOPHIA GENETICS SA  | ORDINARY SHARES  | H82027105  | BBG011PFK7Q9  | 18,409,743  | 3,719,140  | SH  |    | SOLE  |    | 3,719,140  | 0  | 0
+L34: VISA INC  | COM CL A  | 92826C839  | BBG000PSKYX7  | 495,310,308  | 1,638,798  | SH  |    | SOLE  |    | 1,638,798  | 0  | 0
+L35: SALESFORCE INC  | COM  | 79466L302  | BBG000BN2DC2  | 18,667,000  | 100,000  | SH  | Call  | SOLE  |    | 100,000  | 0  | 0
+

@@ -1,0 +1,7 @@
+{
+  "146869102": {"period":"2026-06-30","shareMultiplier":5,"note":"Carvana 5-for-1 stock split effective May 8, 2026; prior shares multiplied by five.","source":"https://www.sec.gov/Archives/edgar/data/1690820/000169082026000055/cvna-20260630.htm"},
+  "438516106": {"period":"2026-06-30","exclude":true,"note":"Honeywell reverse split and CUSIP replacement; apparent exit excluded from trade rankings.","source":"https://www.honeywell.com/us/en/news/press-releases/2026/06/honeywell-board-of-directors-sets-record-date-and-announces-expected-timing-for-spin-off-of-honeywell-aerospace-and-honeywell-reverse-stock-split"},
+  "438516205": {"period":"2026-06-30","exclude":true,"note":"Honeywell 1-for-2 reverse split and new CUSIP; apparent new position excluded from trade rankings.","source":"https://www.honeywell.com/us/en/news/press-releases/2026/06/honeywell-board-of-directors-sets-record-date-and-announces-expected-timing-for-spin-off-of-honeywell-aerospace-and-honeywell-reverse-stock-split"},
+  "43849R105": {"period":"2026-06-30","exclude":true,"note":"Honeywell Aerospace spin-off: newly disclosed holding may be distributed stock; excluded from purchase rankings.","source":"https://www.sec.gov/Archives/edgar/data/2089271/000162828026045874/hona-20260625.htm"},
+  "G9600F104": {"period":"2026-06-30","exclude":true,"note":"Versigent spun off from Aptiv April 1, 2026; newly disclosed holding may be distributed stock; excluded from purchase rankings.","source":"https://www.sec.gov/Archives/edgar/data/1521332/000152133226000061/aptv-20260630.htm"}
+}
