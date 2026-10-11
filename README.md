@@ -8,14 +8,14 @@ The dashboard compares **each manager's latest captured report with the immediat
 
 ## Quick start
 
-1. Download this repository, or download [`13F-dashboard.html`](13F-dashboard.html).
+1. Download this repository, or download [`13F-dashboard.html`](../13F-dashboard.html).
 2. Open the HTML in Brave, Chrome, Edge, or another modern browser.
 3. Choose managers, a reporting period, or a ticker/company search.
 4. Explore the four tabs and download filtered CSV results.
 
 The portable HTML contains its data and application code. Viewing it requires no installation, account, or local server. GitHub's file viewer shows the source; download the HTML to run the dashboard.
 
-**Hosting:** no live website is available yet. Private Sites publication was prepared, but its source push was blocked by network access. The HTML remains usable locally.
+**Website:** [13F manager activity](https://thirteen-f-manager-activity.mailhyoon.chatgpt.site). Access is limited to the owner until others are invited. It contains the saved October 11, 2026 snapshot; SEC data updates remain manual. The HTML also remains usable locally.
 
 ## Features
 
@@ -93,7 +93,7 @@ Reopening the HTML does **not** fetch new filings. To refresh:
 
 The collection script supports `--fetch` with `SEC_USER_AGENT` set to an application name and real contact email. Live SEC collection remains unverified in this environment. Keep the existing dashboard until a replacement passes validation.
 
-See [maintenance and rebuild instructions](docs/MAINTENANCE.md) for commands and detailed methodology. Run those commands from the repository root. The local build launcher references the installed Codex Data plugin, so rebuilding on another computer requires that runtime or an adapted launcher.
+See [maintenance and rebuild instructions](../docs/MAINTENANCE.md) for commands and detailed methodology. Run those commands from the parent project directory (`C:/cPrj/ChatGPT/Bb_owns`). The local build launcher references the installed Codex Data plugin, so rebuilding on another computer requires that runtime or an adapted launcher.
 
 ## Project files
 
@@ -112,6 +112,6 @@ Checks cover filing reconciliation, adjacent-quarter comparisons, weights, share
 
 ## Uploading to GitHub
 
-Upload this `README.md` and the complete `docs/` directory together so the image and maintenance links render on GitHub. Include `13F-dashboard.html` for the runnable dashboard. Keep repository visibility **Private** if access should remain limited to you.
+Upload this README together with `docs/images/` inside the `13f-dashboard` project so all screenshots render on GitHub. Maintenance instructions and the portable HTML are linked from the parent project directory. Keep repository visibility **Private** if access should remain limited to you.
 
 Project source can also be included after review. Exclude credentials, temporary publication outputs, unnecessary local caches, and machine-specific hosting state from any upload.
